@@ -28611,5 +28611,42 @@
         "client": "DBS Bank"
       }
     ]
+  },
+  {
+    "headline": "Kochhar & Co advises EnerSys on India leg of its global acquisition of Ultralife Corporation",
+    "client": "EnerSys",
+    "source": "Bar & Bench",
+    "published_at": "2026-11-28T10:47:46Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/kochhar-co-advises-enersys-on-india-leg-of-its-global-acquisition-of-ultralife-corporation",
+    "snippet": "Kochhar & Co acted as Indian legal counsel to EnerSys, a global provider of stored energy solutions, in connection with its proposed acquisition of Ultralife Corporation, a Nasdaq-listed manufacturer of batteries and communications systems. The Firm’s Mumbai team advised EnerSys on the Indian law aspects of the transaction, including the merger agreement and company disclosure letter, and undertook legal due diligence on Ultralife’s Indian subsidiary, Ultralife Batteries (India) Private Limited.",
+    "law_firms": [
+      "Kochhar & Co"
+    ],
+    "transaction_types": [
+      "acquisition"
+    ],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Rajarshi Chakrabarti",
+        "role": "Senior Partner",
+        "firm": "Kochhar & Co"
+      },
+      {
+        "name": "Sameena Jahangir",
+        "role": "Partner",
+        "firm": "Kochhar & Co"
+      },
+      {
+        "name": "Soumyodeep Halder",
+        "role": "Senior Associate",
+        "firm": "Kochhar & Co"
+      },
+      {
+        "name": "Akhilesh Jamdar",
+        "role": "Senior Associate",
+        "firm": "Kochhar & Co"
+      }
+    ]
   }
 ]
