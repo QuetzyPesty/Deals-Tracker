@@ -2568,5 +2568,78 @@
       "Kalkaji Food Processing",
       "Business Transfer Agreement"
     ]
+  },
+  {
+    "headline": "Kochhar & Co. Advises Enersys On Indian Law Aspects Of Its Proposed Global Acquisition Of Ultralife...",
+    "client": "Enersys",
+    "source": "LiveLaw",
+    "source_id": "livelaw",
+    "url": "https://www.livelaw.in/law-firms/deals/kochhar-co-advises-enersys-on-indian-law-aspects-of-its-proposed-global-acquisition-of-ultralife-corporation-560744",
+    "snippet": "Kochhar & Co. acted as Indian legal counsel to EnerSys (a global provider of stored energy solutions), in connection with its proposed acquisition of Ultralife Corporation (a Nasdaq-listed manufacturer of batteries and communications systems). Firm's Mumbai team advised EnerSys on the Indian law aspects of the transaction, including the merger agreement and company disclosure letter, and undertook legal due diligence on Ultralife's Indian subsidiary, Ultralife Batteries (India) Private Limited. ",
+    "law_firms": [
+      "Kochhar & Co"
+    ],
+    "transaction_types": [
+      "acquisition"
+    ],
+    "people": [],
+    "published_at": "2026-12-01T13:49:22+05:30",
+    "keywords": [
+      "Kochhar & Co",
+      "Acquisition",
+      "EnerSys",
+      "Ultralife Corporation",
+      "Mergers and Acquisitions",
+      "Cross-Border Acquisition",
+      "Indian Legal Counsel",
+      "Corporate Law",
+      "Due Diligence",
+      "Tender Offer",
+      "International M&A"
+    ],
+    "deal_value": {
+      "raw": "USD 16",
+      "currency": "USD",
+      "amount": 16,
+      "amount_inr": 1408,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "body"
+    }
+  },
+  {
+    "headline": "TLH, Advocates & Solicitors Advises Government Of Andhra Pradesh On Kia India's Second Manufacturing...",
+    "client": "Government",
+    "source": "LiveLaw",
+    "source_id": "livelaw",
+    "url": "https://www.livelaw.in/law-firms/deals/tlh-advocates-solicitors-advises-government-of-andhra-pradesh-on-kia-indias-second-manufacturing-facility-560602",
+    "snippet": "TLH, Advocates & Solicitors has advised the Government of Andhra Pradesh, represented through its Industries and Commerce Department, on the review, revision, negotiation and finalisation of a Memorandum of Understanding (MoU) with Kia India for establishing its second car manufacturing facility in the State under Phase II, involving a proposed investment of USD 2 billion. Kia had established its first car manufacturing facility in Andhra Pradesh in 2018, following the execution of a Memorandum ",
+    "law_firms": [
+      "TLH Advocates & Solicitors",
+      "Advocates & Solicitors"
+    ],
+    "transaction_types": [],
+    "people": [
+      {
+        "name": "Anshika Yadav",
+        "role": "Senior Associate",
+        "firm": "TLH Advocates & Solicitors"
+      }
+    ],
+    "published_at": "2026-11-30T16:02:44+05:30",
+    "keywords": [
+      "TLH Advocates & Solicitors",
+      "Government of Andhra Pradesh",
+      "Kia India"
+    ],
+    "deal_value": {
+      "raw": "USD 2 billion",
+      "currency": "USD",
+      "amount": 2000000000,
+      "amount_inr": 176000000000,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "body"
+    }
   }
 ]

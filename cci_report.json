@@ -1,6 +1,6 @@
 {
-  "filings": 1478,
-  "deals": 870,
+  "filings": 1481,
+  "deals": 886,
   "matched": [
     {
       "headline": "CAM advises Jindal Power on acquisition of 1320 MW thermal power plant in Haryana",
@@ -123,6 +123,24 @@
       "gap_days": -81
     },
     {
+      "headline": "Cyril Amarchand Mangaldas, Khaitan & Co act on merger of Happiest Minds into ITC Infotech",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/cyril-amarchand-mangaldas-khaitan-co-act-on-merger-of-happiest-minds-into-itc-infotech",
+      "reported": "2026-09-06",
+      "combination_no": "C-2026/09/1472",
+      "status": "Approved",
+      "notified": "2026-09-24",
+      "decided": "2026-12-02",
+      "summary_url": "https://www.cci.gov.in/combination/order/details/summary/1813/0/orders-section31",
+      "order_url": null,
+      "parties": "ITC Infotech India Limited and Happiest Minds Technologies Limited",
+      "confidence": "high",
+      "entities": [
+        "itc infotech",
+        "happiest minds technologies"
+      ],
+      "gap_days": 18
+    },
+    {
       "headline": "Trilegal advises GRT Jewellers on ₹1,034 crore stake acquisition in TBZ",
       "url": "https://www.barandbench.com/law-firms/dealstreet/trilegal-advises-grt-jewellers-on-1034-crore-stake-acquisition-in-tbz",
       "reported": "2026-09-10T11:42:32Z",
@@ -229,10 +247,10 @@
   ],
   "ambiguous": [],
   "reasons": {
-    "no-name-evidence": 261,
-    "type-gate": 522,
-    "evidence-below-threshold": 72,
-    "matched": 15
+    "no-name-evidence": 269,
+    "type-gate": 528,
+    "evidence-below-threshold": 73,
+    "matched": 16
   },
   "filing_claimed_by_several_deals": {
     "C-2025/06/1294": [

@@ -1,7 +1,7 @@
 {
-  "input_records": 966,
-  "output_records": 870,
-  "removed_duplicates": 96,
+  "input_records": 986,
+  "output_records": 886,
+  "removed_duplicates": 100,
   "merges_by_rule": {
     "same-url": 1,
     "headline-entities": 13,
@@ -9,11 +9,11 @@
     "nested-same-type": 11,
     "same-core-headline": 9,
     "ipo-draft-then-final": 2,
-    "same-team-same-issuer": 44,
-    "same-team-and-entities": 5,
+    "same-team-near-identical": 6,
+    "same-team-same-issuer": 45,
+    "same-team-and-entities": 6,
     "same-headline": 2,
-    "same-team-near-identical": 5,
-    "copied-text": 3,
+    "copied-text": 4,
     "nested-entities": 1
   },
   "merged_groups": [
@@ -234,6 +234,23 @@
           "headline": "Trilegal, Khaitan act on INDO-MIM ₹1,000 crore+ proposed IPO - Bar and Bench",
           "rules": [
             "ipo-draft-then-final"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/anagram-partners-khaitan-co-act-on-brookfields-17-billion-acquisition-of-pgp-glass-from-blackstone",
+        "headline": "Anagram Partners, Khaitan & Co act on Brookfield's $1.7 billion acquisition of PGP Glass from Blackstone"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/khaitan-co-advised-blackstone-sale-pgp-glass-brookfield-992156",
+          "headline": "Khaitan & Co Advised Blackstone On US$1.7 Billion Sale Of PGP Glass To Brookfield",
+          "rules": [
+            "same-team-same-issuer"
           ]
         }
       ]
@@ -548,6 +565,23 @@
           "rules": [
             "copied-text",
             "headline-entities"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/fox-mandal-associates-advises-kotak-mahindra-investments-on-extending-300-crore-to-adarsh-developers",
+        "headline": "Fox Mandal & Associates advises Kotak Mahindra Investments on extending ₹300 crore+ to Nambiar Ensemble Residential Projects"
+      },
+      "duplicates": [
+        {
+          "source": "Bar & Bench",
+          "url": "https://www.barandbench.com/law-firms/dealstreet/fox-mandal-associates-assists-nambiar-ensemble-residential-projects-on-acquisition-of-immovable-properties-in-karnataka",
+          "headline": "Fox Mandal & Associates assists Nambiar Ensemble Residential Projects on acquisition of immovable properties in Karnataka",
+          "rules": [
+            "same-team-near-identical"
           ]
         }
       ]
@@ -1017,6 +1051,23 @@
     {
       "kept": {
         "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/kochhar-co-advises-enersys-on-india-leg-of-its-global-acquisition-of-ultralife-corporation",
+        "headline": "Kochhar & Co advises EnerSys on India leg of its global acquisition of Ultralife Corporation"
+      },
+      "duplicates": [
+        {
+          "source": "LiveLaw",
+          "url": "https://www.livelaw.in/law-firms/deals/kochhar-co-advises-enersys-on-indian-law-aspects-of-its-proposed-global-acquisition-of-ultralife-corporation-560744",
+          "headline": "Kochhar & Co. Advises Enersys On Indian Law Aspects Of Its Proposed Global Acquisition Of Ultralife...",
+          "rules": [
+            "copied-text"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
         "url": "https://www.barandbench.com/law-firms/dealstreet/kochhar-co-advises-grip-fio-advisors-on-launch-of-grip-primeyield-i",
         "headline": "Kochhar & Co advises Grip FIO Advisors on launch of Grip PrimeYield – I"
       },
@@ -1333,6 +1384,23 @@
           "headline": "Trilegal Advised SBI Funds International (IFSC) On Launch Of Signature CIO Funds From GIFT City",
           "rules": [
             "nested-same-type"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/trilegal-assists-somerset-indus-capital-partners-in-cross-border-fund-formation-and-288-million-fundraise",
+        "headline": "Trilegal assists Somerset Indus Capital Partners in cross-border fund formation and $288 million fundraise"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/trilegal-somerset-indus-capital-partners-usd-288-million-healthcare-fundraise-991991",
+          "headline": "Trilegal Advised Somerset Indus Capital Partners On USD 288 Million Healthcare Fundraise",
+          "rules": [
+            "same-team-and-entities"
           ]
         }
       ]

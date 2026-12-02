@@ -28648,5 +28648,750 @@
         "firm": "Kochhar & Co"
       }
     ]
+  },
+  {
+    "headline": "Cyril Amarchand Mangaldas, Argus Partners act on Finnable ₹405 crore Series C fundraise",
+    "client": "Finnable",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-01T14:05:03Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/cyril-amarchand-mangaldas-argus-partners-act-on-finnable-405-crore-series-c-fundraise",
+    "snippet": "Finnable Credit Private Limited has raised ₹405 crore from a Series C fundraise led by Bharat Value Fund, with participation from Pratithi Investments and NK Squared, and exiting investors, Z47, TVS and Claypond. Cyril Amarchand Mangaldas advised Finnable on this fundraise. The transaction was led by Ratnadeep Roychowdhury (Partner). Argus Partners advised existing investor Claypond Capital Partners Private Limited on this fundraise. The transaction was led by Pallavi Kanakagiri (Partner), with ",
+    "law_firms": [
+      "Cyril Amarchand Mangaldas",
+      "Argus Partners"
+    ],
+    "transaction_types": [
+      "Series C",
+      "fundraise"
+    ],
+    "deal_value": {
+      "raw": "₹405 crore",
+      "currency": "INR",
+      "amount": 4050000000,
+      "amount_inr": 4050000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Ratnadeep Roychowdhury",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas",
+        "client": "Finnable"
+      },
+      {
+        "name": "Pallavi Kanakagiri",
+        "role": "Partner",
+        "firm": "Argus Partners"
+      },
+      {
+        "name": "Aradhana Pandit",
+        "role": "Associate",
+        "firm": "Argus Partners"
+      },
+      {
+        "name": "Shreya Jain",
+        "role": "Associate",
+        "firm": "Argus Partners"
+      }
+    ]
+  },
+  {
+    "headline": "Phoenix Legal advises Planetcast on acquisition of BroadStream Solutions",
+    "client": "Planetcast",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-01T14:04:16Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/phoenix-legal-advises-planetcast-on-acquisition-of-broadstream-solutions",
+    "snippet": "Planetcast Media Services Limited has acquired BroadStream Solutions, a global provider of integrated playout, captioning, subtitling and broadcast workflow solutions, with operations in the United Kingdom, the United States, Europe and other countries. Phoenix Legal advised Planetcast on this acquisition. The transaction was led by Pranav Srivastava (Partner), with support from Radhika Khanna (Senior Associate). Planetcast delivers cloud-native media, OTT, and broadcast solutions for global con",
+    "law_firms": [
+      "Phoenix Legal"
+    ],
+    "transaction_types": [
+      "acquisition"
+    ],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Pranav Srivastava",
+        "role": "Partner",
+        "firm": "Phoenix Legal",
+        "client": "Planetcast"
+      },
+      {
+        "name": "Radhika Khanna",
+        "role": "Senior Associate",
+        "firm": "Phoenix Legal",
+        "client": "Planetcast"
+      }
+    ]
+  },
+  {
+    "headline": "ELP advises Vihang Group on signing of two hotels with Radisson Group in Thane & Mira Bhayandar",
+    "client": "Vihang Group",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-01T11:13:43Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/elp-advises-vihang-group-on-signing-of-two-hotels-with-radisson-group-in-thane-mira-bhayandar",
+    "snippet": "Economic Laws Practice (ELP) advised the Vihang Group on the signing of Radisson Hotel Mumbai Thane and Radisson Hotel Mumbai Mira Bhayandar with the Radisson Group. The ELP team was led by Sujjain Talwar (Co-Founding Partner), and comprised Kriti Bhattacharya (Senior Associate) and Aayush Bhattacharya (Associate). The properties will feature 114 and 103 rooms, respectively, and form part of mixed-use developments integrating hospitality with commercial and retail spaces. The signings strengthen",
+    "law_firms": [
+      "Economic Laws Practice"
+    ],
+    "transaction_types": [],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Kriti Bhattacharya",
+        "role": "Senior Associate",
+        "firm": "Economic Laws Practice"
+      },
+      {
+        "name": "Aayush Bhattacharya",
+        "role": "Associate",
+        "firm": "Economic Laws Practice"
+      }
+    ]
+  },
+  {
+    "headline": "Fox Mandal & Associates assists Nambiar Ensemble Residential Projects on acquisition of immovable properties in Karnataka",
+    "client": "Nambiar Ensemble Residential Projects",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-01T11:13:24Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/fox-mandal-associates-assists-nambiar-ensemble-residential-projects-on-acquisition-of-immovable-properties-in-karnataka",
+    "snippet": "Nambiar Ensemble Residential Projects LLP has acquired immovable properties admeasuring approximately 104 acre out of 300+ acres, situated in Dommasandra and Kommasandra Village, Sarjapura -3 Hobli Anekal Taluk, Bangalore District, Karnataka. Fox Mandal & Associates advised Nambiar Ensemble Residential Projects on this acquisition. The Firm's role included comprehensive legal due diligence, title verification, and documentation and advisory support. Due diligence pertaining to the balance extent",
+    "law_firms": [
+      "Fox Mandal & Associates"
+    ],
+    "transaction_types": [
+      "acquisition"
+    ],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "ST Prashantha Kumar",
+        "role": "Senior Partner",
+        "firm": "Fox Mandal & Associates",
+        "client": "Nambiar Ensemble Residential Projects"
+      },
+      {
+        "name": "Adesh S",
+        "role": "Senior Associate",
+        "firm": "Fox Mandal & Associates",
+        "client": "Nambiar Ensemble Residential Projects"
+      },
+      {
+        "name": "Anjana Uday",
+        "role": "Senior Associate",
+        "firm": "Fox Mandal & Associates",
+        "client": "Nambiar Ensemble Residential Projects"
+      },
+      {
+        "name": "Nitesh Rao",
+        "role": "Associate",
+        "firm": "Fox Mandal & Associates",
+        "client": "Nambiar Ensemble Residential Projects"
+      },
+      {
+        "name": "Yashaswini Shettigar",
+        "role": "Associate",
+        "firm": "Fox Mandal & Associates",
+        "client": "Nambiar Ensemble Residential Projects"
+      },
+      {
+        "name": "Assessment Trainee Lavanya",
+        "role": "Associate",
+        "firm": "Fox Mandal & Associates",
+        "client": "Nambiar Ensemble Residential Projects"
+      }
+    ]
+  },
+  {
+    "headline": "CMS INDUSLAW, CMS advise Modine on spin-off and merger of its Performance Technologies business with Gentherm",
+    "client": "Modine",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-01T11:12:58Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/cms-induslaw-cms-advise-modine-on-spin-off-and-merger-of-its-performance-technologies-business-with-gentherm",
+    "snippet": "Modine, a global provider of thermal management solutions, has executed spin-off and merger of its Performance Technologies business with Gentherm in a Reverse Morris Trust transaction valued at approximately $1 billion. CMS INDUSLAW advised on the Indian law aspects of the global restructuring, which formed part of a multi-jurisdictional reorganisation spanning 11 jurisdictions across Europe and Asia. The mandate involved several interconnected corporate restructuring steps, with CMS INDUSLAW a",
+    "law_firms": [
+      "CMS INDUSLAW"
+    ],
+    "transaction_types": [
+      "merger"
+    ],
+    "deal_value": {
+      "raw": "approximately $1 billion",
+      "currency": "USD",
+      "amount": 1000000000,
+      "amount_inr": 88000000000,
+      "approx": true,
+      "fx_asof": "2026-09-01",
+      "source": "body"
+    },
+    "people": [
+      {
+        "name": "Shantanu Jindel",
+        "role": "Partner",
+        "firm": "CMS INDUSLAW"
+      },
+      {
+        "name": "Shweta Gupta",
+        "role": "Partner",
+        "firm": "CMS INDUSLAW"
+      }
+    ]
+  },
+  {
+    "headline": "Crane Ventures leads $14 million Series A fundraise of Green Aero; TT&A, Nilaya Legal, Anoma Legal advise",
+    "client": null,
+    "source": "Bar & Bench",
+    "published_at": "2026-11-30T11:04:34Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/crane-ventures-leads-14-million-series-a-fundraise-of-green-aero-tta-nilaya-legal-anoma-legal-advise",
+    "snippet": "Green Aero Propulsion Private Limited has raised $14 million from a Series A fundraise, led by Crane Ventures, with participation from 3one4 Capital, Antler Elevate and existing investors pi Ventures, Antler India and Rebalance. TT&A advised lead investor Crane Ventures on this fundraise. The transaction team consisted of Sachin Mehta (Partner), Swati Chauhan (Partner), Radhika Sarda (Senior Associate), Shreya Gupta (Associate) and Ruchi Tripathi (Company Secretary). Nilaya Legal advised Green A",
+    "law_firms": [
+      "Talwar Thakore & Associates"
+    ],
+    "transaction_types": [],
+    "deal_value": {
+      "raw": "$14 million",
+      "currency": "USD",
+      "amount": 14000000,
+      "amount_inr": 1232000000,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Sachin Mehta",
+        "role": "Partner",
+        "firm": "Talwar Thakore & Associates"
+      },
+      {
+        "name": "Swati Chauhan",
+        "role": "Partner",
+        "firm": "Talwar Thakore & Associates"
+      },
+      {
+        "name": "Radhika Sarda",
+        "role": "Senior Associate",
+        "firm": "Talwar Thakore & Associates"
+      },
+      {
+        "name": "Shreya Gupta",
+        "role": "Associate",
+        "firm": "Talwar Thakore & Associates"
+      }
+    ]
+  },
+  {
+    "headline": "GameChanger Law Advisors assists Speciale Invest and BYT Capital on investment in SUK-M",
+    "client": "Speciale Invest and BYT Capital",
+    "source": "Bar & Bench",
+    "published_at": "2026-11-30T11:03:39Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/gamechanger-law-advisors-assists-speciale-invest-and-byt-capital-on-investment-in-suk-m",
+    "snippet": "IYNS TechSolutions NX Private Limited, dba SUK-M, has raised capital from a pre-seed fundraise led by Speciale Invest and Navam Capital, with participation from BYT Capital and two angel investors. GameChanger Law Advisors represented lead investor Speciale Invest as well as BYT Capital on this fundraise. The Firm provided end-to-end support comprising legal due diligence, structuring, drafting, reviewing and negotiating the transaction documentation. The transaction team consisted of Samheeta R",
+    "law_firms": [
+      "GameChanger Law Advisors"
+    ],
+    "transaction_types": [
+      "investment"
+    ],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Samheeta Rao",
+        "role": "Senior Partner",
+        "firm": "GameChanger Law Advisors"
+      },
+      {
+        "name": "Kundana Sri Koppuravuri",
+        "role": "Associate",
+        "firm": "GameChanger Law Advisors"
+      }
+    ]
+  },
+  {
+    "headline": "Anagram Partners, Khaitan & Co act on Brookfield's $1.7 billion acquisition of PGP Glass from Blackstone",
+    "client": "Brookfield's",
+    "source": "Bar & Bench",
+    "published_at": "2026-11-30T07:20:58Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/anagram-partners-khaitan-co-act-on-brookfields-17-billion-acquisition-of-pgp-glass-from-blackstone",
+    "snippet": "Brookfield Asset Management has acquired PGP Glass Limited, a leading global specialty glass packaging manufacturer, from funds managed by Blackstone Private Equity for $1.7 billion. Anagram Partners advised Brookfield on this acquisition. The transaction team was led by Anchal Dhir (Partner) and Shubham Rastogi (Partner), and comprised Tanmaya Negi (Principal Associate), Varun Kannan (Senior Associate),  Swini Khara (Senior Associate), Associates Kripal Ghosh and Sudhanva Bharadwaj. The followi",
+    "law_firms": [
+      "Anagram Partners",
+      "Khaitan & Co"
+    ],
+    "transaction_types": [
+      "acquisition"
+    ],
+    "deal_value": {
+      "raw": "$1.7 billion",
+      "currency": "USD",
+      "amount": 1700000000,
+      "amount_inr": 149600000000,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Anchal Dhir",
+        "role": "Partner",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Shubham Rastogi",
+        "role": "Partner",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Tanmaya Negi",
+        "role": "Principal Associate",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Varun Kannan",
+        "role": "Senior Associate",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Swini Khara",
+        "role": "Senior Associate",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Kripal Ghosh",
+        "role": "Associate",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Sudhanva Bharadwaj",
+        "role": "Associate",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Yashvi M Jain",
+        "role": "Associate",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Aryan Shah",
+        "role": "Associate",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Mayuri Kalelkar",
+        "role": "Associate",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Yashasvi Kanodia",
+        "role": "Associate",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Aditi Sinha",
+        "role": "Associate",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Suroor Chandra",
+        "role": "Associate",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Palaq Vora",
+        "role": "Partner",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Kavya Nagamangala",
+        "role": "Associate",
+        "firm": "Anagram Partners",
+        "client": "Brookfield"
+      },
+      {
+        "name": "Simone Reis",
+        "role": "Partner",
+        "firm": "Anagram Partners"
+      },
+      {
+        "name": "Rishabh Chhabaria",
+        "role": "Senior Associate",
+        "firm": "Anagram Partners"
+      },
+      {
+        "name": "Shishir Jose Vayttaden",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Aditi Singhvi",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Atif Ahmed",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Kashish Gupta",
+        "role": "Associate",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Sandli Pawar",
+        "role": "Associate",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Anika Kumar",
+        "role": "Associate",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Farhanaz Hazari",
+        "role": "Associate",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Avantika Singh",
+        "role": "Associate",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Anisha Chand",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Siddharth Pravin Bagul",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Manisha Shroff",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Rajshekhar Upadhyaya",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Siddhant Gajendra Shetty",
+        "role": "Senior Associate",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Mayank Jain",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Vikram Naik",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Shantanu Singh",
+        "role": "Associate",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Mudit Shah",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Nidhi Kantibhai Marakana",
+        "role": "Associate",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Vinay Joy",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      },
+      {
+        "name": "Tanvi Uday Shetty",
+        "role": "Associate",
+        "firm": "Khaitan & Co",
+        "client": "Blackstone"
+      }
+    ]
+  },
+  {
+    "headline": "Shardul Amarchand Mangaldas acts on Crystal Crop Protection ₹455 crore IPO",
+    "client": "Crystal Crop Protection",
+    "source": "Bar & Bench",
+    "published_at": "2026-11-30T07:19:58Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/shardul-amarchand-mangaldas-acts-on-crystal-crop-protection-455-crore-ipo",
+    "snippet": "Crystal Crop Protection Limited has raised ₹455.716 crore from an initial public offering of equity shares comprising a fresh issue aggregating to ₹355.003 crore and an offer for sale aggregating to ₹100.713 crore. Shardul Amarchand Mangaldas & Co advised Crystal Crop Protection and its promoter selling shareholder, Ankur Aggarwal, on this IPO. The team advising the Company comprised Sayantan Dutta (Partner), Trishita Dasgupta (Partner), Ankur Verma (Principal Associate), Rishika Kharbanda (Seni",
+    "law_firms": [
+      "Shardul Amarchand Mangaldas & Co"
+    ],
+    "transaction_types": [
+      "IPO"
+    ],
+    "deal_value": {
+      "raw": "₹455 crore",
+      "currency": "INR",
+      "amount": 4550000000,
+      "amount_inr": 4550000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Sayantan Dutta",
+        "role": "Partner",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Trishita Dasgupta",
+        "role": "Partner",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Ankur Verma",
+        "role": "Principal Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Rishika Kharbanda",
+        "role": "Senior Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Bhoomika Gupta",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Dipti Tharwani",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Manjari Tyagi",
+        "role": "Partner",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Jheel Bhargava",
+        "role": "Senior Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Bhumika Panigrahi",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      }
+    ]
+  },
+  {
+    "headline": "Trilegal assists Somerset Indus Capital Partners in cross-border fund formation and $288 million fundraise",
+    "client": "Somerset Indus Capital Partners in cross-border fund formation and",
+    "source": "Bar & Bench",
+    "published_at": "2026-11-30T07:19:31Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/trilegal-assists-somerset-indus-capital-partners-in-cross-border-fund-formation-and-288-million-fundraise",
+    "snippet": "Somerset Indus Capital Partners has established its third India-focused healthcare fund, along with an associated offshore feeder fund in Mauritius. The fund successfully achieved a final close of approximately $288 million, surpassing its initial fundraising target of $250 million, with participation from a diverse pool of domestic and international institutional investors. Trilegal advised Somerset Indus Capital Partners on the fund formation and fundraise. The Asset Management & Funds Team wa",
+    "law_firms": [
+      "Trilegal"
+    ],
+    "transaction_types": [
+      "fundraise"
+    ],
+    "deal_value": {
+      "raw": "$288 million",
+      "currency": "USD",
+      "amount": 288000000,
+      "amount_inr": 25344000000,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Pallabi Ghosal",
+        "role": "Partner",
+        "firm": "Trilegal",
+        "client": "Somerset Indus Capital Partners"
+      },
+      {
+        "name": "Ananya Sonthalia",
+        "role": "Partner",
+        "firm": "Trilegal",
+        "client": "Somerset Indus Capital Partners"
+      },
+      {
+        "name": "Hetvi Doshi",
+        "role": "Counsel",
+        "firm": "Trilegal",
+        "client": "Somerset Indus Capital Partners"
+      },
+      {
+        "name": "Debargha Mukherjee",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Somerset Indus Capital Partners"
+      }
+    ]
+  },
+  {
+    "headline": "JSA advises 360 ONE Alternates on ₹2,790 crore investment in Adani Airports",
+    "client": "360 ONE Alternates",
+    "source": "Bar & Bench",
+    "published_at": "2026-11-30T07:19:04Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/jsa-advises-360-one-alternates-on-2790-crore-investment-in-adani-airports",
+    "snippet": "360 One Alternates Asset Management Limited, through its funds and affiliates, has made an investment of ₹2,790 crore (~$300 million) in Adani Airport Holdings Limited. JSA Advocates & Solicitors advised 360 One Alternates on this transaction. The transaction team consisted of Vikram Raghani (Lead Partner), Sayan Ghose (Partner), Farah Titina (Principal Associate), Manoj Mohapatra (Principal Associate), Associates Megh Panchal, Yagnesh Sharma, Shaan Mamta Bhatt, Pranjal Shorey, Wyoma Chudasama a",
+    "law_firms": [
+      "JSA Advocates & Solicitors"
+    ],
+    "transaction_types": [
+      "investment"
+    ],
+    "deal_value": {
+      "raw": "₹2,790 crore",
+      "currency": "INR",
+      "amount": 27900000000,
+      "amount_inr": 27900000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Sayan Ghose",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Farah Titina",
+        "role": "Principal Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Manoj Mohapatra",
+        "role": "Principal Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Megh Panchal",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Yagnesh Sharma",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Shaan Mamta Bhatt",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Pranjal Shorey",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Wyoma Chudasama",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Aditi Yadav",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Varghese Thomas",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Kunal Bilaney",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Rupal Dugar",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Poonam Verma Sengupta",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Sakshi Kapoor",
+        "role": "Principal Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Palash Moolchandani",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Vaibhav Choukse",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Ela Bali",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Aditi Khanna",
+        "role": "Principal Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Faiz Siddiqui",
+        "role": "Senior Associate",
+        "firm": "JSA Advocates & Solicitors"
+      }
+    ]
   }
 ]
