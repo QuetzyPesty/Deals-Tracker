@@ -29393,5 +29393,747 @@
         "firm": "JSA Advocates & Solicitors"
       }
     ]
+  },
+  {
+    "headline": "SAM, Khaitan, Latham & Watkins act as legal counsel on Razorpay’s proposed IPO with ₹2,700 cr fresh issue",
+    "client": null,
+    "source": "Bar & Bench",
+    "published_at": "2026-12-04T07:06:19Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/sam-khaitan-latham-watkins-act-as-legal-counsel-on-razorpays-proposed-ipo-with-2700-cr-fresh-issue",
+    "snippet": "Shardul Amarchand Mangaldas & Co has acted as the Indian legal counsel to Razorpay Software Limited and its promoter-selling shareholders, Harshil Mathur and Shashank Kumar, in the company's proposed initial public offering (IPO). SAM's capital markets team included Partner Prashant Gupta; Partner Trishita Dasgupta ; Senior Associates Harini Jambunathan and Anoushka PV; and Associate Gouri Mahabalshetti. SAM's fintech team included Senior Associate Purva Anand, Senior Associate, and Associate Dh",
+    "law_firms": [
+      "Shardul Amarchand Mangaldas & Co",
+      "Khaitan & Co",
+      "Latham & Watkins"
+    ],
+    "transaction_types": [],
+    "deal_value": {
+      "raw": "₹2,700 cr",
+      "currency": "INR",
+      "amount": 27000000000,
+      "amount_inr": 27000000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Harini Jambunathan",
+        "role": "Senior Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Prashant Gupta",
+        "role": "Partner",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Trishita Dasgupta",
+        "role": "Partner",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Gouri Mahabalshetti",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Purva Anand",
+        "role": "Senior Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Dhwanit Rathor",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Aditya Cherian",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Tishita Mukherjee",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Rajiv Gupta",
+        "role": "Partner",
+        "firm": "Latham & Watkins"
+      }
+    ]
+  },
+  {
+    "headline": "Saraf and Partners acts for Resilient on Paytm block trade of ₹2,233 crore",
+    "client": null,
+    "source": "Bar & Bench",
+    "published_at": "2026-12-04T06:59:52Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/saraf-and-partners-acts-for-resilient-on-paytm-block-trade-of-2233-crore",
+    "snippet": "Resilient Asset Management B V, an entity associated with Vijay Shekhar Sharma, CEO & MD of One97 Communications Limited (Paytm) has made a sale of 1.98% of Paytm’s equity share capital through a block trade executed on the stock exchanges. The transaction involved an aggregate consideration of approximately ₹2,233 crore. Saraf and Partners acted as legal counsel to Resilient on this transaction. The Firm provided end-to-end advice, including the negotiation and execution of transaction document",
+    "law_firms": [
+      "Saraf and Partners"
+    ],
+    "transaction_types": [],
+    "deal_value": {
+      "raw": "₹2,233 crore",
+      "currency": "INR",
+      "amount": 22330000000,
+      "amount_inr": 22330000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Sahil Arora",
+        "role": "Partner",
+        "firm": "Saraf and Partners",
+        "client": "Resilient"
+      },
+      {
+        "name": "Anuj Garg",
+        "role": "Senior Associate",
+        "firm": "Saraf and Partners",
+        "client": "Resilient"
+      },
+      {
+        "name": "Samiksha Bhargava",
+        "role": "Associate",
+        "firm": "Saraf and Partners",
+        "client": "Resilient"
+      },
+      {
+        "name": "Sonia Mangtani",
+        "role": "Associate",
+        "firm": "Saraf and Partners",
+        "client": "Resilient"
+      },
+      {
+        "name": "Vaibhav Kakkar",
+        "role": "Senior Partner",
+        "firm": "Saraf and Partners",
+        "client": "Resilient"
+      }
+    ]
+  },
+  {
+    "headline": "Trilegal, Dentons Link Legal, Duane Morris & Selvam act on Mahanadi Coalfields ₹8,981 crore IPO",
+    "client": "Mahanadi Coalfields",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-04T06:59:05Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/trilegal-dentons-link-legal-duane-morris-selvam-act-on-mahanadi-coalfields-8981-crore",
+    "snippet": "Mahanadi Coalfields Limited has successfully listed for an initial public offering of equity shares consisting entirely of an offer for sale from its promoter selling shareholder Coal India Limited, aggregating to ₹8,981.12 crore. Trilegal advised Mahanadi Coalfields and the promoter selling shareholder Coal India on this IPO. The Capital Markets team was led by Richa Choudhary (Partner) and Maitreya Rajurkar (Partner), and comprised Aayush Khandelwal (Senior Associate), Associates Arnab Goswami",
+    "law_firms": [
+      "Trilegal",
+      "Dentons Link Legal",
+      "Duane Morris & Selvam"
+    ],
+    "transaction_types": [
+      "IPO"
+    ],
+    "deal_value": {
+      "raw": "₹8,981 crore",
+      "currency": "INR",
+      "amount": 89810000000,
+      "amount_inr": 89810000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Richa Choudhary",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Maitreya Rajurkar",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Aayush Khandelwal",
+        "role": "Senior Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Arnab Goswami",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Samruddhi Varma",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Sakshi Nalawade",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Neeraj Menon",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Nandini Bimbraw",
+        "role": "Associate",
+        "firm": "Trilegal"
+      }
+    ]
+  },
+  {
+    "headline": "Samara, Norwest jointly acquire controlling stake in DP Chocolates for ₹650 crore; JSA, SAM advise",
+    "client": null,
+    "source": "Bar & Bench",
+    "published_at": "2026-12-04T06:58:13Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/samara-norwest-jointly-acquire-controlling-stake-in-dp-chocolates-for-650-crore-jsa-sam-advise",
+    "snippet": "Samara Alternate Investment Fund and Norwest Capital, LLC have jointly acquired a controlling stake in DP Chocolates Private Limited for ₹650 crore. JSA Advocates & Solicitors advised DP Chocolates on this transaction. The Firm provided comprehensive transactional and strategic advisory support across all stages of the transaction. The transaction was led by Vikram Raghani (Partner) and Birbahadur Sachar (Partner), with support from Vwastav Ghosh (Partner) Anamika Ballewar (Principal Associate),",
+    "law_firms": [
+      "JSA Advocates & Solicitors",
+      "Shardul Amarchand Mangaldas & Co"
+    ],
+    "transaction_types": [],
+    "deal_value": {
+      "raw": "₹650 crore",
+      "currency": "INR",
+      "amount": 6500000000,
+      "amount_inr": 6500000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Vikram Raghani",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "DP Chocolates"
+      },
+      {
+        "name": "Birbahadur Sachar",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "DP Chocolates"
+      },
+      {
+        "name": "Vwastav Ghosh",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "DP Chocolates"
+      },
+      {
+        "name": "Anamika Ballewar",
+        "role": "Principal Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "DP Chocolates"
+      },
+      {
+        "name": "Reshma Oak",
+        "role": "Principal Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "DP Chocolates"
+      },
+      {
+        "name": "Tavishi Chandra",
+        "role": "Senior Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "DP Chocolates"
+      },
+      {
+        "name": "Samika Pachouly",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "DP Chocolates"
+      },
+      {
+        "name": "Krishna Giri Nair",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "DP Chocolates"
+      },
+      {
+        "name": "Rashika Sharda",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "DP Chocolates"
+      },
+      {
+        "name": "Ankitaa N",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "DP Chocolates"
+      },
+      {
+        "name": "Bharat Bhushan Sharma",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Mohit Aggarwal",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Kajal Kashyap",
+        "role": "Senior Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Jay Gandhi",
+        "role": "Partner",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Samara Capital"
+      },
+      {
+        "name": "Natalee Nanda",
+        "role": "Partner",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Samara Capital"
+      },
+      {
+        "name": "Ankit Parekh",
+        "role": "Senior Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Samara Capital"
+      },
+      {
+        "name": "Akhil Ramesh",
+        "role": "Senior Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Samara Capital"
+      },
+      {
+        "name": "Kareena Sobti",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Samara Capital"
+      },
+      {
+        "name": "Aayush Bafna",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Samara Capital"
+      },
+      {
+        "name": "Likhita Agrawal",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Samara Capital"
+      },
+      {
+        "name": "Jay Sureka",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Samara Capital"
+      },
+      {
+        "name": "Margi Oza",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Samara Capital"
+      },
+      {
+        "name": "Nitika Dwivedi",
+        "role": "Partner",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Devarsh Kotak",
+        "role": "Senior Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      {
+        "name": "Saachi Kale",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      }
+    ]
+  },
+  {
+    "headline": "ELP advises HRB Group on signing of a 31-key premium wilderness retreat on the edge of Nagarhole National Park",
+    "client": "HRB Group",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-04T06:57:48Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/elp-advises-hrb-group-on-signing-of-a-31-key-premium-wilderness-retreat-on-the-edge-of-nagarhole-national-park",
+    "snippet": "Economic Laws Practice (ELP) has advised HRB Group on the signing of the hotel Mantis Nagarhole, a 31-key premium wilderness retreat on the edge of Karnataka’s Nagarhole National Park, marking the brand’s debut in India. The transaction was led by Sujjain Talwar (Co-Founding Partner), with support from Kriti Bhattacharya (Senior Associate) and Aayush Bhattacharya (Associate). Set on the edge of the Nagarhole Tiger Reserve within the Nilgiri Biosphere Reserve, the 31-key premium eco-retreat is sc",
+    "law_firms": [
+      "Economic Laws Practice"
+    ],
+    "transaction_types": [],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Kriti Bhattacharya",
+        "role": "Senior Associate",
+        "firm": "Economic Laws Practice"
+      },
+      {
+        "name": "Aayush Bhattacharya",
+        "role": "Associate",
+        "firm": "Economic Laws Practice"
+      }
+    ]
+  },
+  {
+    "headline": "CMS INDUSLAW advises Bosch on sale of stake in AI Shield to Protectt.AI",
+    "client": "Bosch",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-04T06:57:18Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/cms-induslaw-advises-bosch-on-sale-of-stake-in-ai-shield-to-protecttai",
+    "snippet": "Bosch Software Technologies Private Limited has sold off its majority stake in AI Shield Private Limited to Protectt.AI Labs Private Limited. CMS INDUSLAW advised both Bosch and AI Shield on this transaction. The transaction team consisted of Revathy Muralidharan (Partner), Anurag Shankar Prasad (Principal Associate), Surbhi Joshi (Principal Associate), Wilfred Synrem (Senior Associate) and Hardik Khattar (Associate). Suneeth Katarki (Founding & Senior Partner) provided strategic inputs. Competi",
+    "law_firms": [
+      "CMS INDUSLAW"
+    ],
+    "transaction_types": [],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Revathy Muralidharan",
+        "role": "Partner",
+        "firm": "CMS INDUSLAW"
+      },
+      {
+        "name": "Anurag Shankar Prasad",
+        "role": "Principal Associate",
+        "firm": "CMS INDUSLAW"
+      },
+      {
+        "name": "Surbhi Joshi",
+        "role": "Principal Associate",
+        "firm": "CMS INDUSLAW"
+      },
+      {
+        "name": "Wilfred Synrem",
+        "role": "Senior Associate",
+        "firm": "CMS INDUSLAW"
+      },
+      {
+        "name": "Hardik Khattar",
+        "role": "Associate",
+        "firm": "CMS INDUSLAW"
+      },
+      {
+        "name": "Unnati Agrawal",
+        "role": "Partner",
+        "firm": "CMS INDUSLAW"
+      },
+      {
+        "name": "Vrinda Nagpal",
+        "role": "Principal Associate",
+        "firm": "CMS INDUSLAW"
+      }
+    ]
+  },
+  {
+    "headline": "Shardul Amarchand Mangaldas, HSF Kramer, TT&A, Baker Mckenzie act on British American Tobacco's complete exit from ITC Hotels",
+    "client": "British American Tobacco's complete exit from ITC Hotels",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-03T03:12:22Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/shardul-amarchand-mangaldas-tta-baker-mckenzie-act-on-british-american-tobaccos-complete-exit-from-itc-hotels",
+    "snippet": "British American Tobacco p.l.c. has made a strategic divestment of the entire remaining shareholding of approximately 6.3% held by its wholly owned subsidiary, Tobacco Manufacturers (India) Limited, in ITC Hotels Limited, resulting in BAT's complete exit from ITC Hotels. The block deal, valued at approximately ₹23.4 billion (US$251 million), was undertaken through a secondary sale to institutional investors on the stock exchanges by way of an accelerated bookbuild process, with Jefferies India P",
+    "law_firms": [
+      "Shardul Amarchand Mangaldas & Co",
+      "Herbert Smith Freehills Kramer",
+      "Talwar Thakore & Associates",
+      "Baker McKenzie",
+      "HSF Kramer"
+    ],
+    "transaction_types": [],
+    "deal_value": {
+      "raw": "approximately ₹23.4 billion",
+      "currency": "INR",
+      "amount": 23400000000,
+      "amount_inr": 23400000000,
+      "approx": true,
+      "fx_asof": null,
+      "source": "body"
+    },
+    "people": [
+      {
+        "name": "Manjari Tyagi",
+        "role": "Partner",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "BAT"
+      },
+      {
+        "name": "Deepika Goyal",
+        "role": "Counsel",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "BAT"
+      },
+      {
+        "name": "Doorva Tripathi",
+        "role": "Senior Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "BAT"
+      },
+      {
+        "name": "Kashvi Vachhani",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "BAT"
+      },
+      {
+        "name": "Alex Kay",
+        "role": "Partner",
+        "firm": "Herbert Smith Freehills",
+        "client": "British American Tobacco"
+      },
+      {
+        "name": "Sarah Ries-Coward",
+        "role": "Partner",
+        "firm": "Herbert Smith Freehills",
+        "client": "British American Tobacco"
+      },
+      {
+        "name": "Thomas Vaughan",
+        "role": "Counsel",
+        "firm": "Herbert Smith Freehills",
+        "client": "British American Tobacco"
+      },
+      {
+        "name": "Katerina Jovanovska",
+        "role": "Senior Associate",
+        "firm": "Herbert Smith Freehills",
+        "client": "British American Tobacco"
+      },
+      {
+        "name": "Tom O'Neill",
+        "role": "Partner",
+        "firm": "Herbert Smith Freehills"
+      },
+      {
+        "name": "Megan Gray",
+        "role": "Senior Associate",
+        "firm": "Herbert Smith Freehills"
+      },
+      {
+        "name": "Abhinav Kumar",
+        "role": "Partner",
+        "firm": "Talwar Thakore & Associates",
+        "client": "Jefferies India"
+      },
+      {
+        "name": "Indira Satish",
+        "role": "Senior Associate",
+        "firm": "Talwar Thakore & Associates",
+        "client": "Jefferies India"
+      },
+      {
+        "name": "Mithun V. Thanks",
+        "role": "Partner",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "source": "ner"
+      }
+    ]
+  },
+  {
+    "headline": "DSK Legal advises Gnan Circle on equity investment in Exatron",
+    "client": "Gnan Circle",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-03T03:11:14Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/dsk-legal-advises-gnan-circle-on-equity-investment-in-exatron",
+    "snippet": "Gnan Circle Investment Trust and its affiliate has made strategic growth equity investment in Exatron Servers Manufacturing Private Limited. DSK Legal advised Gnan Circle and its affiliate on all legal aspects of the transaction, including due diligence, review and negotiation of the transaction documentation, finalisation of the transaction documents, and providing legal support through to the successful closing of the transaction. The transaction was led by Sameena Chatrapathy (Partner) along ",
+    "law_firms": [
+      "DSK Legal"
+    ],
+    "transaction_types": [
+      "investment"
+    ],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Sameena Chatrapathy",
+        "role": "Partner",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Vignesh Adithyan",
+        "role": "Senior Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Arathi Vinod",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Antonio Jennipher Harriet",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Malini Satheese",
+        "role": "Senior Associate",
+        "firm": "DSK Legal"
+      }
+    ]
+  },
+  {
+    "headline": "Vidhigya Associates advises Modi family on additional stake acquisition and open offer for The South India Paper Mills",
+    "client": "Modi family",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-03T03:08:59Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/vidhigya-associates-advises-modi-family-on-additional-stake-acquisition-and-open-offer-for-the-south-india-paper-mills",
+    "snippet": "Vidhigya Associates, Advocates has advised the Modi family, as acquirers together with persons acting in concert, on the acquisition of a further stake in The South India Paper Mills Limited from the selling shareholders, and on the resulting mandatory open offer to the company's public shareholders under the SEBI Takeovers Regulations, 2011. The firm advised on the transaction documents for the share acquisition, as well as on all aspects of compliance with the Takeover Regulations. This covere",
+    "law_firms": [
+      "Vidhigya Associates"
+    ],
+    "transaction_types": [
+      "acquisition",
+      "stake acquisition"
+    ],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Hitesh Agrawal",
+        "role": "Partner",
+        "firm": "Vidhigya Associates"
+      },
+      {
+        "name": "Dev Bhanushali",
+        "role": "Associate",
+        "firm": "Vidhigya Associates"
+      },
+      {
+        "name": "Rahul Pandey",
+        "role": "Managing Partner",
+        "firm": "Vidhigya Associates"
+      }
+    ]
+  },
+  {
+    "headline": "Fox Mandal & Associates advises Mission of Mercy Hospital to partner with Narayana Health for its Park Street hospital",
+    "client": "Mission of Mercy Hospital to partner with Narayana Health for its Park Street hospital",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-03T03:02:22Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/fox-mandal-associates-advises-mission-of-mercy-hospital-to-partner-with-narayana-health-for-its-park-street-hospital",
+    "snippet": "Mission of Mercy Hospital & Research Centre has entered into an operation and management agreement with Narayana Health for Mission of Mercy’s hospital and research centre on Park Street, Kolkata. The agreement was entered into by Narayana Health with Mission of Mercy and The Assemblies of God of North India. Under the agreement, Narayana Health has been appointed on an exclusive, long-term basis to run, manage, operate, direct and control the hospital. The arrangement does not confer ownership,",
+    "law_firms": [
+      "Fox Mandal & Associates"
+    ],
+    "transaction_types": [],
+    "deal_value": {
+      "raw": "₹100 crore",
+      "currency": "INR",
+      "amount": 1000000000,
+      "amount_inr": 1000000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "body"
+    },
+    "people": [
+      {
+        "name": "Orijit Chatterjee",
+        "role": "Partner",
+        "firm": "Fox Mandal & Associates",
+        "client": "Mission of Mercy Hospital"
+      },
+      {
+        "name": "Swati Dalmia",
+        "role": "Partner",
+        "firm": "Fox Mandal & Associates",
+        "client": "Mission of Mercy Hospital"
+      },
+      {
+        "name": "Harini Raman",
+        "role": "Associate",
+        "firm": "Fox Mandal & Associates",
+        "client": "Mission of Mercy Hospital"
+      }
+    ]
+  },
+  {
+    "headline": "DMD Advocates, EY Law Ireland advise Carbery Group on strategic investment in Bayfield Food Ingredients",
+    "client": "Carbery Group",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-03T03:01:31Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/dmd-advocates-ey-law-ireland-advise-carbery-group-on-strategic-investment-in-bayfield-food-ingredients",
+    "snippet": "Carbery Group, a global food and ingredients producer headquartered in Ireland, has made a strategic investment in Bayfield Food Ingredients Private Limited, an innovative flavour and ingredients company serving customers across India and the South Asia region. DMD Advocates acted as Indian legal counsel to Carbery, leading the drafting, negotiation, and finalisation of the transaction documents, as well as conducting legal due diligence. The transaction was led by Tarinee Sudan (Partner), along",
+    "law_firms": [
+      "DMD Advocates",
+      "EY Law Ireland"
+    ],
+    "transaction_types": [
+      "investment"
+    ],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Tarinee Sudan",
+        "role": "Partner",
+        "firm": "DMD Advocates"
+      },
+      {
+        "name": "Shubhangi Bhatnagar",
+        "role": "Counsel",
+        "firm": "DMD Advocates"
+      },
+      {
+        "name": "Aditi Kumari",
+        "role": "Senior Associate",
+        "firm": "DMD Advocates"
+      },
+      {
+        "name": "Udit Kapoor",
+        "role": "Senior Associate",
+        "firm": "DMD Advocates"
+      },
+      {
+        "name": "Rohan Chatterjee",
+        "role": "Associate",
+        "firm": "DMD Advocates"
+      }
+    ]
+  },
+  {
+    "headline": "Kochhar & Co assists S.R. Foundation on proposed investment in Rio Innobev",
+    "client": "S.R. Foundation",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-03T03:00:46Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/kochhar-co-assists-sr-foundation-on-proposed-investment-in-rio-innobev",
+    "snippet": "S.R. Foundation is set to make an investment in Rio Innobev Private Limited, structured as a phased investment involving both a subscription to newly issued shares and the acquisition of shares from existing shareholders, with implementation across multiple tranches. Kochhar & Co advised S.R. Foundation on the structuring and documentation of the transaction and its implementation across the tranches. The transaction team was led by Ketan Mukhija (Partner), and comprised Deepanshi Trivedi (Senio",
+    "law_firms": [
+      "Kochhar & Co"
+    ],
+    "transaction_types": [
+      "investment"
+    ],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Ketan Mukhija",
+        "role": "Partner",
+        "firm": "Kochhar & Co",
+        "client": "S.R"
+      },
+      {
+        "name": "Deepanshi Trivedi",
+        "role": "Senior Associate",
+        "firm": "Kochhar & Co",
+        "client": "S.R"
+      },
+      {
+        "name": "Aditya Chadha",
+        "role": "Associate",
+        "firm": "Kochhar & Co",
+        "client": "S.R"
+      },
+      {
+        "name": "Vrinda Taneja",
+        "role": "Associate",
+        "firm": "Kochhar & Co",
+        "client": "S.R"
+      },
+      {
+        "name": "Anshu Gupta",
+        "role": "Associate",
+        "firm": "Kochhar & Co",
+        "client": "S.R"
+      }
+    ]
   }
 ]
