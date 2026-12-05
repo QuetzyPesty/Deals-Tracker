@@ -1,6 +1,6 @@
 {
   "filings": 1481,
-  "deals": 899,
+  "deals": 905,
   "matched": [
     {
       "headline": "CAM advises Jindal Power on acquisition of 1320 MW thermal power plant in Haryana",
@@ -247,8 +247,8 @@
   ],
   "ambiguous": [],
   "reasons": {
-    "no-name-evidence": 273,
-    "type-gate": 536,
+    "no-name-evidence": 278,
+    "type-gate": 537,
     "evidence-below-threshold": 74,
     "matched": 16
   },

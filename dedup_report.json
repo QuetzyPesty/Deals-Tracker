@@ -1,7 +1,7 @@
 {
-  "input_records": 1002,
-  "output_records": 899,
-  "removed_duplicates": 103,
+  "input_records": 1009,
+  "output_records": 905,
+  "removed_duplicates": 104,
   "merges_by_rule": {
     "same-url": 1,
     "headline-entities": 13,
@@ -10,7 +10,7 @@
     "same-core-headline": 10,
     "ipo-draft-then-final": 2,
     "same-team-near-identical": 6,
-    "same-team-same-issuer": 46,
+    "same-team-same-issuer": 47,
     "same-team-and-entities": 7,
     "same-headline": 2,
     "copied-text": 4,
@@ -1435,6 +1435,23 @@
           "headline": "Trilegal Advised Somerset Indus Capital Partners On USD 288 Million Healthcare Fundraise",
           "rules": [
             "same-team-and-entities"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/trilegal-cms-induslaw-act-on-foodlink-360-crore-ipo",
+        "headline": "Trilegal, CMS INDUSLAW act on Foodlink ₹360 crore IPO"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/trilegal-advised-foodlink-fb-holdings-india-inr-3607-million-ipo-992294",
+          "headline": "Trilegal Advised Foodlink F&B Holdings India On Its INR 3,607.56 Million IPO",
+          "rules": [
+            "same-team-same-issuer"
           ]
         }
       ]
