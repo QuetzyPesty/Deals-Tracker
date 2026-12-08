@@ -1,10 +1,10 @@
 {
-  "input_records": 1009,
-  "output_records": 905,
-  "removed_duplicates": 104,
+  "input_records": 1022,
+  "output_records": 917,
+  "removed_duplicates": 105,
   "merges_by_rule": {
     "same-url": 1,
-    "headline-entities": 13,
+    "headline-entities": 14,
     "same-slug": 4,
     "nested-same-type": 11,
     "same-core-headline": 10,
@@ -555,6 +555,23 @@
           "headline": "DSK Legal Advised Stride Ventures Debt Fund 4 On Investment In Buildmex-Infra Private Limited",
           "rules": [
             "nested-same-type"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Legal Era",
+        "url": "https://www.legaleraonline.com/deal-street/trilegal-advised-cygnus-medicare-investment-deep-hospital-992455",
+        "headline": "Trilegal Advised Cygnus Medicare On Its Investment In Deep Hospital"
+      },
+      "duplicates": [
+        {
+          "source": "Bar & Bench",
+          "url": "https://www.barandbench.com/law-firms/dealstreet/dsk-legal-trilegal-act-on-deep-hospital-securing-investment-from-ujala-cygnus",
+          "headline": "DSK Legal, Trilegal act on Deep Hospital securing investment from Ujala Cygnus",
+          "rules": [
+            "headline-entities"
           ]
         }
       ]

@@ -30368,5 +30368,258 @@
         "client": "Zydus Pharmaceuticals UK"
       }
     ]
+  },
+  {
+    "headline": "JSA advises Acme Formulation founder Viral Shah on stake sale to BDR Pharma",
+    "client": "Acme Formulation founder Viral Shah",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-07T11:15:52Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/jsa-advises-acme-formulation-founder-viral-shah-on-stake-sale-to-bdr-pharma",
+    "snippet": "Viral Shah, the founder of Acme Formulation Private Limited, is set to exit from Acme through the sale of his shareholding to BDR Pharmaceuticals International Private Limited. As part of the transaction, BDR Pharma will acquire Acme's oral solid formulations business and its subsidiaries from the existing shareholders i.e., Viral Shah and PAG. JSA Advocates and Solicitors advised Viral Shah on this transaction. The transaction was led by Sidharrth Shankar (Partner), along with Prakriti Jaiswal ",
+    "law_firms": [
+      "JSA Advocates & Solicitors"
+    ],
+    "transaction_types": [],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Sidharrth Shankar",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "Viral Shah"
+      },
+      {
+        "name": "Prakriti Jaiswal",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "Viral Shah"
+      },
+      {
+        "name": "Rishika Agarwal",
+        "role": "Senior Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "Viral Shah"
+      },
+      {
+        "name": "Mohammad Zaid",
+        "role": "Senior Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "Viral Shah"
+      }
+    ]
+  },
+  {
+    "headline": "CMS INDUSLAW advises Flair on bulk share sale",
+    "client": "Flair",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-07T11:15:18Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/cms-induslaw-advises-flair-on-bulk-share-sale",
+    "snippet": "Certain promoters of Flair Writing Industries Limited have made a sale of 3,800,000 equity shares of the Company through the bulk trade, to facilitate compliance with the minimum public shareholding requirement. CMS INDUSLAW advised Flair, the promoters as well as the broker Nuvama Wealth Management Limited on this transaction. The transaction team consisted of Mathew Thomas (Partner), Anjanesh Vatsa (Principal Associate) and Khushi Dua (Associate). If you would like your Deals, Columns, Press R",
+    "law_firms": [
+      "CMS INDUSLAW"
+    ],
+    "transaction_types": [],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Mathew Thomas",
+        "role": "Partner",
+        "firm": "CMS INDUSLAW"
+      },
+      {
+        "name": "Anjanesh Vatsa",
+        "role": "Principal Associate",
+        "firm": "CMS INDUSLAW"
+      },
+      {
+        "name": "Khushi Dua",
+        "role": "Associate",
+        "firm": "CMS INDUSLAW"
+      }
+    ]
+  },
+  {
+    "headline": "Antares Legal advises Vegapay on Series A fundraise",
+    "client": "Vegapay",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-07T10:29:14Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/antares-legal-advises-vegapay-on-series-a-fundraise",
+    "snippet": "Vegapay Technology Private Limited has raised $10 million from a Series A fundraise co-led by Vertex Ventures and Prosus, with participation from existing investors Elevation Capital and Eximius Ventures. Antares Legal advised Vegapay on this fundraise. The transaction team consisted of Siddharth Bhavnani (Partner), Mehak Khanna (Partner), Aditya Khandelwal (Principal Associate) and Arshdeep Singh (Associate). Vegapay is a B2B fintech infrastructure company that provides software platforms for b",
+    "law_firms": [
+      "Antares Legal"
+    ],
+    "transaction_types": [
+      "Series A",
+      "fundraise"
+    ],
+    "deal_value": {
+      "raw": "$10 million",
+      "currency": "USD",
+      "amount": 10000000,
+      "amount_inr": 880000000,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "body"
+    },
+    "people": [
+      {
+        "name": "Siddharth Bhavnani",
+        "role": "Partner",
+        "firm": "Antares Legal",
+        "client": "Vegapay"
+      },
+      {
+        "name": "Mehak Khanna",
+        "role": "Partner",
+        "firm": "Antares Legal",
+        "client": "Vegapay"
+      },
+      {
+        "name": "Aditya Khandelwal",
+        "role": "Principal Associate",
+        "firm": "Antares Legal",
+        "client": "Vegapay"
+      },
+      {
+        "name": "Arshdeep Singh",
+        "role": "Associate",
+        "firm": "Antares Legal",
+        "client": "Vegapay"
+      }
+    ]
+  },
+  {
+    "headline": "ELP advises SLK Group on signing of hotels Pullman Bengaluru Airport, ibis Bengaluru Airport",
+    "client": "SLK Group",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-07T10:28:06Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/elp-advises-slk-group-on-signing-of-hotels-pullman-bengaluru-airport-ibis-bengaluru-airport",
+    "snippet": "SLK Group has signed the dual-branded development of Pullman Bengaluru Airport and ibis Bengaluru Airport with Accor. Economic Laws Practice advised SLK Group on this transaction. The transaction was led by Sujjain Talwar (Co-Founding Partner), with support from Kriti Bhattacharya (Senior Associate), Associates Aayush Bhattacharya and Vedant Bisht. The project is scheduled to open in 2032 and will offer a combined 450 rooms. Pullman Bengaluru Airport will feature three food and beverage venues a",
+    "law_firms": [
+      "Economic Laws Practice"
+    ],
+    "transaction_types": [],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Kriti Bhattacharya",
+        "role": "Senior Associate",
+        "firm": "Economic Laws Practice"
+      },
+      {
+        "name": "Aayush Bhattacharya",
+        "role": "Associate",
+        "firm": "Economic Laws Practice"
+      },
+      {
+        "name": "Vedant Bisht",
+        "role": "Associate",
+        "firm": "Economic Laws Practice"
+      }
+    ]
+  },
+  {
+    "headline": "GameChanger Law advises investors on Anubal Fusion fundraise",
+    "client": "investors",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-07T10:27:33Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/gamechanger-law-advises-investors-on-anubal-fusion-fundraise",
+    "snippet": "Anubal Fusion Private Limited has raised ₹25 crore from a fundraise co-led by Rainmatter and Speciale Invest, with participation from BYT Capital, Manish Gandhi, Dr Ravindranath, Mukul Jain and Dr Pravin Kini. GameChanger Law Advisors advised lead investor Speciale Invest as well as BYT Capital and Manish Gandhi on this fundraise. The Firm was involved in structuring, drafting, reviewing and negotiating the transaction documentation. The transaction was led by Amrut Joshi (Founder), with support",
+    "law_firms": [
+      "GameChanger Law Advisors"
+    ],
+    "transaction_types": [
+      "fundraise"
+    ],
+    "deal_value": {
+      "raw": "₹25 crore",
+      "currency": "INR",
+      "amount": 250000000,
+      "amount_inr": 250000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "body"
+    },
+    "people": [
+      {
+        "name": "Sanjana Rao",
+        "role": "Associate",
+        "firm": "GameChanger Law Advisors"
+      },
+      {
+        "name": "Kundana Sri Koppuravuri",
+        "role": "Associate",
+        "firm": "GameChanger Law Advisors"
+      }
+    ]
+  },
+  {
+    "headline": "Thinklaw, IC RegFin Legal act on VimproTech and Tips transferring businesses to LEAP India for ₹142 crore",
+    "client": "VimproTech and Tips transferring businesses to LEAP India for",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-07T10:26:28Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/thinklaw-advises-vimprotech-and-tips-on-142-crore-transfer-of-business-undertakings-to-leap-india",
+    "snippet": "M/s VimproTech and M/s Total International Packing Solutions have transferred their respective business undertakings, on a slump sale basis, to wholly owned subsidiaries of LEAP India Limited, for a combined deal value of ₹142 crore. ThinkLaw, advocates advised and assisted VimproTech and Tips on this business transfer. The Firm's role included drafting and negotiating the business transfer agreements, lease deeds and other ancillary transaction documents. The Firm also advised on various legal,",
+    "law_firms": [
+      "ThinkLaw",
+      "IC RegFin Legal Partners",
+      "Thinklaw"
+    ],
+    "transaction_types": [],
+    "deal_value": {
+      "raw": "₹142 crore",
+      "currency": "INR",
+      "amount": 1420000000,
+      "amount_inr": 1420000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Ankita Kashyap",
+        "role": "Partner",
+        "firm": null
+      },
+      {
+        "name": "Shivek Sharma",
+        "role": "Senior Associate",
+        "firm": null
+      },
+      {
+        "name": "Tirth Mody",
+        "role": "Senior Associate",
+        "firm": null
+      },
+      {
+        "name": "Siddhant Tewari",
+        "role": "Associate",
+        "firm": null
+      },
+      {
+        "name": "Puneet Shah",
+        "role": "Senior Partner",
+        "firm": "IC RegFin Legal Partners",
+        "client": "LEAP India"
+      },
+      {
+        "name": "Vartika Koolwal",
+        "role": "Partner",
+        "firm": "IC RegFin Legal Partners",
+        "client": "LEAP India"
+      },
+      {
+        "name": "Keshav Maheshwari",
+        "role": "Principal Associate",
+        "firm": "IC RegFin Legal Partners",
+        "client": "LEAP India"
+      },
+      {
+        "name": "Viloni Dedhia",
+        "role": "Associate",
+        "firm": "IC RegFin Legal Partners",
+        "client": "LEAP India"
+      }
+    ]
   }
 ]
