@@ -1,16 +1,16 @@
 {
-  "input_records": 1022,
-  "output_records": 917,
-  "removed_duplicates": 105,
+  "input_records": 1041,
+  "output_records": 930,
+  "removed_duplicates": 111,
   "merges_by_rule": {
     "same-url": 1,
     "headline-entities": 14,
     "same-slug": 4,
-    "nested-same-type": 11,
+    "nested-same-type": 12,
     "same-core-headline": 10,
     "ipo-draft-then-final": 2,
     "same-team-near-identical": 6,
-    "same-team-same-issuer": 47,
+    "same-team-same-issuer": 52,
     "same-team-and-entities": 7,
     "same-headline": 2,
     "copied-text": 4,
@@ -282,6 +282,40 @@
     },
     {
       "kept": {
+        "source": "Legal Era",
+        "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-mangaldas-pv-krishna-reddy-meil-inr-6700-crore-structured-financing-992329",
+        "headline": "Cyril Amarchand Mangaldas Advised P. V. Krishna Reddy On INR 6,700 Crore Structured NCD Financing To..."
+      },
+      "duplicates": [
+        {
+          "source": "Bar & Bench",
+          "url": "https://www.barandbench.com/law-firms/dealstreet/cam-advises-pv-krishna-reddy-on-raising-6700-crore-through-structured-ncd-financing-to-consolidate-his-ownership-in-meil",
+          "headline": "CAM advises PV Krishna Reddy on raising ₹6,700 crore through structured NCD financing to consolidate his ownership in MEIL",
+          "rules": [
+            "same-team-same-issuer"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/cam-khaitan-sam-act-on-sahajanand-medical-technologies-475-crore-ipo",
+        "headline": "CAM, Khaitan, SAM act on Sahajanand Medical Technologies ₹475 crore IPO"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-mangaldas-advised-sahajanand-medical-technologies-ipo-992456",
+          "headline": "Cyril Amarchand Mangaldas Advised Sahajanand Medical Technologies Limited On Its Initial Public Offering",
+          "rules": [
+            "same-team-same-issuer"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
         "source": "Bar & Bench",
         "url": "https://www.barandbench.com/law-firms/dealstreet/cam-tta-jsa-sidley-austin-act-on-acevector-420-crore-ipo",
         "headline": "CAM, TT&A, JSA, Sidley Austin act on AceVector ₹420 crore IPO"
@@ -369,6 +403,23 @@
           "headline": "Cyril Amarchand Mangaldas advises Triveni Power Transmission on listing of shares post-demerger",
           "rules": [
             "headline-entities"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/cyril-amarchand-mangaldas-azb-act-on-arka-fincap-securing-investment-from-tpgs-the-rise-funds",
+        "headline": "Cyril Amarchand Mangaldas, AZB act on Arka Fincap securing investment from TPG's The Rise Funds"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-mangaldas-advised-tpg-rise-funds-arka-fincap-investment-992497",
+          "headline": "Cyril Amarchand Mangaldas Advised TPG’s The Rise Funds On Its Investment In Arka Fincap Limited, A...",
+          "rules": [
+            "same-team-same-issuer"
           ]
         }
       ]
@@ -674,6 +725,23 @@
     {
       "kept": {
         "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-baker-mckenzie-azb-lks-dmd-act-on-yonex-acquiring-50-stake-in-distributor-sunrise-sports",
+        "headline": "Khaitan, Baker McKenzie, AZB, LKS, DMD act on Yonex acquiring 50% stake in distributor Sunrise Sports"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/khaitan-co-advised-yonex-acquisition-sunrise-sports-india-992644",
+          "headline": "Khaitan & Co Advised Yonex Co., Ltd. On Proposed Acquisition Of 50% Stake In Sunrise Sports (India)...",
+          "rules": [
+            "same-team-same-issuer"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
         "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-acts-on-natco-pharma-1279-crore-rights-issue",
         "headline": "Khaitan & Co acts on NATCO Pharma ₹1,279 crore rights issue"
       },
@@ -728,6 +796,23 @@
           "headline": "Khaitan & Co Advised Balkrishna Industries Limited On Strategic Partnership With Pirelli For Indian Car...",
           "rules": [
             "same-team-near-identical"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-advises-berger-paints-on-acquisition-of-rocland",
+        "headline": "Khaitan & Co advises Berger Paints on acquisition of Rocland"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/khaitan-co-berger-paints-acquisition-rocland-private-limited-992333",
+          "headline": "Khaitan & Co Advised Berger Paints India Limited On Acquisition Of 100% Stake In Rocland Private Limited",
+          "rules": [
+            "same-team-same-issuer"
           ]
         }
       ]
@@ -1697,6 +1782,23 @@
           "headline": "AZB & Partners Advised ESR Logistics Fund On US$450 Million Sale Of Warehousing Portfolio To Brookfield",
           "rules": [
             "same-core-headline"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Legal Era",
+        "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-mangaldas-adani-ports-evos-acquisition-991967",
+        "headline": "Cyril Amarchand Mangaldas Advised Adani Ports And Special Economic Zone Limited On Its Proposed..."
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-adani-karanja-acquisition-992721",
+          "headline": "Cyril Amarchand Mangaldas Advised Adani Ports And Special Economic Zone Limited On Acquisition Of Karanja ...",
+          "rules": [
+            "nested-same-type"
           ]
         }
       ]

@@ -1,6 +1,6 @@
 {
-  "filings": 1481,
-  "deals": 917,
+  "filings": 1484,
+  "deals": 930,
   "matched": [
     {
       "headline": "CAM advises Jindal Power on acquisition of 1320 MW thermal power plant in Haryana",
@@ -141,6 +141,23 @@
       "gap_days": 18
     },
     {
+      "headline": "Imarticus Learning acquires Singapore's BELLS Institute of Higher Learning for ₹800 crore; IC RegFin Legal, Pioneer Legal advise",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/imarticus-learning-acquires-singapores-bells-institute-of-higher-learning-for-800-crore-ic-regfin-legal-pioneer-legal-advise",
+      "reported": "2026-08-11T12:20:09Z",
+      "combination_no": "C-2026/10/1482",
+      "status": "Approved",
+      "notified": "2026-10-09",
+      "decided": "2026-12-08",
+      "summary_url": "https://www.cci.gov.in/combination/order/details/summary/1823/0/orders-section31",
+      "order_url": null,
+      "parties": "Hyderabad Institute of Oncology Private Limited, NHPEA V (BVI) Limited",
+      "confidence": "high",
+      "entities": [
+        "institute"
+      ],
+      "gap_days": 59
+    },
+    {
       "headline": "Trilegal advises GRT Jewellers on ₹1,034 crore stake acquisition in TBZ",
       "url": "https://www.barandbench.com/law-firms/dealstreet/trilegal-advises-grt-jewellers-on-1034-crore-stake-acquisition-in-tbz",
       "reported": "2026-09-10T11:42:32Z",
@@ -174,24 +191,6 @@
         "associated road carriers"
       ],
       "gap_days": -3
-    },
-    {
-      "headline": "TT&A, Trilegal act on Impact Fund Denmark investing $35 million in GreenCell Mobility",
-      "url": "https://www.barandbench.com/law-firms/dealstreet/tta-trilegal-act-on-impact-fund-denmark-investing-35-million-in-greencell-mobility",
-      "reported": "2026-10-21",
-      "combination_no": "C-2026/08/1449",
-      "status": "Approved",
-      "notified": "2026-08-04",
-      "decided": "2026-10-13",
-      "summary_url": "https://www.cci.gov.in/combination/order/details/summary/1788/0/orders-section31",
-      "order_url": "https://www.cci.gov.in/combination/order/details/order/1788/0/orders-section31",
-      "parties": "1. Impact Fund Denmark 2. Belgian Investment Company for Developing Countries SA/NV 3. Orios Fund IIIa",
-      "confidence": "high",
-      "entities": [
-        "impact",
-        "denmark"
-      ],
-      "gap_days": -78
     },
     {
       "headline": "upGrad acquires Unacademy for $206 million; JSA, CMS INDUSLAW, Khaitan, River Law, CAM, SAM, BLC, Bharucha advise",
@@ -228,6 +227,23 @@
       "gap_days": 15
     },
     {
+      "headline": "AZB & Partners Advised Amansa Investments On INR 170 Crore Pre-IPO Acquisition In Tonbo Imaging",
+      "url": "https://www.legaleraonline.com/deal-street/azb-partners-advised-amansa-investments-tonbo-imaging-pre-ipo-acquisition-991646",
+      "reported": "2026-11-16T16:00:01+05:30",
+      "combination_no": "C-2026/12/1500",
+      "status": "Deemed Approved (Section 6(5))",
+      "notified": "2026-12-09",
+      "decided": null,
+      "summary_url": "https://www.cci.gov.in/combination/order/details/summary/1842/0/orders-section31",
+      "order_url": null,
+      "parties": "Amansa Investments Limited",
+      "confidence": "high",
+      "entities": [
+        "amansa investments"
+      ],
+      "gap_days": 23
+    },
+    {
       "headline": "DSK Legal Advised Hemang Jadavji Shah And Other Sellers On Sale Of 50% Stake In Great White Global...",
       "url": "https://www.legaleraonline.com/deal-street/dsk-legal-advised-hemang-jadavji-shah-sellers-sale-50-percent-stake-great-white-global-991069",
       "reported": "2026-10-27T18:15:29+05:30",
@@ -247,15 +263,19 @@
   ],
   "ambiguous": [],
   "reasons": {
-    "no-name-evidence": 282,
-    "type-gate": 545,
-    "evidence-below-threshold": 74,
-    "matched": 16
+    "no-name-evidence": 285,
+    "type-gate": 548,
+    "evidence-below-threshold": 78,
+    "matched": 19
   },
   "filing_claimed_by_several_deals": {
     "C-2025/06/1294": [
       "JSA, TT&A, Ashurst act on SMBC sale of shares in Kotak Mahindra Bank for Rs 6,256 crore",
       "SMBC acquires further stake in YES Bank from Carlyle, JSA, SAM advise - Bar and Bench"
+    ],
+    "C-2026/08/1449": [
+      "TT&A, Trilegal act on Impact Fund Denmark investing $35 million in GreenCell Mobility",
+      "Trilegal Advised Impact Fund Denmark And BIO On Their Investments In FarMart’s USD 35 Million Series C..."
     ]
   }
 }

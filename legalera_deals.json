@@ -15076,5 +15076,771 @@
       "fx_asof": null,
       "source": "body"
     }
+  },
+  {
+    "headline": "Cyril Amarchand Mangaldas Advised Adani Ports And Special Economic Zone Limited On Acquisition Of Karanja ...",
+    "client": "Adani Ports And Special Economic Zone Limited",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-adani-karanja-acquisition-992721",
+    "snippet": "Cyril Amarchand Mangaldas Advised Adani Ports and Special Economic Zone Limited on Acquisition of Karanja Terminal and Logistics Private Limited Under IBC Cyril Amarchand Mangaldas advised Adani Ports and Special Economic Zone Limited on its acquisition of Karanja Terminal and Logistics Private Limited (KTLPL) through a resolution plan under the Insolvency and Bankruptcy Code, 2016 (IBC), for a total consideration of INR 682.01 crore, thereby settling the entire admitted debt of KTLPL. National ",
+    "law_firms": [
+      "Cyril Amarchand Mangaldas"
+    ],
+    "transaction_types": [
+      "acquisition"
+    ],
+    "people": [
+      {
+        "name": "Abhishek Mukherjee",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Harsh Rathi",
+        "role": "Principal Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Aditya Tanay Pandey",
+        "role": "Senior Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Aditya Mundra",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Saloni Kapadia",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Karan Gandhi",
+        "role": "Senior Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Shailja Beria",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "L. Viswanathan",
+        "role": "Senior Partner",
+        "firm": "Cyril Amarchand Mangaldas",
+        "source": "ner"
+      }
+    ],
+    "published_at": "2026-12-10T10:36:47+05:30",
+    "keywords": [
+      "Cyril Amarchand Mangaldas",
+      "Adani Ports and Special Economic Zone Limited",
+      "Karanja Terminal and Logistics Private Limited",
+      "KTLPL Acquisition",
+      "INR 682.01 Crore",
+      "Insolvency and Bankruptcy Code 2016",
+      "IBC Resolution Plan",
+      "NCLT Mumbai",
+      "Abhishek Mukherjee",
+      "Saloni Kapadia",
+      "L. Viswanathan",
+      "Harsh Rathi"
+    ],
+    "deal_value": {
+      "raw": "INR 682.01 crore",
+      "currency": "INR",
+      "amount": 6820100000,
+      "amount_inr": 6820100000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "body"
+    }
+  },
+  {
+    "headline": "Cyril Amarchand Mangaldas Advised Wealth Company Asset Management Private Limited On Its Approximately...",
+    "client": "Wealth Company Asset Management Private Limited",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-finnable-series-c-investment-992702",
+    "snippet": "Cyril Amarchand Mangaldas Advised Wealth Company Asset Management Private Limited on Its Approximately INR 150 Crore Investment in Finnable Credit’s Series C Round Cyril Amarchand Mangaldas advised Wealth Company Asset Management Private Limited on its total investment of approximately INR 150 crore as one of the investors in the Series C investment round of Finnable Credit Private Limited (the “Company”). Company functions as a middle-layer NBFC which provides unsecured personal loans and loans",
+    "law_firms": [
+      "Cyril Amarchand Mangaldas"
+    ],
+    "transaction_types": [],
+    "people": [
+      {
+        "name": "Ratnadeep Roychowdhury",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Chandrendu Chattopadhyay",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Aastha Sahay",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Aryan Dama",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Rishi Pareek",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Mahin Rai",
+        "role": "Senior Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Nikita Saria",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      }
+    ],
+    "published_at": "2026-12-09T16:16:34+05:30",
+    "keywords": [
+      "Cyril Amarchand Mangaldas",
+      "Wealth Company Asset Management Private Limited",
+      "Finnable Credit Private Limited",
+      "INR 150 crore investment",
+      "Series C funding",
+      "NBFC",
+      "unsecured personal loans",
+      "loans against property",
+      "Ratnadeep Roychowdhury",
+      "financial services",
+      "India investment"
+    ],
+    "deal_value": {
+      "raw": "Approximately INR 150 Crore",
+      "currency": "INR",
+      "amount": 1500000000,
+      "amount_inr": 1500000000,
+      "approx": true,
+      "fx_asof": null,
+      "source": "body"
+    }
+  },
+  {
+    "headline": "Trilegal Advised Impact Fund Denmark And BIO On Their Investments In FarMart’s USD 35 Million Series C...",
+    "client": "Impact Fund Denmark And BIO",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/trilegal-farmart-series-c-investment-992690",
+    "snippet": "Trilegal Advised Impact Fund Denmark and BIO on Their Investments in FarMart’s USD 35 Million Series C Round Trilegal advised Impact Fund Denmark (IFDK) and Belgian Investment Company for Developing Countries SA/NV (BIO) in relation to their respective investments in FarMart Service Private Limited as part of its Series C round of USD 35 million and successfully secured unconditional approval from the Competition Commission of India (CCI). Trilegal provided strategic advice on the Indian corpora",
+    "law_firms": [
+      "Trilegal"
+    ],
+    "transaction_types": [
+      "Series C",
+      "investment"
+    ],
+    "people": [
+      {
+        "name": "Vishruta Kaul",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Aayush Sood",
+        "role": "Counsel",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Sanchita Kumari",
+        "role": "Counsel",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Advaye Sawhny",
+        "role": "Senior Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Aparna Mehra",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Krithika Ramesh",
+        "role": "Counsel",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Karan Arora",
+        "role": "Senior Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Sarthak Mishra",
+        "role": "Senior Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Ashwin Mathur",
+        "role": "Associate",
+        "firm": "Trilegal"
+      }
+    ],
+    "published_at": "2026-12-09T15:00:49+05:30",
+    "keywords": [
+      "Trilegal",
+      "Impact Fund Denmark",
+      "IFDK",
+      "Belgian Investment Company for Developing Countries",
+      "BIO",
+      "FarMart Service Private Limited",
+      "USD 35 million Series C",
+      "CCI approval",
+      "Competition Commission of India",
+      "merger control",
+      "venture capital investment"
+    ],
+    "deal_value": {
+      "raw": "USD 35 Million",
+      "currency": "USD",
+      "amount": 35000000,
+      "amount_inr": 3080000000,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "headline"
+    }
+  },
+  {
+    "headline": "Cyril Amarchand Mangaldas Advised Asian Infrastructure Investment Bank On Seven Separate Financings...",
+    "client": "Asian Infrastructure Investment Bank",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-aiib-seven-financings-992654",
+    "snippet": "Cyril Amarchand Mangaldas Advised Asian Infrastructure Investment Bank on Seven Separate Financings Aggregating to USD 1.25 Billion to Indian Banks and Financial Institutions Cyril Amarchand Mangaldas (CAM) advised Asian Infrastructure Investment Bank (AIIB) in connection with its seven separate financings to certain Indian banks and financial institutions under AIIB’s India Climate Mitigation On-lending Program to support investments in renewable energy, battery energy storage systems, sustaina",
+    "law_firms": [
+      "Cyril Amarchand Mangaldas"
+    ],
+    "transaction_types": [
+      "financing",
+      "investment"
+    ],
+    "people": [
+      {
+        "name": "Pranav Sharma",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Gayatri Shanker",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Madiha Akhtar",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Manohar Singh",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Aakanksha Pathak",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Snigdha S",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      }
+    ],
+    "published_at": "2026-12-09T11:06:05+05:30",
+    "keywords": [
+      "Cyril Amarchand Mangaldas",
+      "Asian Infrastructure Investment Bank",
+      "AIIB",
+      "USD 1.25 billion financing",
+      "India Climate Mitigation On-lending Program",
+      "Indian banks",
+      "climate finance",
+      "renewable energy",
+      "battery energy storage",
+      "sustainable transportation",
+      "infrastructure financing"
+    ],
+    "deal_value": {
+      "raw": "USD 1.25 Billion",
+      "currency": "USD",
+      "amount": 1250000000,
+      "amount_inr": 110000000000,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "body"
+    }
+  },
+  {
+    "headline": "S&R Associates Advised IHH Healthcare Berhad On INR 22 Billion Transfer Of Stake In Gleneagles Healthcare ...",
+    "client": "IHH Healthcare Berhad",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/sr-associates-advised-ihh-healthcare-gleneagles-stake-transfer-fortis-992655",
+    "snippet": "S&R Associates Advised IHH Healthcare Berhad on INR 22 Billion Transfer of Stake in Gleneagles Healthcare India to Fortis Healthcare S&R Associates, is representing IHH Healthcare Berhad (IHH), a leading multinational healthcare provider, in the INR 22 billion transfer of the entire 99.2% share capital held by Northern TK Venture Pte. Ltd. (NTK), an indirect wholly-owned subsidiary of IHH, in Gleneagles Healthcare India to Fortis Healthcare Limited (Fortis), a listed integrated healthcare delive",
+    "law_firms": [
+      "S&R Associates"
+    ],
+    "transaction_types": [],
+    "people": [
+      {
+        "name": "Advised IHH Healthcare Berhad",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Rajat Sethi",
+        "role": "Partner",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Dhruv Nath",
+        "role": "Partner",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Stuti Dhundia",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Srikari Kancherla",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Oshika Nayak",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Maideni Shukla",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Aditi Kundu",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Reet Balmiki",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Niti Dixit",
+        "role": "Partner",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Savani Gupte",
+        "role": "Partner",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Ishita Mathur",
+        "role": "Counsel",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Meher Tandon",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Akshat Kulshrestha",
+        "role": "Partner",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Prerana De",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Sehaj Mahajan",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Ritik Mohapatra",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      }
+    ],
+    "published_at": "2026-12-08T18:30:56+05:30",
+    "keywords": [
+      "S&R Associates",
+      "IHH Healthcare Berhad",
+      "Northern TK Venture Pte. Ltd.",
+      "Gleneagles Healthcare India",
+      "Fortis Healthcare Limited",
+      "INR 22 billion stake transfer",
+      "INR 20 billion preferential issue",
+      "99.2% share capital",
+      "Rajat Sethi",
+      "Dhruv Nath",
+      "Stuti Dhundia",
+      "Srikari Kancherla",
+      "Oshika Nayak",
+      "Maideni Shukla",
+      "Aditi Kundu",
+      "Reet Balmiki",
+      "Niti Dixit",
+      "Savani Gupte",
+      "Ishita Mathur",
+      "Meher Tandon",
+      "Simran Dhir",
+      "Akshat Kulshrestha",
+      "Prerana De",
+      "Sehaj Mahajan",
+      "Ritik Mohapatra",
+      "healthcare transaction",
+      "corporate law",
+      "India."
+    ],
+    "deal_value": {
+      "raw": "INR 22 Billion",
+      "currency": "INR",
+      "amount": 22000000000,
+      "amount_inr": 22000000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    }
+  },
+  {
+    "headline": "Khaitan & Co Advised Yonex Co., Ltd. On Proposed Acquisition Of 50% Stake In Sunrise Sports (India)...",
+    "client": "Yonex Co., Ltd.",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/khaitan-co-advised-yonex-acquisition-sunrise-sports-india-992644",
+    "snippet": "Khaitan & Co Advised Yonex Co., Ltd. on Proposed Acquisition of 50% Stake in Sunrise Sports (India) Private Limited Khaitan & Co advised Yonex Co., Ltd. on its proposed acquisition of a 50% stake in Sunrise Sports (India) Private Limited, a distributor of Yonex products, making it an equity-method affiliate of Yonex. The firm was the Indian counsel for Yonex Co., Ltd. and was involved in advising on all legal aspects of the transaction, including legal due diligence, structuring and documentatio",
+    "law_firms": [
+      "Khaitan & Co"
+    ],
+    "transaction_types": [
+      "acquisition"
+    ],
+    "people": [
+      {
+        "name": "Zakir Merchant",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Yashashree Mahajan",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Divakar Gupta",
+        "role": "Counsel",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Apeksha Chauhan",
+        "role": "Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Nishad Nadkarni",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Jimmy Bhatt",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Viraj Doshi",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Kingshuk Banerjee",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Radhika Gupta",
+        "role": "Counsel",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Aditi Shreya",
+        "role": "Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Deepak Kumar",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Varsha Sankara Raman",
+        "role": "Senior Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Anshuman Sakle",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Siddharth Pravin Bagul",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Brijesh Kothary",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Saundarya Sinha",
+        "role": "Senior Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Yigal Gabriel",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Meherasp Mistry",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Hanumant Chauhan",
+        "role": "Associate",
+        "firm": "Khaitan & Co"
+      }
+    ],
+    "published_at": "2026-12-08T16:15:25+05:30",
+    "keywords": [
+      "Khaitan & Co",
+      "Yonex Co.",
+      "Ltd.",
+      "Sunrise Sports (India) Private Limited",
+      "Zakir Merchant",
+      "Yashashree Mahajan",
+      "Divakar Gupta",
+      "Apeksha Chauhan",
+      "Nishad Nadkarni",
+      "Jimmy Bhatt",
+      "Viraj Doshi",
+      "Kingshuk Banerjee",
+      "Radhika Gupta",
+      "Aditi Shreya",
+      "Deepak Kumar",
+      "Varsha Sankara Raman",
+      "Anshuman Sakle",
+      "Siddharth Pravin Bagul",
+      "Brijesh Kothary",
+      "Saundarya Sinha",
+      "Yigal Gabriel",
+      "Meherasp Mistry",
+      "Hanumant Chauhan",
+      "proposed 50% stake acquisition",
+      "sports distribution",
+      "legal due diligence",
+      "corporate transaction",
+      "India."
+    ]
+  },
+  {
+    "headline": "Trilegal Advised BDR Pharmaceuticals On Acquisition Of Acme Formulation From PAG And Viral Shah",
+    "client": "BDR Pharmaceuticals",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/trilegal-advised-bdr-pharmaceuticals-acme-formulation-acquisition-992639",
+    "snippet": "Trilegal advised BDR Pharmaceuticals International Private Limited on its acquisition of 100% of the share capital of Acme Formulation Private Limited, and, through it, its subsidiaries, Acme Generics Private Limited, Ace Invest Private Limited and Ace Testing Solutions Private Limited, from PAG and its promoter Viral Shah. Trilegal’s work included structuring the transaction, conducting legal due diligence, and drafting and negotiating the share purchase agreement and ancillary documents. Trile",
+    "law_firms": [
+      "Trilegal"
+    ],
+    "transaction_types": [
+      "acquisition"
+    ],
+    "people": [
+      {
+        "name": "Amit Khansaheb",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Rishi Jain",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Aayush Kumar",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Abhilash Raghav",
+        "role": "Senior Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Ria Agrawal",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Gungun Anand",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Aparna Mehra",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Krithika Ramesh",
+        "role": "Counsel",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Ashlesha Singhal",
+        "role": "Senior Associate",
+        "firm": "Trilegal"
+      }
+    ],
+    "published_at": "2026-12-08T16:00:53+05:30",
+    "keywords": [
+      "Trilegal",
+      "BDR Pharmaceuticals International Private Limited",
+      "Acme Formulation Private Limited",
+      "Acme Generics Private Limited",
+      "Ace Invest Private Limited",
+      "Ace Testing Solutions Private Limited",
+      "PAG",
+      "Viral Shah",
+      "Amit Khansaheb",
+      "Rishi Jain",
+      "Aayush Kumar",
+      "Abhilash Raghav",
+      "Ria Agrawal",
+      "Gungun Anand",
+      "Aparna Mehra",
+      "Krithika Ramesh",
+      "Ashlesha Singhal",
+      "pharmaceutical acquisition",
+      "100% share capital acquisition",
+      "legal due diligence",
+      "share purchase agreement",
+      "W&I insurance",
+      "competition law",
+      "India."
+    ]
+  },
+  {
+    "headline": "AZB & Partners Advised Warburg Pincus Affiliate On Additional Investment In IDFC FIRST Bank",
+    "client": "Warburg Pincus Affiliate",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/azb-partners-advised-warburg-pincus-affiliate-idfc-first-bank-investment-992706",
+    "snippet": "AZB & Partners advised Currant Sea Investments B.V., an affiliate of Warburg Pincus LLC, on its proposed additional investment in IDFC FIRST Bank, as part of the Bank’s preferential issue aggregating up to INR 7,500 crore. The proposed investment forms part of the Bank’s preferential issue, with the aggregate issue size of up to INR 7,500 crore. AZB & Partners team was led by Vaidhyanadhan Iyer (Senior Partner) and included Jeet Chaudhuri (Partner), Manhar Chaudhary (Senior Associate), Freya Ira",
+    "law_firms": [
+      "AZB & Partners"
+    ],
+    "transaction_types": [
+      "investment"
+    ],
+    "people": [
+      {
+        "name": "Vaidhyanadhan Iyer",
+        "role": "Senior Partner",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Jeet Chaudhuri",
+        "role": "Partner",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Manhar Chaudhary",
+        "role": "Senior Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Freya Irani",
+        "role": "Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Rikhil Haldar",
+        "role": "Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Gautam Ganjawala",
+        "role": "Senior Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Lokesh Deshwal",
+        "role": "Senior Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Prithviraj Khanna",
+        "role": "Associate",
+        "firm": "AZB & Partners"
+      }
+    ],
+    "published_at": "2026-12-08T12:30:36+05:30",
+    "keywords": [
+      "AZB & Partners",
+      "Warburg Pincus LLC",
+      "Currant Sea Investments B.V.",
+      "IDFC FIRST Bank",
+      "additional investment",
+      "proposed investment",
+      "preferential issue",
+      "INR 7",
+      "500 crore",
+      "banking sector",
+      "capital markets",
+      "private equity investment",
+      "Indian banking transaction",
+      "Vaidhyanadhan Iyer",
+      "Jeet Chaudhuri",
+      "Manhar Chaudhary",
+      "Freya Irani",
+      "Rikhil Haldar",
+      "Gautam Ganjawala",
+      "Lokesh Deshwal",
+      "Prithviraj Khanna"
+    ],
+    "deal_value": {
+      "raw": "up to INR 7,500 crore",
+      "currency": "INR",
+      "amount": 75000000000,
+      "amount_inr": 75000000000,
+      "approx": true,
+      "fx_asof": null,
+      "source": "body"
+    }
   }
 ]

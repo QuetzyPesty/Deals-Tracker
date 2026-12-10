@@ -1,5 +1,17 @@
 [
  {
+  "combination_no": "C-2026/12/1500",
+  "cci_id": "1842",
+  "kind": "Green Channel Notices",
+  "form": "I",
+  "parties": "Amansa Investments Limited",
+  "notified": "2026-12-09",
+  "decided": null,
+  "status": "Deemed Approved (Section 6(5))",
+  "summary_url": "https://www.cci.gov.in/combination/order/details/summary/1842/0/orders-section31",
+  "order_url": null
+ },
+ {
   "combination_no": "C-2026/10/1485",
   "cci_id": "1827",
   "kind": "Green Channel Notices",
@@ -9,6 +21,18 @@
   "decided": null,
   "status": "Deemed Approved (Section 6(5))",
   "summary_url": "https://www.cci.gov.in/combination/order/details/summary/1827/0/orders-section31",
+  "order_url": null
+ },
+ {
+  "combination_no": "C-2026/10/1482",
+  "cci_id": "1823",
+  "kind": "Under Section 31",
+  "form": "I",
+  "parties": "Hyderabad Institute of Oncology Private Limited, NHPEA V (BVI) Limited",
+  "notified": "2026-10-09",
+  "decided": "2026-12-08",
+  "status": "Approved",
+  "summary_url": "https://www.cci.gov.in/combination/order/details/summary/1823/0/orders-section31",
   "order_url": null
  },
  {
@@ -105,6 +129,18 @@
   "decided": null,
   "status": "Deemed Approved (Section 6(5))",
   "summary_url": "https://www.cci.gov.in/combination/order/details/summary/1810/0/orders-section31",
+  "order_url": null
+ },
+ {
+  "combination_no": "C-2026/09/1468",
+  "cci_id": "1808",
+  "kind": "Under Section 31",
+  "form": "II",
+  "parties": "Olin Corporation and Huntsman Corporation",
+  "notified": "2026-09-10",
+  "decided": "2026-12-08",
+  "status": "Approved",
+  "summary_url": "https://www.cci.gov.in/combination/order/details/summary/1808/0/orders-section31",
   "order_url": null
  },
  {
@@ -285,7 +321,7 @@
   "decided": "2026-10-30",
   "status": "Approved",
   "summary_url": "https://www.cci.gov.in/combination/order/details/summary/1789/0/orders-section31",
-  "order_url": null
+  "order_url": "https://www.cci.gov.in/combination/order/details/order/1789/0/orders-section31"
  },
  {
   "combination_no": "C-2026/08/1449",
