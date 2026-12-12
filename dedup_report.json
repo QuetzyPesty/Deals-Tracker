@@ -1,12 +1,12 @@
 {
-  "input_records": 1041,
-  "output_records": 930,
-  "removed_duplicates": 111,
+  "input_records": 1054,
+  "output_records": 942,
+  "removed_duplicates": 112,
   "merges_by_rule": {
     "same-url": 1,
     "headline-entities": 14,
     "same-slug": 4,
-    "nested-same-type": 12,
+    "nested-same-type": 13,
     "same-core-headline": 10,
     "ipo-draft-then-final": 2,
     "same-team-near-identical": 6,
@@ -420,6 +420,14 @@
           "headline": "Cyril Amarchand Mangaldas Advised TPG’s The Rise Funds On Its Investment In Arka Fincap Limited, A...",
           "rules": [
             "same-team-same-issuer"
+          ]
+        },
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/azb-advised-arka-fincap-tpg-investment-992740",
+          "headline": "AZB & Partners Advised Kirloskar Oil Engines Limited And Arka Fincap Limited On TPG’s The Rise Funds’...",
+          "rules": [
+            "nested-same-type"
           ]
         }
       ]
