@@ -1,8 +1,8 @@
 {
   "stats": {
-    "people": 4809,
+    "people": 4811,
     "firms": 165,
-    "deals": 922,
+    "deals": 924,
     "practice_areas": 6
   },
   "firms": [
@@ -1228,7 +1228,7 @@
     },
     {
       "firm": "Cyril Amarchand Mangaldas",
-      "people_count": 711,
+      "people_count": 713,
       "practice_groups": [
         {
           "area": "Mergers & Acquisitions",
@@ -1554,6 +1554,7 @@
             3435,
             592,
             325,
+            4625,
             1260,
             763,
             1034,
@@ -1610,6 +1611,7 @@
             3223,
             3316,
             2490,
+            4624,
             1234,
             184,
             1239,
@@ -2239,21 +2241,21 @@
         {
           "area": "Unclassified",
           "person_ids": [
-            4627,
-            4631,
+            4629,
+            4633,
             1317,
             3529,
             2772,
             1316,
             1321,
-            4629,
+            4631,
             3531,
             3582,
             4483,
-            4630,
-            1327,
-            4626,
             4632,
+            1327,
+            4628,
+            4634,
             1314,
             3530,
             1318,
@@ -2263,7 +2265,7 @@
             1325,
             1319,
             3587,
-            4633,
+            4635,
             1323
           ]
         },
@@ -2276,12 +2278,12 @@
             1337,
             3528,
             2770,
-            4624,
+            4626,
             1330,
             3525,
             3513,
             3518,
-            4628,
+            4630,
             3514,
             3516,
             3526,
@@ -2292,7 +2294,7 @@
             1329,
             3515,
             2771,
-            4625,
+            4627,
             1331
           ]
         },
@@ -2434,45 +2436,45 @@
           "area": "Banking & Finance",
           "person_ids": [
             3547,
-            4761,
+            4763,
             3549,
             3544,
             3550,
             3545,
             3551,
             3548,
-            4760,
-            4759,
+            4762,
+            4761,
             3546
           ]
         },
         {
           "area": "Private Equity & Venture Capital",
           "person_ids": [
-            4762,
-            4761,
             4764,
+            4763,
+            4766,
             3544,
             3545,
-            4760,
-            4763,
+            4762,
+            4765,
             3546
           ]
         },
         {
           "area": "Capital Markets",
           "person_ids": [
+            4760,
+            4757,
             4758,
-            4755,
-            4756,
-            4757
+            4759
           ]
         },
         {
           "area": "Unclassified",
           "person_ids": [
-            4766,
-            4765
+            4768,
+            4767
           ]
         }
       ]
@@ -3715,7 +3717,7 @@
         {
           "area": "Mergers & Acquisitions",
           "person_ids": [
-            4694,
+            4696,
             1725,
             3878,
             903,
@@ -3744,11 +3746,11 @@
             3853,
             1833,
             3699,
-            4648,
-            4643,
+            4650,
+            4645,
             3219,
             1898,
-            4638,
+            4640,
             1796,
             3905,
             3172,
@@ -3767,9 +3769,9 @@
             54,
             349,
             62,
-            4679,
+            4681,
             1856,
-            4644,
+            4646,
             1569,
             347,
             2515,
@@ -3794,33 +3796,33 @@
             3658,
             2690,
             3847,
-            4656,
+            4658,
             1801,
             3718,
             2505,
             595,
             605,
-            4652,
-            4680,
+            4654,
+            4682,
             59,
             3866,
-            4671,
+            4673,
             2003,
             1855,
             3938,
-            4672,
+            4674,
             2798,
             3883,
             359,
             1466,
-            4645,
+            4647,
             597,
-            4653,
+            4655,
             3843,
-            4698,
+            4700,
             159,
             3173,
-            4692,
+            4694,
             353,
             1730,
             602,
@@ -3833,10 +3835,10 @@
             1901,
             1681,
             1943,
-            4668,
+            4670,
             354,
             1792,
-            4695,
+            4697,
             3401,
             1799,
             160,
@@ -3849,12 +3851,12 @@
             3936,
             1840,
             2395,
-            4676,
+            4678,
             1924,
             2693,
-            4770,
+            4772,
             1858,
-            4688,
+            4690,
             1890,
             157,
             1920,
@@ -3869,30 +3871,30 @@
             60,
             201,
             3879,
-            4697,
+            4699,
             3784,
             3814,
             1570,
             351,
             3734,
-            4670,
+            4672,
             3908,
             4339,
-            4691,
+            4693,
             601,
             1997,
             348,
             3937,
             162,
-            4677,
+            4679,
             1655,
             1949,
             3176,
-            4646,
+            4648,
             3788,
             56,
             1839,
-            4768,
+            4770,
             2033,
             356,
             2138,
@@ -3901,7 +3903,7 @@
             2504,
             1953,
             2039,
-            4767,
+            4769,
             2004,
             1470,
             2012,
@@ -3909,7 +3911,7 @@
             1802,
             1998,
             2514,
-            4650,
+            4652,
             727,
             161,
             2052,
@@ -3917,7 +3919,7 @@
             2008,
             202,
             1732,
-            4686,
+            4688,
             2413,
             3733,
             1959,
@@ -3926,20 +3928,20 @@
             3882,
             3721,
             3871,
-            4660,
+            4662,
             1891,
-            4685,
+            4687,
             1938,
             61,
             3880,
-            4693,
+            4695,
             2588,
             1805,
-            4667,
+            4669,
             3932,
             3935,
             2036,
-            4689,
+            4691,
             200,
             598,
             3785,
@@ -3964,17 +3966,17 @@
             2141,
             3873,
             2053,
-            4639,
-            4678,
+            4641,
+            4680,
             169,
             2140,
             1804,
-            4654,
+            4656,
             3824,
             3739,
             2028,
             3931,
-            4661,
+            4663,
             3828,
             1682,
             3726,
@@ -3986,7 +3988,7 @@
             3725,
             2520,
             1731,
-            4636,
+            4638,
             2426,
             722,
             1927,
@@ -4000,38 +4002,38 @@
             1680,
             3178,
             3816,
-            4640,
+            4642,
             1798,
             1794,
             1859,
             2017,
             2023,
             1659,
-            4682,
+            4684,
             55,
-            4666,
+            4668,
             1857,
-            4696,
+            4698,
             3812,
             1897,
             594,
             1654,
             352,
-            4657,
+            4659,
             603,
             1733,
-            4641,
+            4643,
             2002,
             2005,
             58,
             3719,
             3397,
-            4647,
+            4649,
             1996,
             3175,
-            4769,
+            4771,
             3860,
-            4649,
+            4651,
             2038,
             2517,
             1566,
@@ -4040,7 +4042,7 @@
             1957,
             3696,
             2691,
-            4673,
+            4675,
             1573,
             1995,
             908,
@@ -4063,7 +4065,7 @@
             1874,
             2145,
             1964,
-            4635,
+            4637,
             1835,
             163,
             2396,
@@ -4075,10 +4077,10 @@
             1567,
             2397,
             1797,
-            4687,
-            4642,
-            4651,
-            4669,
+            4689,
+            4644,
+            4653,
+            4671,
             606,
             3898,
             3939,
@@ -4087,7 +4089,7 @@
             2590,
             2518,
             3399,
-            4681,
+            4683,
             1824,
             3402,
             3177,
@@ -4099,8 +4101,8 @@
             3940,
             1734,
             1925,
-            4690,
-            4655,
+            4692,
+            4657,
             1571,
             3837,
             357,
@@ -4143,7 +4145,7 @@
             1898,
             3819,
             1894,
-            4683,
+            4685,
             4198,
             3922,
             1867,
@@ -4241,7 +4243,7 @@
             1844,
             2689,
             1470,
-            4699,
+            4701,
             3941,
             1902,
             2215,
@@ -4309,7 +4311,7 @@
             2017,
             2217,
             1659,
-            4682,
+            4684,
             2899,
             1897,
             1654,
@@ -4369,7 +4371,7 @@
         {
           "area": "Unclassified",
           "person_ids": [
-            4665,
+            4667,
             3831,
             4475,
             2024,
@@ -4378,16 +4380,16 @@
             4432,
             4076,
             1921,
-            4658,
+            4660,
             4434,
             726,
             4017,
             1765,
             725,
             1861,
-            4634,
+            4636,
             1863,
-            4663,
+            4665,
             3864,
             4474,
             3839,
@@ -4453,12 +4455,12 @@
             2608,
             2018,
             1926,
-            4662,
+            4664,
             3888,
             168,
             3655,
             158,
-            4664,
+            4666,
             4471,
             4440,
             2611,
@@ -4534,7 +4536,7 @@
             981,
             3913,
             3383,
-            4659,
+            4661,
             4380,
             1973,
             2035,
@@ -4555,7 +4557,7 @@
             2405,
             1991,
             1982,
-            4674,
+            4676,
             3912,
             982,
             3381,
@@ -4574,7 +4576,7 @@
             3959,
             1989,
             3809,
-            4637,
+            4639,
             3915,
             2503,
             907,
@@ -4620,7 +4622,7 @@
             2404,
             3453,
             1976,
-            4684
+            4686
           ]
         },
         {
@@ -4681,7 +4683,7 @@
             3853,
             3702,
             3854,
-            4656,
+            4658,
             2035,
             3879,
             1949,
@@ -4694,8 +4696,8 @@
             2037,
             3816,
             1954,
-            4657,
-            4675,
+            4659,
+            4677,
             1957
           ]
         }
@@ -4743,11 +4745,11 @@
             3978,
             3977,
             3971,
-            4771,
+            4773,
             3970,
             2063,
             2062,
-            4772,
+            4774,
             3976,
             2064
           ]
@@ -4778,13 +4780,13 @@
           "person_ids": [
             3968,
             3969,
-            4773
+            4775
           ]
         },
         {
           "area": "Restructuring & Insolvency",
           "person_ids": [
-            4754,
+            4756,
             3973
           ]
         }
@@ -4821,34 +4823,34 @@
         {
           "area": "Mergers & Acquisitions",
           "person_ids": [
-            4791,
-            4790,
+            4793,
+            4792,
             3796,
-            4784,
+            4786,
+            4787,
+            4783,
+            4788,
+            4790,
+            3797,
+            4791,
+            3795,
             4785,
             4781,
-            4786,
-            4788,
-            3797,
-            4789,
-            3795,
-            4783,
             4779,
-            4777,
-            4792,
-            4787,
+            4794,
+            4789,
             3798,
-            4780,
-            4774,
-            4782
+            4782,
+            4776,
+            4784
           ]
         },
         {
           "area": "Unclassified",
           "person_ids": [
-            4776,
             4778,
-            4775,
+            4780,
+            4777,
             4004,
             4003,
             4005
@@ -5529,32 +5531,32 @@
         {
           "area": "Unclassified",
           "person_ids": [
-            4716,
-            4708,
-            4711,
-            4700,
-            4722,
-            4709,
-            4702,
-            4710,
-            4720,
-            3054,
-            4715,
-            4721,
             4718,
-            4703,
-            3057,
+            4710,
+            4713,
+            4702,
+            4724,
+            4711,
+            4704,
+            4712,
+            4722,
+            3054,
             4717,
-            4725,
-            4495,
+            4723,
+            4720,
+            4705,
+            3057,
             4719,
-            4732,
-            4733,
+            4727,
+            4495,
+            4721,
+            4734,
+            4735,
             3055,
             3056,
-            4713,
-            4712,
-            4701
+            4715,
+            4714,
+            4703
           ]
         },
         {
@@ -5571,9 +5573,9 @@
             2350,
             1023,
             2164,
-            4705,
-            1028,
             4707,
+            1028,
+            4709,
             2349,
             1029,
             2165,
@@ -5581,24 +5583,24 @@
             2545,
             2351,
             1030,
-            4706,
+            4708,
             2352
           ]
         },
         {
           "area": "Mergers & Acquisitions",
           "person_ids": [
-            4729,
-            3602,
-            4714,
-            4726,
-            4723,
-            3601,
-            4727,
-            4724,
-            4730,
             4731,
-            4728
+            3602,
+            4716,
+            4728,
+            4725,
+            3601,
+            4729,
+            4726,
+            4732,
+            4733,
+            4730
           ]
         }
       ]
@@ -6218,7 +6220,7 @@
             2766,
             3579,
             611,
-            4704,
+            4706,
             2760,
             2042,
             2251,
@@ -6542,43 +6544,43 @@
         {
           "area": "Unclassified",
           "person_ids": [
-            4807,
-            4806,
-            4803,
+            4809,
+            4808,
             4805,
-            4804
+            4807,
+            4806
           ]
         },
         {
           "area": "Capital Markets",
           "person_ids": [
+            4797,
+            4796,
             4795,
-            4794,
-            4793,
-            4796
+            4798
           ]
         },
         {
           "area": "Mergers & Acquisitions",
           "person_ids": [
-            4802,
-            4799,
+            4804,
             4801,
-            4800
+            4803,
+            4802
           ]
         },
         {
           "area": "Private Equity & Venture Capital",
           "person_ids": [
-            4797,
-            4793,
-            4798
+            4799,
+            4795,
+            4800
           ]
         },
         {
           "area": "Corporate & Commercial",
           "person_ids": [
-            4801
+            4803
           ]
         }
       ]
@@ -6727,10 +6729,10 @@
         {
           "area": "Unclassified",
           "person_ids": [
-            4808,
-            4240,
             4810,
-            4809,
+            4240,
+            4812,
+            4811,
             4241
           ]
         }
@@ -7004,7 +7006,7 @@
             2178,
             563,
             4318,
-            4734,
+            4736,
             2569,
             1076,
             195,
@@ -7092,7 +7094,7 @@
             2176,
             2625,
             3139,
-            4736,
+            4738,
             2953,
             4144,
             4364,
@@ -7218,7 +7220,7 @@
             2579,
             2577,
             2872,
-            4735,
+            4737,
             4151,
             2724,
             994,
@@ -7355,7 +7357,7 @@
             2561,
             1710,
             4271,
-            4749,
+            4751,
             364,
             2957,
             3001,
@@ -7372,21 +7374,21 @@
             565,
             3303,
             1057,
-            4745,
+            4747,
             3310,
             4366,
             4153,
             3540,
-            4746,
+            4748,
             989,
             218,
             2671,
             2657,
             2528,
             2477,
-            4747,
+            4749,
             4345,
-            4739,
+            4741,
             3004,
             2837,
             4147,
@@ -7420,7 +7422,7 @@
             961,
             2817,
             1067,
-            4743,
+            4745,
             3444,
             1121,
             2783,
@@ -7434,7 +7436,7 @@
             2562,
             1814,
             2593,
-            4753,
+            4755,
             4143,
             571,
             3002,
@@ -7465,9 +7467,9 @@
             2595,
             1849,
             369,
-            4750,
+            4752,
             2621,
-            4742,
+            4744,
             2793,
             2701,
             1061,
@@ -7493,7 +7495,7 @@
             2872,
             206,
             4151,
-            4751,
+            4753,
             2558,
             4296,
             4350,
@@ -7507,7 +7509,7 @@
             2700,
             4145,
             2530,
-            4748,
+            4750,
             1987,
             4154,
             2708,
@@ -7518,7 +7520,7 @@
             1981,
             3007,
             3006,
-            4744,
+            4746,
             572,
             196,
             4298,
@@ -7551,7 +7553,7 @@
             2918,
             217,
             3293,
-            4738,
+            4740,
             4292,
             3299,
             1709,
@@ -7561,7 +7563,7 @@
             2999,
             3061,
             2129,
-            4741,
+            4743,
             2077,
             3059,
             573,
@@ -7571,14 +7573,14 @@
             1823,
             4290,
             962,
-            4752,
+            4754,
             438,
             951,
             4291,
             2655,
             363,
             2527,
-            4740,
+            4742,
             1813,
             4418,
             4150,
@@ -7630,7 +7632,7 @@
             1986,
             4177,
             2454,
-            4737,
+            4739,
             1275,
             957,
             3476,
@@ -8212,7 +8214,7 @@
   ],
   "people": [
     {
-      "id": 4665,
+      "id": 4667,
       "name": "A Pooja Shree",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -8746,7 +8748,7 @@
       "snapshot": "JSA, Trilegal act on Apax Partners investing ₹1,500 crore in iD Fresh Food - Bar and Bench"
     },
     {
-      "id": 4694,
+      "id": 4696,
       "name": "Aakarsh Chandranahu",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -8914,7 +8916,7 @@
       "snapshot": "Trilegal advises Iswarya Health on securing ₹355 crore investment from OrbiMed"
     },
     {
-      "id": 4754,
+      "id": 4756,
       "name": "Aakash Karekar",
       "firm": "Kochhar & Co",
       "role": "Associate",
@@ -9234,7 +9236,7 @@
       "snapshot": "JSA acts on PwC India - PwC US joint venture"
     },
     {
-      "id": 4627,
+      "id": 4629,
       "name": "Aarathi Das",
       "firm": "DSK Legal",
       "role": "Senior Associate",
@@ -9846,6 +9848,26 @@
             "currency": "INR",
             "amount": 12550000000,
             "amount_inr": 12550000000,
+            "approx": false
+          }
+        },
+        {
+          "headline": "Cyril Amarchand Mangaldas Advised Placement Agents On Poonawalla Fincorp’s INR 3,000 Crore QIP",
+          "client": "Placement Agents",
+          "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-poonawalla-fincorp-qip-992838",
+          "source": "Legal Era",
+          "published_at": "2026-12-12",
+          "types": [
+            "QIP"
+          ],
+          "practice_areas": [
+            "Capital Markets"
+          ],
+          "value": {
+            "raw": "INR 3,000 Crore",
+            "currency": "INR",
+            "amount": 30000000000,
+            "amount_inr": 30000000000,
             "approx": false
           }
         }
@@ -10721,7 +10743,7 @@
       }
     },
     {
-      "id": 4631,
+      "id": 4633,
       "name": "Aayush Ambasht",
       "firm": "DSK Legal",
       "role": "Associate",
@@ -12759,7 +12781,7 @@
       "snapshot": "Cyril Amarchand Mangaldas cements Ambuja – ACC merger - Bar and Bench"
     },
     {
-      "id": 4734,
+      "id": 4736,
       "name": "Abhilash Raghav",
       "firm": "Trilegal",
       "role": "Senior Associate",
@@ -19300,7 +19322,7 @@
       "snapshot": "DMD Advocates, EY Law Ireland advise Carbery Group on strategic investment in Bayfield Food Ingredients"
     },
     {
-      "id": 4716,
+      "id": 4718,
       "name": "Aditi Kundu",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -23924,7 +23946,7 @@
       "snapshot": "Trilegal acts on Berry Street - Healthify merger"
     },
     {
-      "id": 4729,
+      "id": 4731,
       "name": "Advaita Kapoor",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -24119,7 +24141,7 @@
       "snapshot": "CAM, Trilegal act on MEIL Energy acquiring a 250 MW thermal power project in Tamil Nadu ..."
     },
     {
-      "id": 4708,
+      "id": 4710,
       "name": "Advised Broker",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -24150,7 +24172,7 @@
       "snapshot": "S&R Associates Advised Broker On INR 35.49 Billion Sale Of 10.16 Million Equity Shares Of Schaeffler..."
     },
     {
-      "id": 4711,
+      "id": 4713,
       "name": "Advised IHH Healthcare Berhad",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -24181,7 +24203,7 @@
       "snapshot": "S&R Associates Advised IHH Healthcare Berhad On INR 22 Billion Transfer Of Stake In Gleneagles Healthcare ..."
     },
     {
-      "id": 4700,
+      "id": 4702,
       "name": "Advised Selling Shareholder",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -25699,7 +25721,7 @@
       "snapshot": "JSA advises NaBFID, Axis Bank, PTC India FinServ on financing for telecommunications infrastructure project"
     },
     {
-      "id": 4658,
+      "id": 4660,
       "name": "Aishwarya Ghule",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -25917,7 +25939,7 @@
       "snapshot": "JSA, Khaitan & Co act on IndiaRF acquiring majority stake in Ashok Iron Works' casting and machining business"
     },
     {
-      "id": 4791,
+      "id": 4793,
       "name": "Aishwarya Narasimhan",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Associate",
@@ -29212,7 +29234,7 @@
       "snapshot": "Shardul Amarchand Mangaldas, Khaitan & Co act on Swara Baby Products ..."
     },
     {
-      "id": 4722,
+      "id": 4724,
       "name": "Akshat Kulshrestha",
       "firm": "S&R Associates",
       "role": "Partner",
@@ -31469,7 +31491,7 @@
       "snapshot": "JSA acts on Two Point O Capital Series A fundraise"
     },
     {
-      "id": 4790,
+      "id": 4792,
       "name": "Alekhya Kanda",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Senior Associate",
@@ -32665,7 +32687,7 @@
       "snapshot": "JSA acts on PwC India - PwC US joint venture"
     },
     {
-      "id": 4648,
+      "id": 4650,
       "name": "Alpesh Parekh",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -33267,7 +33289,7 @@
       "snapshot": "Fox & Mandal acts on SD International proposed IPO"
     },
     {
-      "id": 4643,
+      "id": 4645,
       "name": "Aman Nayar",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -34227,7 +34249,7 @@
       "snapshot": "JSA, ELP act on TravelPlus ₹250 crore+ IPO filing - Bar and Bench"
     },
     {
-      "id": 4807,
+      "id": 4809,
       "name": "Ambuja Jain",
       "firm": "Singhania & Co",
       "role": "Associate",
@@ -34646,7 +34668,7 @@
       "snapshot": "Trilegal, Verist Law, TT&A, Hogan Lovells act on Marri Retail ₹522 crore+ proposed IPO"
     },
     {
-      "id": 4806,
+      "id": 4808,
       "name": "Amit Bansal",
       "firm": "Singhania & Co",
       "role": "Partner",
@@ -34992,7 +35014,7 @@
       "snapshot": "JSA, ELP act on TravelPlus ₹250 crore+ IPO filing - Bar and Bench"
     },
     {
-      "id": 4634,
+      "id": 4636,
       "name": "Amit Panwar",
       "firm": "Khaitan & Co",
       "role": "Principal Associate",
@@ -36128,7 +36150,7 @@
       "snapshot": "SAM advises ChrysCapital on minority stake acquisition in Linux Laboratories; K Law advises Tata..."
     },
     {
-      "id": 4638,
+      "id": 4640,
       "name": "Amruta Joshi",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -37798,7 +37820,7 @@
       "snapshot": "JSA, Collyer Law, Argus Partners, IC RegFin Legal act on Meesho's ₹202 crore acquisition ..."
     },
     {
-      "id": 4663,
+      "id": 4665,
       "name": "Anantha S Desikan",
       "firm": "Khaitan & Co",
       "role": "Principal Associate",
@@ -38409,7 +38431,7 @@
       "snapshot": "SAM acts on Tractor Junction ₹200 crore fundraise - Bar and Bench"
     },
     {
-      "id": 4683,
+      "id": 4685,
       "name": "Anasruta Roy",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -39261,7 +39283,7 @@
       "snapshot": "Dua Associates advises Piramal Finance on ₹125 crore financing for residential projects in Bengaluru"
     },
     {
-      "id": 4762,
+      "id": 4764,
       "name": "Angad Verma",
       "firm": "Dua Associates",
       "role": "Partner",
@@ -40677,7 +40699,7 @@
       "snapshot": "NSE IPO: Which law firms are advising the stock exchange on its public listing?"
     },
     {
-      "id": 4749,
+      "id": 4751,
       "name": "Anirudh Banga",
       "firm": "Trilegal",
       "role": "Counsel",
@@ -40743,7 +40765,7 @@
       "snapshot": "CAM, SAM act on Devyani International – Sapphire Foods merger"
     },
     {
-      "id": 4758,
+      "id": 4760,
       "name": "Anirudh Jaiswal",
       "firm": "Dua Associates",
       "role": "Associate",
@@ -41779,6 +41801,26 @@
             "currency": "INR",
             "amount": 21000000000,
             "amount_inr": 21000000000,
+            "approx": false
+          }
+        },
+        {
+          "headline": "Cyril Amarchand Mangaldas Advised Placement Agents On Poonawalla Fincorp’s INR 3,000 Crore QIP",
+          "client": "Placement Agents",
+          "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-poonawalla-fincorp-qip-992838",
+          "source": "Legal Era",
+          "published_at": "2026-12-12",
+          "types": [
+            "QIP"
+          ],
+          "practice_areas": [
+            "Capital Markets"
+          ],
+          "value": {
+            "raw": "INR 3,000 Crore",
+            "currency": "INR",
+            "amount": 30000000000,
+            "amount_inr": 30000000000,
             "approx": false
           }
         }
@@ -44553,7 +44595,7 @@
       "snapshot": "Advent International set to invest ~₹2,750 crore in Aditya Birla Housing Finance; CAM, AZB advise"
     },
     {
-      "id": 4776,
+      "id": 4778,
       "name": "Annanya Elhence",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Associate",
@@ -45620,7 +45662,7 @@
       "snapshot": "Shardul and Cyril Amarchand Mangaldas act on Elevate Campuses ₹2,100 crore IPO"
     },
     {
-      "id": 4808,
+      "id": 4810,
       "name": "Anshika Yadav",
       "firm": "TLH Advocates & Solicitors",
       "role": "Senior Associate",
@@ -47962,7 +48004,7 @@
       "snapshot": "CAM, Trilegal act on SEDEMAC Mechatronics ~₹1,087 crore IPO - Bar and Bench"
     },
     {
-      "id": 4771,
+      "id": 4773,
       "name": "Anuj Kaila",
       "firm": "Kochhar & Co",
       "role": "Partner",
@@ -48444,7 +48486,7 @@
       "snapshot": "CAM advises Hiranandani Financial Services on raising ₹800 crore from Vitruvian"
     },
     {
-      "id": 4761,
+      "id": 4763,
       "name": "Anukriti Prakash",
       "firm": "Dua Associates",
       "role": "Senior Associate",
@@ -52251,7 +52293,7 @@
       "snapshot": "CAM, AZB act on Warburg Pincus acquiring stake in Fleur Hotels - Bar and Bench"
     },
     {
-      "id": 4795,
+      "id": 4797,
       "name": "Apoorva Kuthiala",
       "firm": "Singhania & Co",
       "role": "Principal Associate",
@@ -52441,7 +52483,7 @@
       "snapshot": "CAM, Trilegal, SAM act on Bharti Airtel, Carlyle, Alpha Wave investing $1 billion in Airtel's Nxtra Data"
     },
     {
-      "id": 4704,
+      "id": 4706,
       "name": "Apoorva Tyagi",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Associate",
@@ -53731,7 +53773,7 @@
       }
     },
     {
-      "id": 4802,
+      "id": 4804,
       "name": "Archita Chaturvedi",
       "firm": "Singhania & Co",
       "role": "Associate",
@@ -56229,7 +56271,7 @@
       "snapshot": "CAM, AZB, Hogan Lovells act on Park Hospitals ₹920 crore IPO"
     },
     {
-      "id": 4679,
+      "id": 4681,
       "name": "Arnav Animesh Adani",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -57465,7 +57507,7 @@
       "snapshot": "Khaitan & Co advises Advent International on ₹3,150 crore investment in Yatharth Hospital & Trauma Care..."
     },
     {
-      "id": 4644,
+      "id": 4646,
       "name": "Arth Manish Ghiya",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -58776,7 +58818,7 @@
       "snapshot": "Cyril Amarchand Mangaldas, Khaitan & Co, Latham & Watkins act on Dhoot Transmission ₹3,066 crore IPO"
     },
     {
-      "id": 4745,
+      "id": 4747,
       "name": "Aryan Bhatia",
       "firm": "Trilegal",
       "role": "Associate",
@@ -61453,7 +61495,7 @@
       "snapshot": "Fox Mandal & Associates advises Kotak Mahindra Investments on extending ₹300 crore+ to Nambiar Ensemble..."
     },
     {
-      "id": 4746,
+      "id": 4748,
       "name": "Astha Srivastava",
       "firm": "Trilegal",
       "role": "Partner",
@@ -61582,7 +61624,7 @@
       "snapshot": "TPG-led consortium to acquire Aseem Infra Finance; CAM, Linklaters, Trilegal, SAM advise"
     },
     {
-      "id": 4799,
+      "id": 4801,
       "name": "Atharv Gupta",
       "firm": "Singhania & Co",
       "role": "Senior Associate",
@@ -62051,7 +62093,7 @@
       "snapshot": "Khaitan & Co acts on Muthoot FinCorp ₹3,000 crore IPO"
     },
     {
-      "id": 4784,
+      "id": 4786,
       "name": "Atrijo Banerjee",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Associate",
@@ -65972,7 +66014,7 @@
       "snapshot": "SNG & Partners advises ICICI managed Fund on acquisition of Purva Ruby Properties"
     },
     {
-      "id": 4709,
+      "id": 4711,
       "name": "Ayushi Shrivastava",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -67402,7 +67444,7 @@
       "snapshot": "AZB, JSA act on Canara Robeco ~₹1,326 crore IPO"
     },
     {
-      "id": 4702,
+      "id": 4704,
       "name": "Bhanusri S",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -67486,7 +67528,7 @@
       "snapshot": "KreditBee becomes Unicorn with $280 million Series E fundraise; Touchstone, Trilegal ...",
       "same_name_elsewhere": [
         {
-          "id": 4702,
+          "id": 4704,
           "firm": "S&R Associates",
           "role": "Associate",
           "deal_count": 1
@@ -70615,7 +70657,7 @@
       "snapshot": "AZB & Partners Advised NaBFID On INR 1,046 Crore Term Loan Facility To Shrem InvIT"
     },
     {
-      "id": 4624,
+      "id": 4626,
       "name": "Bhushan Panse",
       "firm": "DSK Legal",
       "role": "Partner",
@@ -72756,7 +72798,7 @@
       "snapshot": "TT&A, Paul Weiss, Avisen Legal act on Carrier acquiring 75F Inc."
     },
     {
-      "id": 4803,
+      "id": 4805,
       "name": "Chaishta Channan",
       "firm": "Singhania & Co",
       "role": "Associate",
@@ -73522,7 +73564,7 @@
       "snapshot": "CAM, Trilegal act on MEIL Energy acquiring a 250 MW thermal power project in Tamil Nadu ..."
     },
     {
-      "id": 4785,
+      "id": 4787,
       "name": "Charms Mathews",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Senior Associate",
@@ -73555,7 +73597,7 @@
       "snapshot": "Lakshmikumaran & Sridharan Attorneys Advises Toyota Group On Acquisition Of Car Dealership Business From..."
     },
     {
-      "id": 4778,
+      "id": 4780,
       "name": "Charms Matthew",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Associate",
@@ -73667,7 +73709,7 @@
       "snapshot": "Khaitan & Co, JSA act on IIFL Finance updating its $1 billion Global Medium Term Note Programme"
     },
     {
-      "id": 4747,
+      "id": 4749,
       "name": "Charulatha Jagdish",
       "firm": "Trilegal",
       "role": "Senior Associate",
@@ -74226,7 +74268,7 @@
       "snapshot": "Trilegal, Verist Law, TT&A, Duane Morris act on Kanohar Electricals ₹1,055 crore IPO"
     },
     {
-      "id": 4656,
+      "id": 4658,
       "name": "Chirag Gohil",
       "firm": "Khaitan & Co",
       "role": "Senior Associate",
@@ -76583,7 +76625,7 @@
       "snapshot": "White & Case, AZB, Sullivan, Cyril Amarchand Mangaldas act on Sun Pharma's $11.75 ..."
     },
     {
-      "id": 4781,
+      "id": 4783,
       "name": "Debanik Bid",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Principal Associate",
@@ -77432,6 +77474,45 @@
         }
       ],
       "snapshot": "Khaitan & Co, Trilegal act on Blackstone-backed EPL - Indovida Packaging merger"
+    },
+    {
+      "id": 4625,
+      "name": "Deekshita Sriram",
+      "firm": "Cyril Amarchand Mangaldas",
+      "role": "Associate",
+      "role_bucket": "Associate",
+      "transaction_types": [
+        "QIP"
+      ],
+      "practice_areas": [
+        "Capital Markets"
+      ],
+      "clients": [
+        "Placement Agents"
+      ],
+      "deals": [
+        {
+          "headline": "Cyril Amarchand Mangaldas Advised Placement Agents On Poonawalla Fincorp’s INR 3,000 Crore QIP",
+          "client": "Placement Agents",
+          "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-poonawalla-fincorp-qip-992838",
+          "source": "Legal Era",
+          "published_at": "2026-12-12",
+          "types": [
+            "QIP"
+          ],
+          "practice_areas": [
+            "Capital Markets"
+          ],
+          "value": {
+            "raw": "INR 3,000 Crore",
+            "currency": "INR",
+            "amount": 30000000000,
+            "amount_inr": 30000000000,
+            "approx": false
+          }
+        }
+      ],
+      "snapshot": "Cyril Amarchand Mangaldas Advised Placement Agents On Poonawalla Fincorp’s INR 3,000 Crore QIP"
     },
     {
       "id": 2624,
@@ -78774,7 +78855,7 @@
       "snapshot": "CAM, AZB act on Warburg Pincus acquiring stake in Fleur Hotels - Bar and Bench"
     },
     {
-      "id": 4652,
+      "id": 4654,
       "name": "Deepesh Pillai",
       "firm": "Khaitan & Co",
       "role": "Senior Associate",
@@ -80133,7 +80214,7 @@
       "snapshot": "Cyril Amarchand Mangaldas Advised PVR INOX On 2.11% Equity Share Buyback"
     },
     {
-      "id": 4680,
+      "id": 4682,
       "name": "Devarshi Paul",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -80675,7 +80756,7 @@
       "snapshot": "Advent International set to invest ~₹2,750 crore in Aditya Birla Housing Finance; CAM, AZB advise"
     },
     {
-      "id": 4710,
+      "id": 4712,
       "name": "Devika Radha",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -80761,7 +80842,7 @@
       "snapshot": "JSA, ELP act on TravelPlus ₹250 crore+ IPO filing - Bar and Bench",
       "same_name_elsewhere": [
         {
-          "id": 4710,
+          "id": 4712,
           "firm": "S&R Associates",
           "role": "Associate",
           "deal_count": 1
@@ -81763,7 +81844,7 @@
       "snapshot": "SAM, Clove Legal act on JK Paper's ₹235 crore acquisition of Borkar Packaging"
     },
     {
-      "id": 4739,
+      "id": 4741,
       "name": "Dharmi Jilka",
       "firm": "Trilegal",
       "role": "Associate",
@@ -82159,7 +82240,7 @@
       "snapshot": "AZB & Partners Advised CMA CGM Group On Its USD 1.4 Billion Acquisition Of FedEx Supply Chain"
     },
     {
-      "id": 4671,
+      "id": 4673,
       "name": "Dhrutvi Modi",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -83734,7 +83815,7 @@
       "snapshot": "Khaitan & Co, Trilegal, Linklaters act on JSW Infrastructure ₹7,502 crore QIP"
     },
     {
-      "id": 4786,
+      "id": 4788,
       "name": "Dinesh Babu Eedi",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Partner",
@@ -84389,7 +84470,7 @@
       "snapshot": "Khaitan & Co, Metalegal act on L'Oreal acquiring majority stake in Innovist"
     },
     {
-      "id": 4672,
+      "id": 4674,
       "name": "Disha Jain",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -84479,7 +84560,7 @@
       "snapshot": "DMD Advocates advises investors on Tenet Diagnostics $30 million fundraise",
       "same_name_elsewhere": [
         {
-          "id": 4672,
+          "id": 4674,
           "firm": "Khaitan & Co",
           "role": "Associate",
           "deal_count": 1
@@ -84916,7 +84997,7 @@
       "snapshot": "Khaitan, SAM act on VINCI Highways acquiring 700 km highway assets across AP and Gujarat"
     },
     {
-      "id": 4794,
+      "id": 4796,
       "name": "Diviay Chadha",
       "firm": "Singhania & Co",
       "role": "Partner",
@@ -85669,7 +85750,7 @@
       "snapshot": "Advent International set to invest ~₹2,750 crore in Aditya Birla Housing Finance; CAM, AZB advise"
     },
     {
-      "id": 4645,
+      "id": 4647,
       "name": "Divyank Dewan",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -86034,7 +86115,7 @@
       "snapshot": "Trilegal, AZB & Partners act on BookMyShow securing investment from KKR"
     },
     {
-      "id": 4653,
+      "id": 4655,
       "name": "Diwankar Sethi",
       "firm": "Khaitan & Co",
       "role": "Senior Associate",
@@ -86260,7 +86341,7 @@
       "snapshot": "Trilegal, Sheppard act on $310 million acquisition of iMerit by EXL - Bar and Bench"
     },
     {
-      "id": 4698,
+      "id": 4700,
       "name": "Dnyaneshwari Chincholikar",
       "firm": "Khaitan & Co",
       "role": "Senior Associate",
@@ -90258,7 +90339,7 @@
       "snapshot": "JSA advises Manipal Hospitals on ₹495 crore hospital acquisition in Mumbai"
     },
     {
-      "id": 4692,
+      "id": 4694,
       "name": "Farooq Al Rafeeq",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -90598,7 +90679,7 @@
       "snapshot": "Trilegal, Cooley, AZB, Latham, SAM, CMS INDUSLAW act on CRED securing $900 million from Meta"
     },
     {
-      "id": 4659,
+      "id": 4661,
       "name": "G R Shreya Shetty",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -91134,7 +91215,7 @@
       "snapshot": "JSA, Lex Consult act on TPG NewQuest's exit from Forus Health"
     },
     {
-      "id": 4805,
+      "id": 4807,
       "name": "Garima Goel",
       "firm": "Singhania & Co",
       "role": "Associate",
@@ -91170,7 +91251,7 @@
       "snapshot": "Singhania & Co. Acted As Legal Counsels For SIDBI & FIRST"
     },
     {
-      "id": 4629,
+      "id": 4631,
       "name": "Garima Khare",
       "firm": "DSK Legal",
       "role": "Senior Associate",
@@ -95510,7 +95591,7 @@
       "snapshot": "AZB, JSA act on Canara Robeco ~₹1,326 crore IPO",
       "same_name_elsewhere": [
         {
-          "id": 4737,
+          "id": 4739,
           "firm": "Trilegal",
           "role": "Senior Associate",
           "deal_count": 1
@@ -95522,7 +95603,7 @@
       }
     },
     {
-      "id": 4737,
+      "id": 4739,
       "name": "Govind Roy",
       "firm": "Trilegal",
       "role": "Senior Associate",
@@ -95767,7 +95848,7 @@
       "snapshot": "Trilegal, Cooley, AZB, Latham, SAM, CMS INDUSLAW act on CRED securing $900 million from Meta"
     },
     {
-      "id": 4736,
+      "id": 4738,
       "name": "Gungun Anand",
       "firm": "Trilegal",
       "role": "Associate",
@@ -96217,7 +96298,7 @@
       "snapshot": "Dhir & Dhir Associates assists in Powertronix Engineering proposed IPO"
     },
     {
-      "id": 4788,
+      "id": 4790,
       "name": "Guru Charan Anumula",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Associate",
@@ -97604,7 +97685,7 @@
       "snapshot": "Fox Mandal & Associates advises Mission of Mercy Hospital to partner with Narayana Health for its Park..."
     },
     {
-      "id": 4668,
+      "id": 4670,
       "name": "Harish Bojappa Kugunavar",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -99114,7 +99195,7 @@
       "snapshot": "AZB, JSA act on Canara Robeco ~₹1,326 crore IPO"
     },
     {
-      "id": 4695,
+      "id": 4697,
       "name": "Harsh Walia",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -101612,7 +101693,7 @@
       "snapshot": "CAM, SAM act on Devyani International – Sapphire Foods merger"
     },
     {
-      "id": 4630,
+      "id": 4632,
       "name": "Hemang Mankar",
       "firm": "DSK Legal",
       "role": "Associate",
@@ -102191,7 +102272,7 @@
       "snapshot": "Trilegal advises SBI Funds International on launch of Signature CIO Funds from GIFT City"
     },
     {
-      "id": 4775,
+      "id": 4777,
       "name": "Hima Swetha",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Associate",
@@ -106856,7 +106937,7 @@
       "snapshot": "DSK Legal, Cyril Amarchand Mangaldas act on TiL investing $1 billion in Adani Vizhinjam Port"
     },
     {
-      "id": 4720,
+      "id": 4722,
       "name": "Ishita Mathur",
       "firm": "S&R Associates",
       "role": "Counsel",
@@ -112440,7 +112521,7 @@
       "snapshot": "IC RegFin Legal, Rajani Associates, SAM act on NowPurchase fundraise"
     },
     {
-      "id": 4676,
+      "id": 4678,
       "name": "Jessica Gandhi",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -115203,7 +115284,7 @@
       "snapshot": "HSF Kramer, Schellenberg Wittmer, Niederer Kraft Frey act on Zydus Pharma's acquisition of Sintetica"
     },
     {
-      "id": 4770,
+      "id": 4772,
       "name": "Joshua George",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -116929,7 +117010,7 @@
       "snapshot": "Trilegal advises Allana Group on JV with Captain Fresh to launch India's largest ... - Bar and Bench"
     },
     {
-      "id": 4688,
+      "id": 4690,
       "name": "Kabir Bogra",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -118741,7 +118822,7 @@
       "snapshot": "TLH Advocates advises Arete Hospitals on sale of hospital business to Aurevia Hospitals"
     },
     {
-      "id": 4764,
+      "id": 4766,
       "name": "Kapil Saxena",
       "firm": "Dua Associates",
       "role": "Principal Associate",
@@ -121704,7 +121785,7 @@
       }
     },
     {
-      "id": 4743,
+      "id": 4745,
       "name": "Kashish Jaitley",
       "firm": "Trilegal",
       "role": "Senior Associate",
@@ -122989,7 +123070,7 @@
       "snapshot": "Antares, SAM guide IHCL acquisition of 51% stake in Brij Hotels - Bar and Bench"
     },
     {
-      "id": 4626,
+      "id": 4628,
       "name": "Kavya Balram",
       "firm": "DSK Legal",
       "role": "Principal Associate",
@@ -124874,7 +124955,7 @@
       "snapshot": "Saraf and Partners acts on Fortis - SLJ Society collaboration for super specialty hospital in Ashok Vihar,..."
     },
     {
-      "id": 4632,
+      "id": 4634,
       "name": "Khushi Dadia",
       "firm": "DSK Legal",
       "role": "Associate",
@@ -125563,7 +125644,7 @@
       "snapshot": "CAM, AZB, Hogan Lovells act on Park Hospitals ₹920 crore IPO"
     },
     {
-      "id": 4697,
+      "id": 4699,
       "name": "Khyati Goel",
       "firm": "Khaitan & Co",
       "role": "Senior Associate",
@@ -128215,7 +128296,7 @@
       "snapshot": "Argus Partners, Trilegal act on Surya Hospitals securing investment from Novo Holdings"
     },
     {
-      "id": 4670,
+      "id": 4672,
       "name": "Krishnendu Ghosh",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -130226,7 +130307,7 @@
       "snapshot": "CAM advises Statkraft A.S. on 100% stake sale of wholly owned subsidiary, Mandakini Jal Urja"
     },
     {
-      "id": 4789,
+      "id": 4791,
       "name": "Kumar Panda",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Principal Associate",
@@ -130358,7 +130439,7 @@
       "snapshot": "SAM, Linklaters act on Biocon Limited ₹4,150 crore QIP - Bar and Bench",
       "same_name_elsewhere": [
         {
-          "id": 4801,
+          "id": 4803,
           "firm": "Singhania & Co",
           "role": "Principal Associate",
           "deal_count": 3
@@ -130370,7 +130451,7 @@
       }
     },
     {
-      "id": 4801,
+      "id": 4803,
       "name": "Kumar Shubham",
       "firm": "Singhania & Co",
       "role": "Principal Associate",
@@ -132598,7 +132679,7 @@
       "snapshot": "SAM, Rajani, Trilegal act on Aequs ₹1,100 crore IPO and pre-IPO placement"
     },
     {
-      "id": 4691,
+      "id": 4693,
       "name": "Laksh Manocha",
       "firm": "Khaitan & Co",
       "role": "Senior Associate",
@@ -132669,7 +132750,7 @@
       "snapshot": "upGrad acquires Unacademy for $206 million; JSA, CMS INDUSLAW, Khaitan, River Law, CAM, SAM, BLC, Bharucha..."
     },
     {
-      "id": 4753,
+      "id": 4755,
       "name": "Lakshaya Grover",
       "firm": "Trilegal",
       "role": "Associate",
@@ -133369,7 +133450,7 @@
       "snapshot": "Blackstone-backed Nexus shops for Kolkata mall Diamond Plaza; Khaitan, SAM advise"
     },
     {
-      "id": 4772,
+      "id": 4774,
       "name": "Lavanya Ambalkar",
       "firm": "Kochhar & Co",
       "role": "Associate",
@@ -136918,7 +136999,7 @@
       "snapshot": "JSA acts on Bacancy Systems Series A fundraise - Bar and Bench"
     },
     {
-      "id": 4674,
+      "id": 4676,
       "name": "Mahika Suri",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -137248,7 +137329,7 @@
       "snapshot": "SAM, Khaitan act on Aica Kogyo Co acquiring controlling stake in Stylam Industries for $225 million"
     },
     {
-      "id": 4715,
+      "id": 4717,
       "name": "Maideni Shukla",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -139665,7 +139746,7 @@
       "snapshot": "Blackstone-backed Nexus shops for Kolkata mall Diamond Plaza; Khaitan, SAM advise"
     },
     {
-      "id": 4677,
+      "id": 4679,
       "name": "Manas Pandey",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -144019,7 +144100,7 @@
       "snapshot": "SAM, CAM, Latham act on Groww ₹6,632 crore IPO - Bar and Bench"
     },
     {
-      "id": 4783,
+      "id": 4785,
       "name": "Mathanki Narayanan",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Associate",
@@ -145148,7 +145229,7 @@
       }
     },
     {
-      "id": 4810,
+      "id": 4812,
       "name": "Mayank Kumar",
       "firm": "TLH Advocates & Solicitors",
       "role": "Senior Associate",
@@ -145590,6 +145671,26 @@
             "currency": "INR",
             "amount": 26000000000,
             "amount_inr": 26000000000,
+            "approx": false
+          }
+        },
+        {
+          "headline": "Cyril Amarchand Mangaldas Advised Placement Agents On Poonawalla Fincorp’s INR 3,000 Crore QIP",
+          "client": "Placement Agents",
+          "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-poonawalla-fincorp-qip-992838",
+          "source": "Legal Era",
+          "published_at": "2026-12-12",
+          "types": [
+            "QIP"
+          ],
+          "practice_areas": [
+            "Capital Markets"
+          ],
+          "value": {
+            "raw": "INR 3,000 Crore",
+            "currency": "INR",
+            "amount": 30000000000,
+            "amount_inr": 30000000000,
             "approx": false
           }
         }
@@ -146902,7 +147003,7 @@
       "snapshot": "AZB, CAM, Latham act on TCS securing ₹9,000 crore investment from TPG for AI data ..."
     },
     {
-      "id": 4646,
+      "id": 4648,
       "name": "Meha Patel",
       "firm": "Khaitan & Co",
       "role": "Principal Associate",
@@ -147368,7 +147469,7 @@
       "snapshot": "JSA advises Indigrid on ₹372 crore acquisition of Gadag Transmission - Bar and Bench"
     },
     {
-      "id": 4721,
+      "id": 4723,
       "name": "Meher Tandon",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -148358,7 +148459,7 @@
       "snapshot": "SAM advises on ₹2,300 crore refinancing of Jayaswal Neco Industries - Bar and Bench"
     },
     {
-      "id": 4768,
+      "id": 4770,
       "name": "Mihir Gupte",
       "firm": "Khaitan & Co",
       "role": "Senior Associate",
@@ -149474,7 +149575,7 @@
       "snapshot": "SAM advises Anzen India on acquisition of majority stake in 12 Solar"
     },
     {
-      "id": 4779,
+      "id": 4781,
       "name": "Mitushi Garg",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Principal Associate",
@@ -150543,7 +150644,7 @@
       "snapshot": "CPP Investments to invest ₹3,000 crore in Prestige Hospitality Ventures; Trilegal, CAM advise"
     },
     {
-      "id": 4705,
+      "id": 4707,
       "name": "Mohnish Mathew",
       "firm": "S&R Associates",
       "role": "Counsel",
@@ -152734,7 +152835,7 @@
       "snapshot": "Trilegal acts on GSP Crop Science ₹400 crore IPO - Bar and Bench"
     },
     {
-      "id": 4755,
+      "id": 4757,
       "name": "Munish Sharma",
       "firm": "Dua Associates",
       "role": "Partner",
@@ -154568,6 +154669,45 @@
         }
       ],
       "snapshot": "Oriental Hotels merges into The Indian Hotel Company; Cyril Amarchand Mangaldas advises"
+    },
+    {
+      "id": 4624,
+      "name": "Naman Kulshreshtha",
+      "firm": "Cyril Amarchand Mangaldas",
+      "role": "Associate",
+      "role_bucket": "Associate",
+      "transaction_types": [
+        "QIP"
+      ],
+      "practice_areas": [
+        "Capital Markets"
+      ],
+      "clients": [
+        "Placement Agents"
+      ],
+      "deals": [
+        {
+          "headline": "Cyril Amarchand Mangaldas Advised Placement Agents On Poonawalla Fincorp’s INR 3,000 Crore QIP",
+          "client": "Placement Agents",
+          "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-poonawalla-fincorp-qip-992838",
+          "source": "Legal Era",
+          "published_at": "2026-12-12",
+          "types": [
+            "QIP"
+          ],
+          "practice_areas": [
+            "Capital Markets"
+          ],
+          "value": {
+            "raw": "INR 3,000 Crore",
+            "currency": "INR",
+            "amount": 30000000000,
+            "amount_inr": 30000000000,
+            "approx": false
+          }
+        }
+      ],
+      "snapshot": "Cyril Amarchand Mangaldas Advised Placement Agents On Poonawalla Fincorp’s INR 3,000 Crore QIP"
     },
     {
       "id": 1234,
@@ -156483,7 +156623,7 @@
       "snapshot": "DMD Advocates, JSA act on acquisition of Noble Seeds by BASF | Nunhems"
     },
     {
-      "id": 4767,
+      "id": 4769,
       "name": "Naresh Khanna",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -156573,7 +156713,7 @@
       "snapshot": "Lex Consult, JSA act on Supply6 Series A fundraise"
     },
     {
-      "id": 4773,
+      "id": 4775,
       "name": "Narinder Kaul",
       "firm": "Kochhar & Co",
       "role": "Senior Associate",
@@ -157033,7 +157173,7 @@
       "snapshot": "JSA, ELP act on TravelPlus ₹250 crore+ IPO filing - Bar and Bench"
     },
     {
-      "id": 4707,
+      "id": 4709,
       "name": "Nathaniel Warjri",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -158159,7 +158299,7 @@
       }
     },
     {
-      "id": 4777,
+      "id": 4779,
       "name": "Neelambera Sandeepan",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Partner",
@@ -159260,7 +159400,7 @@
       "snapshot": "Khaitan & Co, JSA act on Matel ₹130 crore Series B fundraise"
     },
     {
-      "id": 4792,
+      "id": 4794,
       "name": "Netri Agrawal",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Associate",
@@ -159850,7 +159990,7 @@
       "snapshot": "Anagram, SAM, Trilegal, AZB act on Mensa Group reverse merger to India"
     },
     {
-      "id": 4699,
+      "id": 4701,
       "name": "Nidhi Gupta",
       "firm": "Khaitan & Co",
       "role": "Senior Associate",
@@ -163217,7 +163357,7 @@
       "snapshot": "Uría Menéndez, CAM, Pérez-Llorca, Weil, Khaitan act on €600 million acquisition of Ayesa ..."
     },
     {
-      "id": 4650,
+      "id": 4652,
       "name": "Nikunj Jhunjhunwala",
       "firm": "Khaitan & Co",
       "role": "Principal Associate",
@@ -165788,7 +165928,7 @@
       "snapshot": "Aditya Birla acquires Sprng Energy from Shell for $1.8 billion; Khaitan & Co, Trilegal advise"
     },
     {
-      "id": 4750,
+      "id": 4752,
       "name": "Nishtha Shukla",
       "firm": "Trilegal",
       "role": "Senior Associate",
@@ -165954,7 +166094,7 @@
       "snapshot": "Trilegal acts on Power Finance Corp ~₹1057 crore NCD issuance - Bar and Bench"
     },
     {
-      "id": 4718,
+      "id": 4720,
       "name": "Niti Dixit",
       "firm": "S&R Associates",
       "role": "Partner",
@@ -166336,7 +166476,7 @@
       "snapshot": "Trilegal, Khaitan & Co act on JBM Ecolife Mobility securing ₹750 crore from Motilal Oswal"
     },
     {
-      "id": 4797,
+      "id": 4799,
       "name": "Nitish Mawkin",
       "firm": "Singhania & Co",
       "role": "Associate Partner",
@@ -167091,7 +167231,7 @@
       "snapshot": "JSA, Khaitan act on Coforge's $2.35 billion acquisition of Encora - Bar and Bench"
     },
     {
-      "id": 4686,
+      "id": 4688,
       "name": "Nizel Pradhan",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -167663,7 +167803,7 @@
       "snapshot": "AZB, Cyril Amarchand Mangaldas, Hogan Lovells act on Blue Jet Healthcare ₹800 crore QIP"
     },
     {
-      "id": 4742,
+      "id": 4744,
       "name": "Ojas Sadanand Date",
       "firm": "Trilegal",
       "role": "Associate",
@@ -167950,7 +168090,7 @@
       "snapshot": "Fox Mandal & Associates advises Mission of Mercy Hospital to partner with Narayana Health for its Park..."
     },
     {
-      "id": 4714,
+      "id": 4716,
       "name": "Oshika Nayak",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -168958,7 +169098,7 @@
       "snapshot": "JSA advises 360 ONE Alternates on ₹2,790 crore investment in Adani Airports"
     },
     {
-      "id": 4809,
+      "id": 4811,
       "name": "Palash Taing",
       "firm": "TLH Advocates & Solicitors",
       "role": "Principal Associate",
@@ -170619,7 +170759,7 @@
       "snapshot": "CAM, AZB act on Warburg Pincus acquiring stake in Fleur Hotels - Bar and Bench",
       "same_name_elsewhere": [
         {
-          "id": 4787,
+          "id": 4789,
           "firm": "Lakshmikumaran & Sridharan Attorneys",
           "role": "Principal Associate",
           "deal_count": 1
@@ -170631,7 +170771,7 @@
       }
     },
     {
-      "id": 4787,
+      "id": 4789,
       "name": "Parth Agrawal",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Principal Associate",
@@ -173201,7 +173341,7 @@
       "snapshot": "JSA advises 360 ONE Alternates on ₹2,790 crore investment in Adani Airports"
     },
     {
-      "id": 4703,
+      "id": 4705,
       "name": "Poorna Shree A",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -174018,7 +174158,7 @@
       "snapshot": "TT&A, S&R, SAM, Agram act on Tata Motors acquiring controlling stake in Freight Tiger"
     },
     {
-      "id": 4660,
+      "id": 4662,
       "name": "Pradip Kumar Khaitan",
       "firm": "Khaitan & Co",
       "role": "Senior Partner",
@@ -174508,7 +174648,7 @@
       "snapshot": "Aritra Partners, JSA act on Ethereal Machines $28.5 million Series B fundraise"
     },
     {
-      "id": 4685,
+      "id": 4687,
       "name": "Pragyansh Nigam",
       "firm": "Khaitan & Co",
       "role": "Senior Associate",
@@ -179270,7 +179410,7 @@
       "snapshot": "Khaitan, JSA act on Augmont ₹800 crore proposed IPO - Bar and Bench"
     },
     {
-      "id": 4726,
+      "id": 4728,
       "name": "Pratichi Mishra",
       "firm": "S&R Associates",
       "role": "Partner",
@@ -179805,7 +179945,7 @@
       "snapshot": "CAM advises Jindal Power on acquisition of 1320 MW thermal power plant in Haryana"
     },
     {
-      "id": 4628,
+      "id": 4630,
       "name": "Pratyaksh Chandra",
       "firm": "DSK Legal",
       "role": "Associate",
@@ -180194,7 +180334,7 @@
       "snapshot": "Trilegal, AZB & Partners act on BookMyShow securing investment from KKR"
     },
     {
-      "id": 4693,
+      "id": 4695,
       "name": "Pratyusha Dasgupta",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -180918,7 +181058,7 @@
       "snapshot": "Khaitan & Co, JSA act on Matel ₹130 crore Series B fundraise"
     },
     {
-      "id": 4723,
+      "id": 4725,
       "name": "Prerana De",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -182120,7 +182260,7 @@
       "snapshot": "JSA acts on UnifyApps $50 million Series B fundraise"
     },
     {
-      "id": 4637,
+      "id": 4639,
       "name": "Priya Awasthi",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -182797,7 +182937,7 @@
       "snapshot": "CAM, JSA act on Anantam Highways Trust ₹400 crore IPO - Bar and Bench"
     },
     {
-      "id": 4667,
+      "id": 4669,
       "name": "Priyal Modi",
       "firm": "Khaitan & Co",
       "role": "Principal Associate",
@@ -184882,7 +185022,7 @@
       "snapshot": "IC RegFin Legal, CMS INDUSLAW, Trilegal act on Hyugalife ₹100 crore Series A fundraise"
     },
     {
-      "id": 4756,
+      "id": 4758,
       "name": "Punish Arora",
       "firm": "Dua Associates",
       "role": "Partner",
@@ -185910,7 +186050,7 @@
       "snapshot": "CAM advises QBE Holdings on acquiring Raheja QBE General Insurance Company"
     },
     {
-      "id": 4689,
+      "id": 4691,
       "name": "Raarah Gurjar",
       "firm": "Khaitan & Co",
       "role": "Principal Associate",
@@ -188334,7 +188474,7 @@
       "snapshot": "Khaitan & Co, Antares Legal act on Nexus Select Trust's ₹1,600 crore acquisition of mall and hotel in Guwahati"
     },
     {
-      "id": 4662,
+      "id": 4664,
       "name": "Rahul Chandramouli",
       "firm": "Khaitan & Co",
       "role": "Principal Associate",
@@ -195848,7 +195988,7 @@
       "snapshot": "CAM, Clifford Chance act on FarmCarbon $53 million fundraise - Bar and Bench"
     },
     {
-      "id": 4717,
+      "id": 4719,
       "name": "Reet Balmiki",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -196982,7 +197122,7 @@
       "snapshot": "Trilegal, CAM, Latham, AZB, Equilex, Macfarlanes advise on Mittal-Poonawalla consortium ..."
     },
     {
-      "id": 4735,
+      "id": 4737,
       "name": "Ria Agrawal",
       "firm": "Trilegal",
       "role": "Associate",
@@ -199368,7 +199508,7 @@
       "snapshot": "Anagram Partners, Khaitan & Co act on Brookfield's $1.7 billion acquisition of PGP Glass from Blackstone"
     },
     {
-      "id": 4751,
+      "id": 4753,
       "name": "Rishabh Garodia",
       "firm": "Trilegal",
       "role": "Senior Associate",
@@ -199544,7 +199684,7 @@
       "snapshot": "JSA acts on Goyaz Jewellery ₹130 crore Series A Fundraise"
     },
     {
-      "id": 4760,
+      "id": 4762,
       "name": "Rishabh Halwai",
       "firm": "Dua Associates",
       "role": "Principal Associate",
@@ -200083,7 +200223,7 @@
       "snapshot": "Khaitan & Co, Hogan Lovells Cadwalader act on Aditya Infotech ₹1,500 crore QIP"
     },
     {
-      "id": 4800,
+      "id": 4802,
       "name": "Rishev Andotra",
       "firm": "Singhania & Co",
       "role": "Associate",
@@ -201219,7 +201359,7 @@
       "snapshot": "JSA acts on PwC India - PwC US joint venture"
     },
     {
-      "id": 4725,
+      "id": 4727,
       "name": "Ritik Mohapatra",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -203330,7 +203470,7 @@
       "snapshot": "DSK Legal, Troutman Pepper Locke advise Energage on merger with Engagedly"
     },
     {
-      "id": 4639,
+      "id": 4641,
       "name": "Rohan Shrivastava",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -203890,7 +204030,7 @@
       "snapshot": "Lex Consult, JSA act on Supply6 Series A fundraise",
       "same_name_elsewhere": [
         {
-          "id": 4793,
+          "id": 4795,
           "firm": "Singhania & Co",
           "role": "Managing Partner",
           "deal_count": 2
@@ -203902,7 +204042,7 @@
       }
     },
     {
-      "id": 4793,
+      "id": 4795,
       "name": "Rohit Jain",
       "firm": "Singhania & Co",
       "role": "Managing Partner",
@@ -204370,7 +204510,7 @@
       }
     },
     {
-      "id": 4678,
+      "id": 4680,
       "name": "Rohitesh Tak",
       "firm": "Khaitan & Co",
       "role": "Principal Associate",
@@ -205061,7 +205201,7 @@
       "snapshot": "Trilegal, CAM set up Bain Capital - Sattva Group $100 million co-living platform under 'Colive' brand"
     },
     {
-      "id": 4664,
+      "id": 4666,
       "name": "Roshni Mulchandani",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -206109,7 +206249,7 @@
       "snapshot": "White & Case, AZB, Sullivan, Cyril Amarchand Mangaldas act on Sun Pharma's $11.75 ..."
     },
     {
-      "id": 4654,
+      "id": 4656,
       "name": "Rugved Sanjay Upadhye",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -208343,7 +208483,7 @@
       "snapshot": "CAM, Khaitan, SAM act on Clean Max Enviro Energy IPO"
     },
     {
-      "id": 4661,
+      "id": 4663,
       "name": "Sachin Shukla",
       "firm": "Khaitan & Co",
       "role": "Principal Associate",
@@ -208901,7 +209041,7 @@
       "snapshot": "Cyril Amarchand Mangaldas, Khaitan & Co act on Horizon Industrial Parks ₹2,600 crore IPO"
     },
     {
-      "id": 4798,
+      "id": 4800,
       "name": "Sagar Shrestha",
       "firm": "Singhania & Co",
       "role": "Senior Associate",
@@ -209401,7 +209541,7 @@
       "snapshot": "Capitaland sells ITPC Chennai to Mindspace, 360 One for ₹3000 crore - Bar and Bench"
     },
     {
-      "id": 4766,
+      "id": 4768,
       "name": "Sahil Dhawan",
       "firm": "Dua Associates",
       "role": "Partner",
@@ -210871,7 +211011,7 @@
       "snapshot": "SAM advises Sembcorp Green on ~₹1,700 crore acquisition of ReNew Sun Bright"
     },
     {
-      "id": 4748,
+      "id": 4750,
       "name": "Saksham Sharma",
       "firm": "Trilegal",
       "role": "Senior Associate",
@@ -211693,7 +211833,7 @@
       "snapshot": "Khaitan & Co, Trilegal act on ESDS ₹720 crore IPO"
     },
     {
-      "id": 4765,
+      "id": 4767,
       "name": "Salil Gulati",
       "firm": "Dua Associates",
       "role": "Partner",
@@ -214744,7 +214884,7 @@
       "snapshot": "Trilegal, CAM, Latham, AZB, Equilex, Macfarlanes advise on Mittal-Poonawalla consortium ...",
       "same_name_elsewhere": [
         {
-          "id": 4727,
+          "id": 4729,
           "firm": "S&R Associates",
           "role": "Associate",
           "deal_count": 1
@@ -214756,7 +214896,7 @@
       }
     },
     {
-      "id": 4727,
+      "id": 4729,
       "name": "Samyak Jain",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -216145,6 +216285,7 @@
         "Ravita Engineering Services",
         "Scoobee Day Garments",
         "Shanti Inorganics IPO",
+        "Automobile Corporation of India",
         "Genesys"
       ],
       "deals": [
@@ -216275,6 +216416,22 @@
             "currency": "INR",
             "amount": 472400000,
             "amount_inr": 472400000,
+            "approx": false
+          }
+        },
+        {
+          "headline": "Rajani Associates advises Automobile Corporation of India on buyback of shares",
+          "client": "Automobile Corporation of India",
+          "url": "https://www.barandbench.com/law-firms/dealstreet/rajani-associates-advises-automobile-corporation-of-india-on-buyback-of-shares",
+          "source": "Bar & Bench",
+          "published_at": "2026-12-14",
+          "types": [],
+          "practice_areas": [],
+          "value": {
+            "raw": "₹29 crore",
+            "currency": "INR",
+            "amount": 290000000,
+            "amount_inr": 290000000,
             "approx": false
           }
         },
@@ -218189,7 +218346,7 @@
       "snapshot": "JSA, Khaitan act on Coforge's $2.35 billion acquisition of Encora - Bar and Bench"
     },
     {
-      "id": 4636,
+      "id": 4638,
       "name": "Sanket Wakshe",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -219830,7 +219987,7 @@
       "snapshot": "Trilegal, TT&A, Cyril Amarchand Mangaldas act on Sarvam AI $300 million Series B fundraise"
     },
     {
-      "id": 4744,
+      "id": 4746,
       "name": "Saraswati Chandrashekhar",
       "firm": "Trilegal",
       "role": "Associate",
@@ -221463,7 +221620,7 @@
       "snapshot": "JSA acts on Shubham Housing Development Finance $96 million fundraise"
     },
     {
-      "id": 4780,
+      "id": 4782,
       "name": "Satwik Mohapatra",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Associate",
@@ -222534,7 +222691,7 @@
       "snapshot": "JSA acts on India leg of SAP Inc's acquisition of Reltio"
     },
     {
-      "id": 4719,
+      "id": 4721,
       "name": "Savani Gupte",
       "firm": "S&R Associates",
       "role": "Partner",
@@ -223277,7 +223434,7 @@
       "snapshot": "TT&A, Paul Weiss, Avisen Legal act on Carrier acquiring 75F Inc."
     },
     {
-      "id": 4757,
+      "id": 4759,
       "name": "Seema Salwan",
       "firm": "Dua Associates",
       "role": "Principal Associate",
@@ -223355,7 +223512,7 @@
       "snapshot": "Kanga & Co acts on Jai Parvati Forge ₹300 crore+ proposed IPO"
     },
     {
-      "id": 4724,
+      "id": 4726,
       "name": "Sehaj Mahajan",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -226537,7 +226694,7 @@
       "snapshot": "McDermott Will & Schulte, CAM, Trilegal, AZB act on KKR's €1.2 billion acquisition of Medicover India"
     },
     {
-      "id": 4640,
+      "id": 4642,
       "name": "Sharan Sanil",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -229843,7 +230000,7 @@
       "snapshot": "OYO IPO 3.0: The law firms behind its ₹6650 crore public issue"
     },
     {
-      "id": 4732,
+      "id": 4734,
       "name": "Shiv Kumar Sharma",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -230813,7 +230970,7 @@
       "snapshot": "Advent International set to invest ~₹2,750 crore in Aditya Birla Housing Finance; CAM, AZB advise"
     },
     {
-      "id": 4804,
+      "id": 4806,
       "name": "Shivangi Sharma",
       "firm": "Singhania & Co",
       "role": "Associate",
@@ -231616,7 +231773,7 @@
       "snapshot": "Cyril Amarchand Mangaldas, Trilegal, Linklaters act on Piramal Finance ₹2,100 crore QIP"
     },
     {
-      "id": 4682,
+      "id": 4684,
       "name": "Shivansh Jain",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -231773,7 +231930,7 @@
       "snapshot": "CMS INDUSLAW advises Shriram Pistons on €159 million acquisition of three companies ..."
     },
     {
-      "id": 4666,
+      "id": 4668,
       "name": "Shivanshu Thaplyal",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -232147,7 +232304,7 @@
       "snapshot": "Cyril Amarchand Mangaldas, Trilegal, Khaitan & Co act on JSW One ₹3,054 crore proposed IPO"
     },
     {
-      "id": 4733,
+      "id": 4735,
       "name": "Shivesh Didwania",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -232639,7 +232796,7 @@
       "snapshot": "Trilegal, Shardul Amarchand Mangaldas act on AXISCADES acquiring 90% stake in Cloud Wave Technologies"
     },
     {
-      "id": 4696,
+      "id": 4698,
       "name": "Shobhit Chandra",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -234188,7 +234345,7 @@
       }
     },
     {
-      "id": 4657,
+      "id": 4659,
       "name": "Shravasti Yadav",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -234666,7 +234823,7 @@
       "snapshot": "JSA, Khaitan act on Coforge's $2.35 billion acquisition of Encora - Bar and Bench"
     },
     {
-      "id": 4641,
+      "id": 4643,
       "name": "Shrey Himanshu Bheda",
       "firm": "Khaitan & Co",
       "role": "Principal Associate",
@@ -236341,7 +236498,7 @@
       "snapshot": "Trilegal advises Muthoot Finance on issuance of $600 million bond listed on Gift City"
     },
     {
-      "id": 4730,
+      "id": 4732,
       "name": "Shreyans Parakh",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -237856,7 +238013,7 @@
       "snapshot": "JSA acts on Raajmarg Infrastructure InvIT ₹6,000 crore IPO - Bar and Bench"
     },
     {
-      "id": 4647,
+      "id": 4649,
       "name": "Shruti Milind Thakare",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -240366,7 +240523,7 @@
       "snapshot": "CAM, AZB, Hogan Lovells act on Park Hospitals ₹920 crore IPO"
     },
     {
-      "id": 4675,
+      "id": 4677,
       "name": "Siddarth Goel",
       "firm": "Khaitan & Co",
       "role": "Senior Associate",
@@ -240909,7 +241066,7 @@
       "snapshot": "CAM advises Inox Clean Energy on acquisition of SkyPower MENA - BarandBench"
     },
     {
-      "id": 4769,
+      "id": 4771,
       "name": "Siddhant Shetty",
       "firm": "Khaitan & Co",
       "role": "Senior Associate",
@@ -241359,7 +241516,7 @@
       "snapshot": "CAM, Latham, Trilegal, JSA, Khaitan act on Manipal Hospitals ₹8,000 crore proposed IPO"
     },
     {
-      "id": 4649,
+      "id": 4651,
       "name": "Siddharth Godha",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -247082,7 +247239,7 @@
       "snapshot": "JSA, Khaitan act on Coforge's $2.35 billion acquisition of Encora - Bar and Bench"
     },
     {
-      "id": 4673,
+      "id": 4675,
       "name": "Sonakshi Gopi",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -248275,7 +248432,7 @@
       "snapshot": "Shardul and Cyril Amarchand Mangaldas act on Elevate Campuses ₹2,100 crore IPO"
     },
     {
-      "id": 4731,
+      "id": 4733,
       "name": "Souparna Mukherjee",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -249469,7 +249626,7 @@
       "snapshot": "CAM advises Cerberus and IFC on ₹1,600 crore NCD subscription - Bar and Bench"
     },
     {
-      "id": 4774,
+      "id": 4776,
       "name": "Srabonee Roy",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Partner",
@@ -250148,7 +250305,7 @@
       "snapshot": "Khaitan, JSA act on Weavers acquiring majority stake in Centrum Housing Finance"
     },
     {
-      "id": 4713,
+      "id": 4715,
       "name": "Srikari Kancherla",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -251288,7 +251445,7 @@
       "snapshot": "Chandhiok & Mahajan advises Dalmia Cement on acquisition of cement business from Jaiprakash Associates"
     },
     {
-      "id": 4633,
+      "id": 4635,
       "name": "Sriya Ray",
       "firm": "DSK Legal",
       "role": "Associate",
@@ -251646,7 +251803,7 @@
       "snapshot": "White & Case, AZB, Sullivan, Cyril Amarchand Mangaldas act on Sun Pharma's $11.75 ..."
     },
     {
-      "id": 4738,
+      "id": 4740,
       "name": "Stephen Thomas",
       "firm": "Trilegal",
       "role": "Senior Associate",
@@ -251763,7 +251920,7 @@
       "snapshot": "SAM, Clove Legal act on JK Paper's ₹235 crore acquisition of Borkar Packaging"
     },
     {
-      "id": 4712,
+      "id": 4714,
       "name": "Stuti Dhundia",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -257296,7 +257453,7 @@
       "snapshot": "Rajani Associates assists Associated Power Structures on securing ₹1,225 crore from ..."
     },
     {
-      "id": 4782,
+      "id": 4784,
       "name": "Sushmita Sharma",
       "firm": "Lakshmikumaran & Sridharan Attorneys",
       "role": "Associate",
@@ -257695,7 +257852,7 @@
       "snapshot": "Capitaland sells ITPC Chennai to Mindspace, 360 One for ₹3000 crore - Bar and Bench"
     },
     {
-      "id": 4701,
+      "id": 4703,
       "name": "Swathi Girimaji",
       "firm": "S&R Associates",
       "role": "Partner",
@@ -257779,7 +257936,7 @@
       "snapshot": "KreditBee becomes Unicorn with $280 million Series E fundraise; Touchstone, Trilegal ...",
       "same_name_elsewhere": [
         {
-          "id": 4701,
+          "id": 4703,
           "firm": "S&R Associates",
           "role": "Partner",
           "deal_count": 1
@@ -258785,7 +258942,7 @@
       "snapshot": "CAM, AZB act on Warburg Pincus acquiring stake in Fleur Hotels - Bar and Bench"
     },
     {
-      "id": 4625,
+      "id": 4627,
       "name": "Tabassum Kazi",
       "firm": "DSK Legal",
       "role": "Senior Associate",
@@ -259393,7 +259550,7 @@
       "snapshot": "AZB, JSA act on Canara Robeco ~₹1,326 crore IPO"
     },
     {
-      "id": 4728,
+      "id": 4730,
       "name": "Taneesh Shah",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -264456,7 +264613,7 @@
       "snapshot": "Shardul Amarchand Mangaldas, HSF Kramer, TT&A, Baker Mckenzie act on British American Tobacco's complete..."
     },
     {
-      "id": 4635,
+      "id": 4637,
       "name": "Thrisha Rai",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -265425,7 +265582,7 @@
       "snapshot": "upGrad acquires Unacademy for $206 million; JSA, CMS INDUSLAW, Khaitan, River Law, CAM, SAM, BLC, Bharucha..."
     },
     {
-      "id": 4763,
+      "id": 4765,
       "name": "Toyesh Tewari",
       "firm": "Dua Associates",
       "role": "Partner",
@@ -265464,7 +265621,7 @@
       "snapshot": "Dua Associates Advises SWAMIH Investment Fund-I On ₹399.5 Crore Funding For Greater Noida Housing Project"
     },
     {
-      "id": 4759,
+      "id": 4761,
       "name": "Toyesh Tiwari",
       "firm": "Dua Associates",
       "role": "Partner",
@@ -267319,7 +267476,7 @@
       "snapshot": "CAM advises Hiranandani Financial Services on raising ₹800 crore from Vitruvian"
     },
     {
-      "id": 4741,
+      "id": 4743,
       "name": "Ujjwal Prashar",
       "firm": "Trilegal",
       "role": "Associate",
@@ -268142,7 +268299,7 @@
       "snapshot": "SAM, CAM, Hogan Lovells act on Billdesk's acquisition of Worldline"
     },
     {
-      "id": 4796,
+      "id": 4798,
       "name": "Utkarsh Gaba",
       "firm": "Singhania & Co",
       "role": "Senior Associate",
@@ -268214,7 +268371,7 @@
       "snapshot": "Cyril Amarchand Mangaldas advises Kotak Mahindra Bank on acquisition of Private ..."
     },
     {
-      "id": 4706,
+      "id": 4708,
       "name": "Utkarsh Mani Tripathi",
       "firm": "S&R Associates",
       "role": "Associate",
@@ -271395,7 +271552,7 @@
       "snapshot": "CAM advises Hiranandani Financial Services on raising ₹800 crore from Vitruvian"
     },
     {
-      "id": 4687,
+      "id": 4689,
       "name": "Vanita Bhargava",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -271906,7 +272063,7 @@
       "snapshot": "Trilegal, TT&A, DSK Legal act on Slice Small Finance Bank $100 million fundraise"
     },
     {
-      "id": 4642,
+      "id": 4644,
       "name": "Vanshika M Banthia",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -272331,7 +272488,7 @@
       "snapshot": "CAM advises Dixon on acquiring 51% shareholding in QTech India - Bar and Bench"
     },
     {
-      "id": 4651,
+      "id": 4653,
       "name": "Vanya Amol Umranikar",
       "firm": "Khaitan & Co",
       "role": "Principal Associate",
@@ -272498,7 +272655,7 @@
       "snapshot": "Trilegal acts on Capital Infra Trust ₹1,250 crore QIP and ₹345 crore preferential issue"
     },
     {
-      "id": 4669,
+      "id": 4671,
       "name": "Vardhikaa Sharma",
       "firm": "Khaitan & Co",
       "role": "Senior Associate",
@@ -277016,7 +277173,7 @@
       }
     },
     {
-      "id": 4681,
+      "id": 4683,
       "name": "Vidisha Tanna",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -277080,7 +277237,7 @@
       "snapshot": "JSA, Cyril Amarchand Mangaldas act on Allianz - Jio General Insurance JV"
     },
     {
-      "id": 4752,
+      "id": 4754,
       "name": "Vidur Prabhakar",
       "firm": "Trilegal",
       "role": "Senior Associate",
@@ -279811,7 +279968,7 @@
       "snapshot": "Fox & Mandal, VERTICES PARTNERS, Shardul Amarchand Mangaldas act on Gnani.AI ..."
     },
     {
-      "id": 4684,
+      "id": 4686,
       "name": "Vinayak Sanjay Buckshee",
       "firm": "Khaitan & Co",
       "role": "Associate",
@@ -281348,7 +281505,7 @@
       "snapshot": "Trilegal, JSA act on strategic partnership between Jupiter Wagons and Lucchini RS"
     },
     {
-      "id": 4690,
+      "id": 4692,
       "name": "Vishal Shrivastava",
       "firm": "Khaitan & Co",
       "role": "Principal Associate",
@@ -281786,7 +281943,7 @@
       "snapshot": "Phoenix Legal advises Celerity on Indian leg of acquisition of Insight 2 Value"
     },
     {
-      "id": 4655,
+      "id": 4657,
       "name": "Vishnu Shriram",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -282370,7 +282527,7 @@
       "snapshot": "JSA advises Manipal Hospitals on ₹495 crore hospital acquisition in Mumbai"
     },
     {
-      "id": 4740,
+      "id": 4742,
       "name": "Vishwa Patel",
       "firm": "Trilegal",
       "role": "Associate",

@@ -32411,5 +32411,34 @@
         "source": "ner"
       }
     ]
+  },
+  {
+    "headline": "Rajani Associates advises Automobile Corporation of India on buyback of shares",
+    "client": "Automobile Corporation of India",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-14T04:07:53Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/rajani-associates-advises-automobile-corporation-of-india-on-buyback-of-shares",
+    "snippet": "Automobile Corporation of Goa Limited has executed a buy-back of shares through a tender offer process, aggregating to ₹29 crore. Rajani Associates advised Automobile Corporation of India on this transaction. The transaction was led by Sangeeta Lakhi (Senior Partner). Automobile Corporation of Goa is an auto component and bus body manufacturer, jointly promoted by Tata Motors and the Economic Development Corporation of Goa. If you would like your Deals, Columns, Press Releases to be published on",
+    "law_firms": [
+      "Rajani Associates"
+    ],
+    "transaction_types": [],
+    "deal_value": {
+      "raw": "₹29 crore",
+      "currency": "INR",
+      "amount": 290000000,
+      "amount_inr": 290000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "body"
+    },
+    "people": [
+      {
+        "name": "Sangeeta Lakhi",
+        "role": "Senior Partner",
+        "firm": "Rajani Associates",
+        "client": "Automobile Corporation of India"
+      }
+    ]
   }
 ]

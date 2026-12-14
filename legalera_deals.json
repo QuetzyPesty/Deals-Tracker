@@ -16165,5 +16165,70 @@
       "Gautam Ganjawala",
       "India"
     ]
+  },
+  {
+    "headline": "Cyril Amarchand Mangaldas Advised Placement Agents On Poonawalla Fincorp’s INR 3,000 Crore QIP",
+    "client": "Placement Agents",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-poonawalla-fincorp-qip-992838",
+    "snippet": "Cyril Amarchand Mangaldas advised Jefferies India Private Limited, JM Financial Limited and Ambit Private Limited, the placement agents, on the qualified institutions placement (QIP) of equity shares of Poonawalla Fincorp Limited, comprising an issuance of 62,499,998 equity shares of face value INR 2 each to eligible qualified institutional buyers at an issue price of INR 480 per equity share (including a premium of INR 478 per equity share), aggregating up to INR 3,000 crore (“Issue”). Issue wa",
+    "law_firms": [
+      "Cyril Amarchand Mangaldas"
+    ],
+    "transaction_types": [
+      "QIP"
+    ],
+    "people": [
+      {
+        "name": "Anjali Menon",
+        "role": "Principal Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Aarya Maheshwari",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Naman Kulshreshtha",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Medha Biswas",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Deekshita Sriram",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      }
+    ],
+    "published_at": "2026-12-12T10:35:54+05:30",
+    "keywords": [
+      "Cyril Amarchand Mangaldas",
+      "Poonawalla Fincorp",
+      "Jefferies India",
+      "JM Financial",
+      "Ambit Private Limited",
+      "INR 3",
+      "000 crore QIP",
+      "qualified institutions placement",
+      "equity shares",
+      "SEBI ICDR Regulations",
+      "Manan Lahoty",
+      "Manshoor Nazki"
+    ],
+    "deal_value": {
+      "raw": "INR 3,000 Crore",
+      "currency": "INR",
+      "amount": 30000000000,
+      "amount_inr": 30000000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    }
   }
 ]
