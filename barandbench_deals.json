@@ -32440,5 +32440,493 @@
         "client": "Automobile Corporation of India"
       }
     ]
+  },
+  {
+    "headline": "AZB, Shardul Amarchand Mangaldas, Sidley Austin act on AU Small Finance Bank ₹6,000 crore QIP",
+    "client": "AU Small Finance Bank",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-16T05:42:56Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/azb-shardul-amarchand-mangaldas-sidley-austin-act-on-au-small-finance-bank-6000-crore-qip",
+    "snippet": "AU Small Finance Bank Limited has raised ₹6,000 crore from a Qualified Institutions Placement of equity shares. AZB & Partners advised AU Small Finance Bank on this QIP. Shardul Amarchand Mangaldas & Co advised Motilal Oswal Investment Advisors Limited, Jefferies India Private Limited and J.P. Morgan India Private Limited, the book running lead managers on the QIP. The transaction team consisted of Prashant Gupta (Partner, National Practice Head- Capital Markets), Sayantan Dutta (Partner), Debol",
+    "law_firms": [
+      "AZB & Partners",
+      "Shardul Amarchand Mangaldas & Co",
+      "Sidley Austin"
+    ],
+    "transaction_types": [
+      "QIP"
+    ],
+    "deal_value": {
+      "raw": "₹6,000 crore",
+      "currency": "INR",
+      "amount": 60000000000,
+      "amount_inr": 60000000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Prashant Gupta",
+        "role": "Partner",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Motilal Oswal Investment Advisors Limited"
+      },
+      {
+        "name": "Sayantan Dutta",
+        "role": "Partner",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Motilal Oswal Investment Advisors Limited"
+      },
+      {
+        "name": "Debolina Mitra",
+        "role": "Senior Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Motilal Oswal Investment Advisors Limited"
+      },
+      {
+        "name": "Dipti Tharwani",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Motilal Oswal Investment Advisors Limited"
+      },
+      {
+        "name": "Rudraksh Karnik",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Motilal Oswal Investment Advisors Limited"
+      }
+    ]
+  },
+  {
+    "headline": "Luthra advises consortium of lenders on ₹1,891 crore financing for hybrid renewable energy project in Karnataka",
+    "client": "consortium of lenders",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-16T05:42:34Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/luthra-advises-consortium-of-lenders-on-1891-crore-financing-for-hybrid-renewable-energy-project-in-karnataka",
+    "snippet": "A consortium of lenders comprising Crédit Agricole Corporate and Investment Bank, MUFG Bank Ltd., Export-Import Bank of India and Indian Infrastructure Finance Company Limited has sanctioned financial assistance aggregating up to ₹1891.10 crore to Clean Renewable Energy AP One Private Limited for its hybrid renewable energy project in Karnataka. Luthra and Luthra Law Offices India served as the lenders' legal, advising the consortium of lenders across all stages of the transaction, including on ",
+    "law_firms": [
+      "Luthra and Luthra"
+    ],
+    "transaction_types": [
+      "financing"
+    ],
+    "deal_value": {
+      "raw": "₹1,891 crore",
+      "currency": "INR",
+      "amount": 18910000000,
+      "amount_inr": 18910000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Girish Rawat",
+        "role": "Senior Partner",
+        "firm": "Luthra and Luthra"
+      },
+      {
+        "name": "Varun Chauhan",
+        "role": "Partner",
+        "firm": "Luthra and Luthra"
+      },
+      {
+        "name": "Ranjini Ghosh",
+        "role": "Senior Associate",
+        "firm": "Luthra and Luthra"
+      },
+      {
+        "name": "Aditya Chib",
+        "role": "Associate",
+        "firm": "Luthra and Luthra"
+      },
+      {
+        "name": "Sayali Dodal",
+        "role": "Associate",
+        "firm": "Luthra and Luthra"
+      }
+    ]
+  },
+  {
+    "headline": "JSA, Trilegal, ELP, Hogan Lovells Cadwalader act on TravelPlus ₹662 crore IPO",
+    "client": "TravelPlus",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-15T12:33:11Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/jsa-trilegal-elp-hogan-lovells-cadwalader-act-on-travelplus-662-crore-ipo",
+    "snippet": "Travelstack Tech Limited, the operator of TravelPlus, has raised ₹662.65 crore from an initial public offering of equity shares comprised of a fresh issue and an offer for sale by certain existing shareholders, including the Promoters. JSA Advocates & Solicitors advised Travelstack Tech and its founder promoters, Vaibhav Aggarwal and Adarssh Mnpuriain, on this IPO. The Capital Markets team was led by Madhurima Mukherjee Saha (Partner) and Anuj Pethia (Partner), with support from Associates Rachi",
+    "law_firms": [
+      "JSA Advocates & Solicitors",
+      "Trilegal",
+      "Economic Laws Practice",
+      "Hogan Lovells Cadwalader"
+    ],
+    "transaction_types": [
+      "IPO"
+    ],
+    "deal_value": {
+      "raw": "₹662 crore",
+      "currency": "INR",
+      "amount": 6620000000,
+      "amount_inr": 6620000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Madhurima Mukherjee Saha",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Anuj Pethia",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Rachit Munjal",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Priyanshi Bajaj",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Ayushi Inani",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Simran Sharma",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Mahaveer Singh",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Kartik Jain",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Dushyant Thakur",
+        "role": "Senior Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Anmol Mahajan",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Albin Thomas",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Bhargavi Mahajan",
+        "role": "Counsel",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Chaitali Chopdekar",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Yogesh Singh",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Ankush Goyal",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Amit Nain",
+        "role": "Counsel",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Geeta Dhania",
+        "role": "Partner",
+        "firm": "Economic Laws Practice"
+      },
+      {
+        "name": "Shreeya Srungarapu",
+        "role": "Senior Associate",
+        "firm": "Economic Laws Practice"
+      },
+      {
+        "name": "Anusha Agrawal",
+        "role": "Associate",
+        "firm": "Economic Laws Practice"
+      },
+      {
+        "name": "Shreya Prakash",
+        "role": "Associate",
+        "firm": "Economic Laws Practice"
+      },
+      {
+        "name": "Shreya Vyas",
+        "role": "Associate",
+        "firm": "Economic Laws Practice"
+      },
+      {
+        "name": "Kaustubh George",
+        "role": "Counsel",
+        "firm": "Hogan Lovells Cadwalader"
+      },
+      {
+        "name": "Aditya Dsouza",
+        "role": "Senior Associate",
+        "firm": "Hogan Lovells Cadwalader"
+      }
+    ]
+  },
+  {
+    "headline": "K Law advises Inviga Healthcare Fund on investment in PathnSitu Biotech alongside HealthQuad as part of ₹105 crore fundraise",
+    "client": "Inviga Healthcare Fund",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-15T12:30:40Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/k-law-advises-inviga-healthcare-fund-on-pathnsitu-biotechnologies-105-crore-fundraise",
+    "snippet": "PathnSitu Biotechnologies Private Limited has raised ₹105 crore from a fundraise led by HealthQuad Fund – III, with participation from Inviga Healthcare Fund. Krishnamurthy & Co (K Law) advised Inviga Healthcare Fund on their investment in PathnSitu. The transaction was led by Christopher Rao (Partner), with support from Salini Augusty (Senior Associate), Nidhi Acharya (Senior Associate) and Shreya Acharya (Associate). PathnSitu Biotechnologies specialises in oncology diagnostic solutions, inclu",
+    "law_firms": [
+      "K Law",
+      "Krishnamurthy & Co"
+    ],
+    "transaction_types": [
+      "fundraise",
+      "investment"
+    ],
+    "deal_value": {
+      "raw": "₹105 crore",
+      "currency": "INR",
+      "amount": 1050000000,
+      "amount_inr": 1050000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Christopher Rao",
+        "role": "Partner",
+        "firm": "Krishnamurthy & Co",
+        "client": "Inviga Healthcare Fund"
+      },
+      {
+        "name": "Salini Augusty",
+        "role": "Senior Associate",
+        "firm": "Krishnamurthy & Co",
+        "client": "Inviga Healthcare Fund"
+      },
+      {
+        "name": "Nidhi Acharya",
+        "role": "Senior Associate",
+        "firm": "Krishnamurthy & Co",
+        "client": "Inviga Healthcare Fund"
+      },
+      {
+        "name": "Shreya Acharya",
+        "role": "Associate",
+        "firm": "Krishnamurthy & Co",
+        "client": "Inviga Healthcare Fund"
+      }
+    ]
+  },
+  {
+    "headline": "GameChanger Law advises Speciale Invest on AtomCrest pre-seed fundraise",
+    "client": "Speciale Invest",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-15T12:29:54Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/gamechanger-law-advises-speciale-invest-on-atomcrest-pre-seed-fundraise",
+    "snippet": "AtomCrest has raised ₹10 crore from a pre-seed fundraise led by Speciale Invest and IIMA Ventures. GameChanger Law Advisors advised lead investor Speciale Invest on this fundraise. The Firm provided end-to-end support comprising Legal Due Diligence, Structuring, drafting, reviewing and negotiating the transaction documentation. The transaction team consisted of comprised Amrut Joshi (Founder), Sanjana Rao (Associate) and Gyanesh Mishra (Trainee Associate). Founded in 2024, AtomCrest is building ",
+    "law_firms": [
+      "GameChanger Law Advisors"
+    ],
+    "transaction_types": [
+      "fundraise"
+    ],
+    "deal_value": {
+      "raw": "₹10 crore",
+      "currency": "INR",
+      "amount": 100000000,
+      "amount_inr": 100000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "body"
+    },
+    "people": [
+      {
+        "name": "Sanjana Rao",
+        "role": "Associate",
+        "firm": "GameChanger Law Advisors"
+      }
+    ]
+  },
+  {
+    "headline": "Akasa Air secures fresh funding from Amansa Capital, MITIMCo; AZB advised",
+    "client": null,
+    "source": "Bar & Bench",
+    "published_at": "2026-12-14T13:13:01Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/akasa-air-secures-fresh-funding-from-amansa-capital-mitimco-azb-advised",
+    "snippet": "Akasa Air has secured investments by way of primary capital from Amansa Capital and Massachusetts Institute of Technology Investment Management Company (MITIMCo). Existing investors, including 360 ONE Asset, Claypond Capital, the Jhunjhunwala family and Premji Invest also participated. AZB & Partners advised Amansa Capital on their investment in Akasa Air. The transaction team consisted of Vaidhyanadhan Iyer (Senior Partner), Karun Jhangiani (Senior Associate), Deepti Narayanan (Senior Associate",
+    "law_firms": [
+      "AZB & Partners"
+    ],
+    "transaction_types": [],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Vaidhyanadhan Iyer",
+        "role": "Senior Partner",
+        "firm": "AZB & Partners",
+        "client": "Amansa Capital"
+      },
+      {
+        "name": "Karun Jhangiani",
+        "role": "Senior Associate",
+        "firm": "AZB & Partners",
+        "client": "Amansa Capital"
+      },
+      {
+        "name": "Deepti Narayanan",
+        "role": "Senior Associate",
+        "firm": "AZB & Partners",
+        "client": "Amansa Capital"
+      },
+      {
+        "name": "Freya Irani",
+        "role": "Associate",
+        "firm": "AZB & Partners",
+        "client": "Amansa Capital"
+      },
+      {
+        "name": "Rikhil Haldar",
+        "role": "Associate",
+        "firm": "AZB & Partners",
+        "client": "Amansa Capital"
+      },
+      {
+        "name": "Bharat V Budholia",
+        "role": "Senior Partner",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Anmol Awasthi",
+        "role": "Senior Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Utkarsh Sharma",
+        "role": "Associate",
+        "firm": "AZB & Partners"
+      }
+    ]
+  },
+  {
+    "headline": "JSA advises lead investor A91 Partners on AidenAI $32 million Series A fundraise",
+    "client": "lead investor A91 Partners",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-14T13:10:37Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/jsa-advises-lead-investor-a91-partners-on-aidenai-32-million-series-a-fundraise",
+    "snippet": "AidenAI, Inc., an enterprise AI company headquartered in New Jersey, has raised $32 million from a Series A fundraise led by A91 Emerging Fund III LLP. JSA Advocates & Solicitors advised A91 on their investment in AidenAI. The transaction was led by Probir Roy Chowdhury (Partner) and Yajas Setlur (Partner), with support from Pranavi Pera (Principal Associate), Nikhil George (Senior Associate) Moushami Nayak (Associate) and Aryan R Nair (Associate.) AidenAI helps large enterprises modernise legac",
+    "law_firms": [
+      "JSA Advocates & Solicitors"
+    ],
+    "transaction_types": [
+      "Series A",
+      "fundraise"
+    ],
+    "deal_value": {
+      "raw": "$32 million",
+      "currency": "USD",
+      "amount": 32000000,
+      "amount_inr": 2816000000,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Probir Roy Chowdhury",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "A91"
+      },
+      {
+        "name": "Yajas Setlur",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "A91"
+      },
+      {
+        "name": "Pranavi Pera",
+        "role": "Principal Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "A91"
+      },
+      {
+        "name": "Nikhil George",
+        "role": "Senior Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "A91"
+      },
+      {
+        "name": "Moushami Nayak",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "A91"
+      }
+    ]
+  },
+  {
+    "headline": "Alpha Legal Consultants lays legal groundwork for SentraForge AI’s ₹22,634 crore sovereign AI factory in Odisha",
+    "client": null,
+    "source": "Bar & Bench",
+    "published_at": "2026-12-14T13:07:45Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/alpha-legal-consultants-lays-legal-groundwork-for-sentraforge-ais-22634-crore-sovereign-ai-factory-in-odisha",
+    "snippet": "SentraForge AI Limited is set to build a sovereign AI compute campus and Global Capability Centre in Puri, Odisha. The ₹22,634 crore project was cleared by the Government of Odisha’s High-Level Clearance Authority in September 2026, as one of the largest AI technology investments approved. It will be built in five annual phases, with capacity scaling from 120 MW to 300 MW on completion. Alpha Legal Consultants is advising SentraForge AI on this development. The Firm structured the corporate and ",
+    "law_firms": [
+      "Alpha Legal Consultants"
+    ],
+    "transaction_types": [],
+    "deal_value": {
+      "raw": "₹22,634 crore",
+      "currency": "INR",
+      "amount": 226340000000,
+      "amount_inr": 226340000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Varun Chugh",
+        "role": "Managing Partner",
+        "firm": "Alpha Legal Consultants",
+        "client": "SentraForge AI"
+      },
+      {
+        "name": "Meera Chugh",
+        "role": "Partner",
+        "firm": "Alpha Legal Consultants",
+        "client": "SentraForge AI"
+      },
+      {
+        "name": "Tarush Kapur",
+        "role": "Associate",
+        "firm": "Alpha Legal Consultants",
+        "client": "SentraForge AI"
+      }
+    ]
   }
 ]

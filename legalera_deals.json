@@ -16230,5 +16230,944 @@
       "fx_asof": null,
       "source": "headline"
     }
+  },
+  {
+    "headline": "Khaitan & Co Advised SITA On Acquisition Of Flightscape, CAE Inc.'s Airline Operations Software Business",
+    "client": "SITA",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/khaitan-sita-flightscape-acquisition-992908",
+    "snippet": "Khaitan & Co acted as Indian counsel to SITA on its agreement to acquire Flightscape, CAE Inc.'s airline operations software business. Flightscape's solutions help airlines plan flights, manage crews, control operations, coordinate ground activities and deliver in-flight services. The acquisition will help airlines make better operational decisions and coordinate recovery more effectively across the aviation ecosystem. Firm conducted legal due diligence on the Indian target entity advised on the",
+    "law_firms": [
+      "Khaitan & Co"
+    ],
+    "transaction_types": [
+      "acquisition"
+    ],
+    "people": [
+      {
+        "name": "Prasenjit Chakravarti",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Nitish Goel",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Sanjana Bhatnagar",
+        "role": "Counsel",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Anant Pratap Singh",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Tisha Jain",
+        "role": "Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Harsh Walia",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Khyati Goel",
+        "role": "Senior Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Pranjal Prateek",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Toshika Soni",
+        "role": "Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Shaily Gupta",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Bharat Jain",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Sudipta Bhattacharjee",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Mayank Jain",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Arjyadeep Roy",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Vikram Naik",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Shantanu Singh",
+        "role": "Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Susanah Naushad",
+        "role": "Counsel",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Mrinal Sharma",
+        "role": "Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Sanjuktha A. Yermal",
+        "role": "Senior Associate",
+        "firm": "Khaitan & Co",
+        "source": "ner"
+      }
+    ],
+    "published_at": "2026-12-15T16:30:03+05:30",
+    "keywords": [
+      "Khaitan & Co",
+      "SITA",
+      "Flightscape",
+      "CAE Inc.",
+      "airline operations software",
+      "acquisition",
+      "aviation technology",
+      "Indian legal counsel",
+      "legal due diligence",
+      "technology and data privacy",
+      "Prasenjit Chakravarti",
+      "Nitish Goel"
+    ]
+  },
+  {
+    "headline": "S&R Associates Advised ICICI Securities, Axis Capital, Citigroup And IIFL Capital On INR 11.13 Billion...",
+    "client": "ICICI Securities, Axis Capital, Citigroup And IIFL Capital",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/sr-associates-integris-medtech-ipo-992903",
+    "snippet": "S&R Associates Advised ICICI Securities, Axis Capital, Citigroup and IIFL Capital on INR 11.13 Billion Integris Medtech IPO S&R Associates represented ICICI Securities, Axis Capital, Citigroup and IIFL Capital, the Book Running Lead Managers, in the INR 11.13 billion initial public offering by Integris Medtech Limited, a diversified India-based global medical products and laboratory solutions company. S&R Associates team was led by Juhi Singh (Partner) and Mohnish Mathew (Counsel), and included ",
+    "law_firms": [
+      "S&R Associates"
+    ],
+    "transaction_types": [],
+    "people": [
+      {
+        "name": "Advised ICICI Securities",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Axis Capital",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "IIFL Capital",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Juhi Singh",
+        "role": "Partner",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Mohnish Mathew",
+        "role": "Counsel",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Akshaya Rengan",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Sankalp Dubey",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Vasundhara Gupta",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Anmay Agarwal",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Chris Dias",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      }
+    ],
+    "published_at": "2026-12-15T16:15:07+05:30",
+    "keywords": [
+      "S&R Associates",
+      "Integris Medtech Limited",
+      "ICICI Securities",
+      "Axis Capital",
+      "Citigroup",
+      "IIFL Capital",
+      "INR 11.13 billion IPO",
+      "initial public offering",
+      "book running lead managers",
+      "medical products",
+      "laboratory solutions",
+      "Juhi Singh",
+      "Mohnish Mathew"
+    ],
+    "deal_value": {
+      "raw": "INR 11.13 Billion",
+      "currency": "INR",
+      "amount": 11130000000,
+      "amount_inr": 11130000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    }
+  },
+  {
+    "headline": "S&R Associates Advised Selling Shareholders On INR 9.75 Billion Milestone Gears IPO And INR 750 Million...",
+    "client": "Selling Shareholders",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/sr-associates-milestone-gears-ipo-sale-992902",
+    "snippet": "S&R Associates Advised Selling Shareholders on INR 9.75 Billion Milestone Gears IPO and INR 750 Million Pre-IPO Secondary Sale S&R Associates represented the selling shareholders in the INR 9.75 billion initial public offering and the pre-IPO secondary sale of equity shares of Milestone Gears Limited, a manufacturer of high-precision, complex engineered transmission components that have applications across multiple sectors, including tractors, construction equipment, electric vehicles, locomotiv",
+    "law_firms": [
+      "S&R Associates"
+    ],
+    "transaction_types": [
+      "IPO"
+    ],
+    "people": [
+      {
+        "name": "Advised Selling Shareholders",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Sandip Bhagat",
+        "role": "Partner",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Rushab Dhandokia",
+        "role": "Partner",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Akshaya Rengan",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Yashvardhan Singh",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Thambiah Jayaram",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Radhika Iyer",
+        "role": "Partner",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Dhruv Nath",
+        "role": "Partner",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Nikhitha Tadigoppula",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      }
+    ],
+    "published_at": "2026-12-15T16:00:17+05:30",
+    "keywords": [
+      "S&R Associates",
+      "Milestone Gears Limited",
+      "INR 9.75 billion IPO",
+      "INR 750 million pre-IPO sale",
+      "INR 2.50 billion proceeds",
+      "selling shareholders",
+      "secondary share sale",
+      "capital markets",
+      "Sandip Bhagat",
+      "Rushab Dhandokia",
+      "Radhika Iyer"
+    ],
+    "deal_value": {
+      "raw": "INR 9.75 Billion",
+      "currency": "INR",
+      "amount": 9750000000,
+      "amount_inr": 9750000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    }
+  },
+  {
+    "headline": "Trilegal Advised On Milestone Gears’ INR 9,750 Million IPO",
+    "client": "Milestone Gears’",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/trilegal-milestone-gears-ipo-992896",
+    "snippet": "Trilegal advised JM Financial Limited, Axis Capital Limited and Motilal Oswal Investment Advisors Limited, the Book Running Lead Managers, as their legal advisor in connection with the initial public offering of equity shares of Milestone Gears Limited. Milestone Gears is a manufacturer of high-precision, complex engineered transmission components that have applications across multiple sectors, including tractors, construction equipment, electric vehicles, locomotives, windmills and other heavy ",
+    "law_firms": [
+      "Trilegal"
+    ],
+    "transaction_types": [
+      "IPO"
+    ],
+    "people": [
+      {
+        "name": "Albin Thomas",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Malika Grewal",
+        "role": "Counsel",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Janhavi Shah",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Adhish Mohanty",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Amisha Dubey",
+        "role": "Associate",
+        "firm": "Trilegal"
+      }
+    ],
+    "published_at": "2026-12-15T15:15:53+05:30",
+    "keywords": [
+      "Trilegal",
+      "Milestone Gears Limited",
+      "JM Financial Limited",
+      "Axis Capital Limited",
+      "Motilal Oswal Investment Advisors",
+      "INR 9",
+      "750 million IPO",
+      "initial public offering",
+      "book running lead managers",
+      "capital markets",
+      "transmission components",
+      "Albin Thomas"
+    ],
+    "deal_value": {
+      "raw": "INR 9,750 Million",
+      "currency": "INR",
+      "amount": 9750000000,
+      "amount_inr": 9750000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    }
+  },
+  {
+    "headline": "DSK Legal Advised Creme Castle On USD 5 Million Series A Fundraise Led By Sharrp Ventures",
+    "client": "Creme Castle",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/dsk-legal-creme-castle-series-a-fundraise-992895",
+    "snippet": "DSK Legal advised Cremetech Tailored Foods Private Limited (“ Creme Castle ”), a direct-to-consumer (D2C) dessert brand, on its USD 5 million Series A fundraise, led by Sharrp Ventures Capital Private Limited, with participation from Ayra Ventures LLP and DGV I, a scheme of Daksham Growth Ventures, alongside existing investor V Cube Ventures SA. The transaction comprised both primary and secondary components, involving a fresh infusion of capital into the Company as well as a secondary sale of s",
+    "law_firms": [
+      "DSK Legal"
+    ],
+    "transaction_types": [
+      "Series A",
+      "fundraise"
+    ],
+    "people": [
+      {
+        "name": "Rangam Sharma",
+        "role": "Associate Partner",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Niraj Kumar",
+        "role": "Partner",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Aishwarya Malik",
+        "role": "Principal Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Anushka Kashyap",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Aditya Shah",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      }
+    ],
+    "published_at": "2026-12-15T15:00:19+05:30",
+    "keywords": [
+      "DSK Legal",
+      "Creme Castle",
+      "Cremetech Tailored Foods",
+      "USD 5 million fundraise",
+      "Series A funding",
+      "Sharrp Ventures",
+      "Ayra Ventures",
+      "Daksham Growth Ventures",
+      "V Cube Ventures",
+      "D2C dessert brand",
+      "venture capital",
+      "Indian startup funding"
+    ],
+    "deal_value": {
+      "raw": "USD 5 Million",
+      "currency": "USD",
+      "amount": 5000000,
+      "amount_inr": 440000000,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "headline"
+    }
+  },
+  {
+    "headline": "Cyril Amarchand Mangaldas Assisted Consortium Of Lenders Led By State Bank Of India On INR 674.85 Crore...",
+    "client": "Consortium",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-pune-metro-financing-992894",
+    "snippet": "Cyril Amarchand Mangaldas Assisted Consortium of Lenders Led by State Bank of India on INR 674.85 Crore Pune Metro Rail Financing Cyril Amarchand Mangaldas assisted a consortium of lenders led by State Bank of India in relation to the rupee term loan facility aggregating to INR 674,85,00,000 (Rupees Six Hundred Seventy Four Crores and Eighty Five Lakhs only) advanced/proposed to be advanced to Pune IT City Metro Rail Limited for part-financing the construction of a rail system of 23.205 kms (on ",
+    "law_firms": [
+      "Cyril Amarchand Mangaldas"
+    ],
+    "transaction_types": [],
+    "people": [
+      {
+        "name": "Amey Pathak",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Yash Jain",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Ayush Chowdhury",
+        "role": "Principal Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Ghanshyam Patel",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      }
+    ],
+    "published_at": "2026-12-15T14:30:25+05:30",
+    "keywords": [
+      "Cyril Amarchand Mangaldas",
+      "State Bank of India",
+      "Pune IT City Metro Rail Limited",
+      "INR 674.85 crore",
+      "Pune Metro financing",
+      "metro rail project",
+      "rupee term loan",
+      "infrastructure financing",
+      "Hinjewadi to Shivaji Nagar",
+      "Amey Pathak",
+      "Yash Jain"
+    ],
+    "deal_value": {
+      "raw": "INR 674.85 Crore",
+      "currency": "INR",
+      "amount": 6748500000,
+      "amount_inr": 6748500000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    }
+  },
+  {
+    "headline": "S&R Associates Represented Citigroup Global Markets India On INR 55.45 Billion Sale Of Mphasis Shares",
+    "client": "Citigroup Global Markets India",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/sr-associates-citigroup-mphasis-share-sale-992868",
+    "snippet": "S&R Associates represented Citigroup Global Markets India Private Limited, the broker, in the INR 55.45 billion sale of 22.63 million equity shares of Mphasis Limited, a listed information technology services and consulting company, by an affiliate of Blackstone Inc., on the Indian stock exchanges. S&R Associates team was led by Jabarati Chandra (Partner), and included Ayushi Shrivastava (Associate).",
+    "law_firms": [
+      "S&R Associates"
+    ],
+    "transaction_types": [],
+    "people": [
+      {
+        "name": "Jabarati Chandra",
+        "role": "Partner",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Ayushi Shrivastava",
+        "role": "Associate",
+        "firm": "S&R Associates"
+      }
+    ],
+    "published_at": "2026-12-14T18:30:34+05:30",
+    "keywords": [
+      "S&R Associates",
+      "Citigroup Global Markets India",
+      "Mphasis Limited",
+      "Blackstone Inc.",
+      "INR 55.45 billion share sale",
+      "22.63 million equity shares",
+      "Indian stock exchanges",
+      "equity transaction",
+      "capital markets",
+      "Jabarati Chandra"
+    ],
+    "deal_value": {
+      "raw": "INR 55.45 Billion",
+      "currency": "INR",
+      "amount": 55450000000,
+      "amount_inr": 55450000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    }
+  },
+  {
+    "headline": "Cyril Amarchand Mangaldas Advised BASF Nederland B.V. on Joint Venture With Aether Industries To...",
+    "client": "BASF Nederland B.V.",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/cam-basf-aether-gujarat-joint-venture-992866",
+    "snippet": "Cyril Amarchand Mangaldas Advised BASF Nederland B.V. on Joint Venture with Aether Industries to Establish Specialty Chemical Manufacturing Facility in Gujarat Cyril Amarchand Mangaldas advised BASF Nederland B.V. (BASF) on its joint venture with Aether Industries Limited (Aether) to establish a specialty chemical manufacturing facility in Panoli, Gujarat. The transaction involved BASF and Aether forming a joint venture to establish a specialty chemical manufacturing facility in Panoli, Gujarat,",
+    "law_firms": [
+      "Cyril Amarchand Mangaldas"
+    ],
+    "transaction_types": [
+      "joint venture"
+    ],
+    "people": [
+      {
+        "name": "Smruti Shah",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Gauri Devpura",
+        "role": "Principal Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Priya Gupta",
+        "role": "Principal Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Shubhangi Singh",
+        "role": "Senior Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      }
+    ],
+    "published_at": "2026-12-14T17:54:36+05:30",
+    "keywords": [
+      "Cyril Amarchand Mangaldas",
+      "BASF Nederland B.V.",
+      "Aether Industries Limited",
+      "BASF Aether joint venture",
+      "specialty chemical manufacturing",
+      "Light Stabilizers",
+      "Panoli Gujarat",
+      "chemical industry India",
+      "joint venture transaction",
+      "Smruti Shah"
+    ]
+  },
+  {
+    "headline": "DSK Legal Advised Hubtown Limited And Choice Capital Advisors On INR 599.88 Crore QIP",
+    "client": "Hubtown Limited And Choice Capital Advisors",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/dsk-legal-hubtown-599-crore-qip-992864",
+    "snippet": "DSK Legal advised and assisted Hubtown Limited (the “Company”) and Choice Capital Advisors Private Limited (the “Lead Manager”) in connection with the filing of the preliminary placement document and placement document (the “Offer Documents”) for the qualified institutions placement (“QIP”) of the Company, through which the Company raised an aggregate amount of ₹599.88 crores (the “Transaction”). The issue opened on December 10, 2026, and closed on December 11, 2026. The equity shares of the Com",
+    "law_firms": [
+      "DSK Legal"
+    ],
+    "transaction_types": [
+      "QIP"
+    ],
+    "people": [
+      {
+        "name": "Akanksha Dubey",
+        "role": "Associate Partner",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Forum Vadgama",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Harshita Dhelia",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Mahadevan J",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Siddharth Bharadwaj",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Aditya Ojha",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Ajay Shaw",
+        "role": "Partner",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Avinash Poojari",
+        "role": "Partner",
+        "firm": "DSK Legal"
+      }
+    ],
+    "published_at": "2026-12-14T16:45:00+05:30",
+    "keywords": [
+      "DSK Legal",
+      "Hubtown Limited",
+      "Choice Capital Advisors",
+      "INR 599.88 crore QIP",
+      "qualified institutions placement",
+      "equity fundraising",
+      "capital markets",
+      "BSE",
+      "NSE",
+      "Akanksha Dubey",
+      "Ajay Shaw",
+      "Avinash Poojari"
+    ],
+    "deal_value": {
+      "raw": "INR 599.88 Crore",
+      "currency": "INR",
+      "amount": 5998800000,
+      "amount_inr": 5998800000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    }
+  },
+  {
+    "headline": "AZB & Partners Advised Amansa Capital On Primary Investment In Akasa Air",
+    "client": "Amansa Capital",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/azb-amansa-capital-akasa-air-investment-992888",
+    "snippet": "AZB & Partners advised Amansa Capital on its investment in Akasa Air by way of primary capital. AZB & Partners team included Vaidhyanadhan Iyer (Senior Partner), Karun Jhangiani (Senior Associate), Deepti Narayanan (Senior Associate), Freya Irani (Associate), Tamanna (Associate), Rikhil Haldar (Associate), Bharat V Budholia (Senior Partner), Anmol Awasthi (Senior Associate) and Utkarsh Sharma (Associate).",
+    "law_firms": [
+      "AZB & Partners"
+    ],
+    "transaction_types": [
+      "investment"
+    ],
+    "people": [
+      {
+        "name": "Vaidhyanadhan Iyer",
+        "role": "Senior Partner",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Karun Jhangiani",
+        "role": "Senior Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Deepti Narayanan",
+        "role": "Senior Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Freya Irani",
+        "role": "Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Rikhil Haldar",
+        "role": "Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Bharat V Budholia",
+        "role": "Senior Partner",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Anmol Awasthi",
+        "role": "Senior Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Utkarsh Sharma",
+        "role": "Associate",
+        "firm": "AZB & Partners"
+      }
+    ],
+    "published_at": "2026-12-14T15:45:34+05:30",
+    "keywords": [
+      "AZB & Partners",
+      "Amansa Capital",
+      "Akasa Air",
+      "primary capital investment",
+      "aviation investment",
+      "Vaidhyanadhan Iyer",
+      "Bharat V Budholia",
+      "private investment",
+      "Indian aviation sector",
+      "equity investment"
+    ]
+  },
+  {
+    "headline": "Cyril Amarchand Mangaldas Advised Bessemer Venture Partners And Prosus On Series B Investment In Oolka",
+    "client": "Bessemer Venture Partners And Prosus",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/cam-bessemer-prosus-oolka-series-b-992846",
+    "snippet": "Cyril Amarchand Mangaldas advised Bessemer Venture Partners (BVP) and MIH Ventures One B.V. (Prosus) in relation to their Series B investment in Sixdis Technologies Private Limited (Oolka), which is involved in the business of operating a fintech platform called Oolka. The investment was led by BVP and Prosus, with participation from existing investors Z47, Accel and Lightspeed. The firm's scope of work involved drafting, negotiating and finalising the transaction documents and undertaking legal",
+    "law_firms": [
+      "Cyril Amarchand Mangaldas"
+    ],
+    "transaction_types": [
+      "Series B",
+      "investment"
+    ],
+    "people": [
+      {
+        "name": "Suvojit Halder",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Siddarth Chokkalingam",
+        "role": "Principal Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Amrita Dubey",
+        "role": "Senior Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Anish Meduri",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Rithika Kamath",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Lakshmi Rajagopalan",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Soumya Tiwari",
+        "role": "Senior Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Trisha Jawahar",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      }
+    ],
+    "published_at": "2026-12-14T12:33:06+05:30",
+    "keywords": [
+      "Cyril Amarchand Mangaldas",
+      "Bessemer Venture Partners",
+      "Prosus",
+      "Sixdis Technologies",
+      "Oolka",
+      "Series B investment",
+      "fintech platform",
+      "Z47",
+      "Accel",
+      "Lightspeed",
+      "venture capital",
+      "TMT advisory"
+    ]
+  },
+  {
+    "headline": "AZB & Partners Advised India Exim Bank On Refinancing Of Existing Facilities Of GMR Air Cargo and...",
+    "client": "India Exim Bank",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/azb-exim-bank-gmr-refinancing-992874",
+    "snippet": "AZB & Partners Advised India Exim Bank on Refinancing of Existing Facilities of GMR Air Cargo and Aerospace Engineering Limited AZB & Partners advised India Exim Bank on the refinancing of the existing facilities of GMR Air Cargo and Aerospace Engineering Limited. AZB & Partners team was led by Ajay Sawhney (Senior Partner), along with Bhupendra Verma (Partner), Aditya Prakash (Counsel), Nikhil Gupta (Senior Associate) and Adwita Manocha (Associate).",
+    "law_firms": [
+      "AZB & Partners"
+    ],
+    "transaction_types": [
+      "financing"
+    ],
+    "people": [
+      {
+        "name": "Ajay Sawhney",
+        "role": "Senior Partner",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Bhupendra Verma",
+        "role": "Partner",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Aditya Prakash",
+        "role": "Counsel",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Nikhil Gupta",
+        "role": "Senior Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Adwita Manocha",
+        "role": "Associate",
+        "firm": "AZB & Partners"
+      }
+    ],
+    "published_at": "2026-12-11T15:37:27+05:30",
+    "keywords": [
+      "AZB & Partners",
+      "India Exim Bank",
+      "GMR Air Cargo and Aerospace Engineering Limited",
+      "refinancing",
+      "existing facilities",
+      "aviation sector",
+      "Ajay Sawhney",
+      "Bhupendra Verma",
+      "Nikhil Gupta",
+      "Aditya Prakash",
+      "Adwita Manocha"
+    ]
+  },
+  {
+    "headline": "AZB & Partners Advised Warburg Pincus Affiliate On Proposed Additional Investment In IDFC FIRST Bank",
+    "client": "Warburg Pincus Affiliate",
+    "source": "Legal Era",
+    "source_id": "legalera",
+    "url": "https://www.legaleraonline.com/deal-street/azb-warburg-idfc-first-investment-992853",
+    "snippet": "AZB & Partners advised Currant Sea Investments B.V., an affiliate of Warburg Pincus LLC, on its proposed additional investment in IDFC FIRST Bank, as part of the Bank’s preferential issue aggregating up to INR 7,500 crore. AZB & Partners team was led by Vaidhyanadhan Iyer (Senior Partner) and Gautam Ganjawala (Senior Partner), along with Jeet Chaudhuri (Partner), Manhar Chaudhary (Senior Associate), Freya Irani (Associate), Rikhil Haldar (Associate), Lokesh Deshwal (Senior Associate) and Prithvi",
+    "law_firms": [
+      "AZB & Partners"
+    ],
+    "transaction_types": [
+      "investment"
+    ],
+    "people": [
+      {
+        "name": "Vaidhyanadhan Iyer",
+        "role": "Senior Partner",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Gautam Ganjawala",
+        "role": "Senior Partner",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Jeet Chaudhuri",
+        "role": "Partner",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Manhar Chaudhary",
+        "role": "Senior Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Freya Irani",
+        "role": "Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Rikhil Haldar",
+        "role": "Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Lokesh Deshwal",
+        "role": "Senior Associate",
+        "firm": "AZB & Partners"
+      },
+      {
+        "name": "Prithviraj Khanna",
+        "role": "Associate",
+        "firm": "AZB & Partners"
+      }
+    ],
+    "published_at": "2026-12-09T11:39:18+05:30",
+    "keywords": [
+      "AZB & Partners",
+      "Warburg Pincus",
+      "Currant Sea Investments B.V.",
+      "IDFC FIRST Bank",
+      "additional investment",
+      "preferential issue",
+      "INR 7",
+      "500 crore",
+      "banking sector",
+      "private equity",
+      "Vaidhyanadhan Iyer",
+      "Gautam Ganjawala"
+    ],
+    "deal_value": {
+      "raw": "up to INR 7,500 crore",
+      "currency": "INR",
+      "amount": 75000000000,
+      "amount_inr": 75000000000,
+      "approx": true,
+      "fx_asof": null,
+      "source": "body"
+    }
   }
 ]

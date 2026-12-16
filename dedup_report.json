@@ -1,7 +1,7 @@
 {
-  "input_records": 1056,
-  "output_records": 944,
-  "removed_duplicates": 112,
+  "input_records": 1077,
+  "output_records": 963,
+  "removed_duplicates": 114,
   "merges_by_rule": {
     "same-url": 1,
     "headline-entities": 14,
@@ -10,8 +10,8 @@
     "same-core-headline": 10,
     "ipo-draft-then-final": 2,
     "same-team-near-identical": 6,
-    "same-team-same-issuer": 52,
-    "same-team-and-entities": 7,
+    "same-team-and-entities": 8,
+    "same-team-same-issuer": 53,
     "same-headline": 2,
     "copied-text": 4,
     "nested-entities": 1
@@ -234,6 +234,23 @@
           "headline": "Trilegal, Khaitan act on INDO-MIM ₹1,000 crore+ proposed IPO - Bar and Bench",
           "rules": [
             "ipo-draft-then-final"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/akasa-air-secures-fresh-funding-from-amansa-capital-mitimco-azb-advised",
+        "headline": "Akasa Air secures fresh funding from Amansa Capital, MITIMCo; AZB advised"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/azb-amansa-capital-akasa-air-investment-992888",
+          "headline": "AZB & Partners Advised Amansa Capital On Primary Investment In Akasa Air",
+          "rules": [
+            "same-team-and-entities"
           ]
         }
       ]
@@ -1780,6 +1797,23 @@
     {
       "kept": {
         "source": "Legal Era",
+        "url": "https://www.legaleraonline.com/deal-street/azb-partners-advised-warburg-pincus-affiliate-idfc-first-bank-investment-992706",
+        "headline": "AZB & Partners Advised Warburg Pincus Affiliate On Additional Investment In IDFC FIRST Bank"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/azb-warburg-idfc-first-investment-992853",
+          "headline": "AZB & Partners Advised Warburg Pincus Affiliate On Proposed Additional Investment In IDFC FIRST Bank",
+          "rules": [
+            "same-team-same-issuer"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Legal Era",
         "url": "https://www.legaleraonline.com/deal-street/azb-partners-esr-brookfield-450-million-warehousing-sale-990647",
         "headline": "AZB & Partners Advised ESR Logistics Fund On USD 450 Million Sale Of Warehousing Portfolio To Brookfield"
       },
@@ -2037,6 +2071,27 @@
       ],
       "shared_people": 3,
       "people_jaccard": 0.6,
+      "veto": "entity-clash"
+    },
+    {
+      "a": "Ikigai Law, GameChanger Law Advisors, Khaitan & Co act on Venomics AI pre-seed fundraise",
+      "a_url": "https://www.barandbench.com/law-firms/dealstreet/ikigai-law-gamechanger-law-advisors-khaitan-co-act-on-venomics-ai-pre-seed-fundraise",
+      "b": "GameChanger Law advises Speciale Invest on AtomCrest pre-seed fundraise",
+      "b_url": "https://www.barandbench.com/law-firms/dealstreet/gamechanger-law-advises-speciale-invest-on-atomcrest-pre-seed-fundraise",
+      "date_gap_days": 38,
+      "head_sim": 0.6,
+      "lede_sim": 0.15,
+      "shared_rare": [],
+      "a_only": [
+        "ai",
+        "venomics"
+      ],
+      "b_only": [
+        "atomcrest",
+        "speciale"
+      ],
+      "shared_people": 0,
+      "people_jaccard": 0.0,
       "veto": "entity-clash"
     },
     {
