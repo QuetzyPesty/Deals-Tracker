@@ -1,7 +1,7 @@
 {
-  "input_records": 1077,
-  "output_records": 963,
-  "removed_duplicates": 114,
+  "input_records": 1092,
+  "output_records": 976,
+  "removed_duplicates": 116,
   "merges_by_rule": {
     "same-url": 1,
     "headline-entities": 14,
@@ -11,7 +11,7 @@
     "ipo-draft-then-final": 2,
     "same-team-near-identical": 6,
     "same-team-and-entities": 8,
-    "same-team-same-issuer": 53,
+    "same-team-same-issuer": 55,
     "same-headline": 2,
     "copied-text": 4,
     "nested-entities": 1
@@ -546,6 +546,23 @@
           "headline": "DMD Advocates Advised Carbery Group On Strategic Investment In Bayfield Food Ingredients",
           "rules": [
             "same-core-headline"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/dsk-legal-acts-on-hubtown-599-crore-qip",
+        "headline": "DSK Legal acts on Hubtown ₹599 crore QIP"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/dsk-legal-hubtown-599-crore-qip-992864",
+          "headline": "DSK Legal Advised Hubtown Limited And Choice Capital Advisors On INR 599.88 Crore QIP",
+          "rules": [
+            "same-team-same-issuer"
           ]
         }
       ]
@@ -1169,6 +1186,23 @@
           "source": "Legal Era",
           "url": "https://www.legaleraonline.com/deal-street/khaitan-co-advised-inox-clean-energy-inr-100000-million-ipo-990476",
           "headline": "Khaitan & Co Advised Inox Clean Energy Limited On Its Proposed INR 100,000 Million IPO",
+          "rules": [
+            "same-team-same-issuer"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-trilegal-hogan-lovells-cadwalader-act-on-milestone-gears-975-crore-ipo",
+        "headline": "Khaitan & Co, Trilegal, Hogan Lovells Cadwalader act on Milestone Gears ₹975 crore IPO"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/trilegal-milestone-gears-ipo-992896",
+          "headline": "Trilegal Advised On Milestone Gears’ INR 9,750 Million IPO",
           "rules": [
             "same-team-same-issuer"
           ]

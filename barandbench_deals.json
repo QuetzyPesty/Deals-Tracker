@@ -32928,5 +32928,351 @@
         "client": "SentraForge AI"
       }
     ]
+  },
+  {
+    "headline": "Saraf and Partners advises August Energy on securing $25 million investment from PIDG",
+    "client": "August Energy",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-17T08:06:52Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/saraf-and-partners-advises-august-energy-on-securing-25-million-investment-from-pidg",
+    "snippet": "Private Infrastructure Development Group, through its project development solution platform InfraCo Asia Investment Pte. Ltd., has made an equity investment of up to $25 million in the energy-as-a-service platform established by August Energy in India. Saraf and Partners advised August Energy on this fundraise. The transaction team was led by Avirup Nag (Partner) and comprised Ankit Sahoo (Partner Designate) and Ashwini Panwar (Associate). The platform will develop, own and operate EaaS infrastr",
+    "law_firms": [
+      "Saraf and Partners"
+    ],
+    "transaction_types": [
+      "investment"
+    ],
+    "deal_value": {
+      "raw": "$25 million",
+      "currency": "USD",
+      "amount": 25000000,
+      "amount_inr": 2200000000,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Avirup Nag",
+        "role": "Partner",
+        "firm": "Saraf and Partners",
+        "client": "August Energy"
+      },
+      {
+        "name": "Ashwini Panwar",
+        "role": "Associate",
+        "firm": "Saraf and Partners",
+        "client": "August Energy"
+      }
+    ]
+  },
+  {
+    "headline": "Resolüt Partners advises ixigo on ~$150 million majority acquisition and open offer of Yatra India",
+    "client": "ixigo",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-17T08:03:22Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india",
+    "snippet": "Le Travenues Technology Limited (ixigo) is set to acquire a controlling stake of up to 62.66% in Yatra Online Limited from subsidiaries of its Nasdaq-listed parent, Yatra Online, Inc., for a consideration of up to ~$110 million. In addition, ixigo will undertake a mandatory open offer for 26% of Yatra’s total issued share capital, for an additional consideration of upto ~$40 million. Resolüt Partners is serving as the lead counsel for ixigo on this transaction. The transaction team consists of S",
+    "law_firms": [
+      "Resolüt Partners"
+    ],
+    "transaction_types": [
+      "acquisition"
+    ],
+    "deal_value": {
+      "raw": "~$150 million",
+      "currency": "USD",
+      "amount": 150000000,
+      "amount_inr": 13200000000,
+      "approx": true,
+      "fx_asof": "2026-09-01",
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Shreyas Bhushan",
+        "role": "Partner",
+        "firm": "Resolüt Partners"
+      },
+      {
+        "name": "Prashant Khurana",
+        "role": "Counsel",
+        "firm": "Resolüt Partners"
+      },
+      {
+        "name": "Shivam Yadav",
+        "role": "Senior Associate",
+        "firm": "Resolüt Partners"
+      },
+      {
+        "name": "Hiya Gandhi",
+        "role": "Associate",
+        "firm": "Resolüt Partners"
+      },
+      {
+        "name": "Agrim Mor",
+        "role": "Associate",
+        "firm": "Resolüt Partners"
+      },
+      {
+        "name": "Sharia Shoaib",
+        "role": "Associate",
+        "firm": "Resolüt Partners"
+      },
+      {
+        "name": "Samaahith Addoor",
+        "role": "Associate",
+        "firm": "Resolüt Partners"
+      }
+    ]
+  },
+  {
+    "headline": "Khaitan & Co, Trilegal, Hogan Lovells Cadwalader act on Milestone Gears ₹975 crore IPO",
+    "client": "Milestone Gears",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-17T07:59:06Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-trilegal-hogan-lovells-cadwalader-act-on-milestone-gears-975-crore-ipo",
+    "snippet": "Milestone Gears Limited has raised ₹975 crore from an initial public offering of equity shares, comprising a fresh issue and offer for sale by promoter selling shareholders. Khaitan & Co advised Milestone Gears on this IPO. The transaction was led by Gautham Srinivas (Partner) and Sathvik Ponnappa (Partner). Trilegal advised the book running lead managers JM Financial Limited, Axis Capital Limited, and Motilal Oswal Investment Advisors Limited, on this IPO. The transaction team was led by Albin ",
+    "law_firms": [
+      "Khaitan & Co",
+      "Trilegal",
+      "Hogan Lovells Cadwalader"
+    ],
+    "transaction_types": [
+      "IPO"
+    ],
+    "deal_value": {
+      "raw": "₹975 crore",
+      "currency": "INR",
+      "amount": 9750000000,
+      "amount_inr": 9750000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Gautham Srinivas",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "Milestone Gears"
+      },
+      {
+        "name": "Sathvik Ponnappa",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "Milestone Gears"
+      },
+      {
+        "name": "Albin Thomas",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Malika Grewal",
+        "role": "Counsel",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Janhavi Shah",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Adhish Mohanty",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Amisha Dubey",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Aditya Rajput",
+        "role": "Senior Associate",
+        "firm": "Hogan Lovells Cadwalader"
+      },
+      {
+        "name": "Purva Mishra",
+        "role": "Associate",
+        "firm": "Hogan Lovells Cadwalader"
+      }
+    ]
+  },
+  {
+    "headline": "Shardul Amarchand Mangaldas advises Evonile Pharma on ₹884 crore rights issue",
+    "client": "Evonile Pharma",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-17T07:57:35Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/shardul-amarchand-mangaldas-advises-evonile-pharma-on-884-crore-rights-issue",
+    "snippet": "Evonile Pharma Limited has made a rights issue of 10,287,832 partly paid-up equity shares aggregating to ₹884.754 crore. Shardul Amarchand Mangaldas & Co advised Evonile Pharma on this rights issue. The Capital Markets team was led by Nikhil Naredi (Partner) and comprised Chinmay Sethia (Principal Associate), Varshini Puni (Senior Associate), Associates Arushi Kapoor, Pritha Bhangale and Anshika Tyagi. The General Corporate team was led by Karun Prakash (Partner) and comprised Tanay Khanna (Prin",
+    "law_firms": [
+      "Shardul Amarchand Mangaldas & Co"
+    ],
+    "transaction_types": [],
+    "deal_value": {
+      "raw": "₹884 crore",
+      "currency": "INR",
+      "amount": 8840000000,
+      "amount_inr": 8840000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Nikhil Naredi",
+        "role": "Partner",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Evonile Pharma"
+      },
+      {
+        "name": "Chinmay Sethia",
+        "role": "Principal Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Evonile Pharma"
+      },
+      {
+        "name": "Varshini Puni",
+        "role": "Senior Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Evonile Pharma"
+      },
+      {
+        "name": "Arushi Kapoor",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Evonile Pharma"
+      },
+      {
+        "name": "Pritha Bhangale",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Evonile Pharma"
+      },
+      {
+        "name": "Anshika Tyagi",
+        "role": "Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Evonile Pharma"
+      },
+      {
+        "name": "Karun Prakash",
+        "role": "Partner",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Evonile Pharma"
+      },
+      {
+        "name": "Tanay Khanna",
+        "role": "Principal Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Evonile Pharma"
+      },
+      {
+        "name": "Simran Khullar",
+        "role": "Senior Associate",
+        "firm": "Shardul Amarchand Mangaldas & Co",
+        "client": "Evonile Pharma"
+      }
+    ]
+  },
+  {
+    "headline": "ELP advises Embassy REIT on signing of hotel management agreement for Spark by Hilton Hinjewadi Embassy TechZone",
+    "client": "Embassy REIT",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-17T07:53:33Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/elp-advises-embassy-reit-on-signing-of-hotel-management-agreement-for-spark-by-hilton-hinjewadi-embassy-techzone",
+    "snippet": "Embassy REIT has signed a hotel management agreement dated 16 March 2026 for Spark by Hilton Hinjewadi Embassy TechZone, a 116-key mid-scale hotel planned for Embassy Pune TechZone in Hinjewadi, Pune. Economic Laws Practice (ELP) advised Embassy REIT on this transaction. The transaction team consisted of Sujjain Talwar (Co-Founding Partner), Kriti Bhattacharya (Senior Associate), Associates Aayush Bhattacharya and Vedant Bisht. If you would like your Deals, Columns, Press Releases to be publishe",
+    "law_firms": [
+      "Economic Laws Practice"
+    ],
+    "transaction_types": [],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Kriti Bhattacharya",
+        "role": "Senior Associate",
+        "firm": "Economic Laws Practice",
+        "client": "Embassy REIT"
+      },
+      {
+        "name": "Aayush Bhattacharya",
+        "role": "Associate",
+        "firm": "Economic Laws Practice",
+        "client": "Embassy REIT"
+      },
+      {
+        "name": "Vedant Bisht",
+        "role": "Associate",
+        "firm": "Economic Laws Practice",
+        "client": "Embassy REIT"
+      }
+    ]
+  },
+  {
+    "headline": "DSK Legal acts on Hubtown ₹599 crore QIP",
+    "client": "Hubtown",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-17T07:53:18Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/dsk-legal-acts-on-hubtown-599-crore-qip",
+    "snippet": "Hubtown Limited has raised ₹599.88 crore from a qualified institutions placement of equity shares. DSK Legal advised and assisted Hubtown as well as the lead manager Choice Capital Advisors Private Limited in connection with the filing of the preliminary placement document and placement document for the QIP. The transaction team consisted of Akanksha Dubey (Associate Partner), Associates Forum Vadgama, Harshita Dhelia, Mahadevan J, Siddharth Bharadwaj and Aditya Ojha. Ajay Shaw (Partner) and Avi",
+    "law_firms": [
+      "DSK Legal"
+    ],
+    "transaction_types": [
+      "QIP"
+    ],
+    "deal_value": {
+      "raw": "₹599 crore",
+      "currency": "INR",
+      "amount": 5990000000,
+      "amount_inr": 5990000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Akanksha Dubey",
+        "role": "Associate Partner",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Forum Vadgama",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Harshita Dhelia",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Mahadevan J",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Siddharth Bharadwaj",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Aditya Ojha",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Ajay Shaw",
+        "role": "Partner",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Avinash Poojari",
+        "role": "Partner",
+        "firm": "DSK Legal"
+      }
+    ]
   }
 ]
