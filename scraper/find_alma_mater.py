@@ -206,7 +206,7 @@ def tag_education_sections(text, max_lines=10):
             j, items = i + 1, []
             while j < len(lines) and len(items) < max_lines:
                 ln = lines[j].strip()
-                if NEXT_HEADING.match(ln) or EDU_HEADING.match(ln) or re.fullmatch(r"[A-Z][A-Z &/]{3,35}", ln):
+                if NEXT_HEADING.match(ln) or EDU_HEADING.match(ln) or (re.fullmatch(r"[A-Z][A-Z &/]{3,35}", ln) and not any(school_hits(ln))):
                     break
                 items.append(ln)
                 j += 1
@@ -542,6 +542,9 @@ def selftest():
     multi = "Rahul Sharma\nKhaitan & Co\nEducation\nLL.B.\nNLSIU Bangalore\nLL.M.\nUniversity of Cambridge\nAwards\nGuest of honour at NALSAR"
     ev = {(e["school"], e["level"]) for e in analyse_page(multi, "Rahul Sharma | Khaitan & Co", "https://khaitanco.com/p", P)}
     check("education section stops at next heading; degrees on separate lines", ev >= {("NLSIU Bangalore", "first")} and not any(s == "NALSAR Hyderabad" for s, _ in ev))
+    caps = "Rahul Sharma\nKhaitan & Co\nEDUCATION\nNALSAR\nAWARDS\nNLSIU"
+    check("ALL-CAPS school ('NALSAR') is not mistaken for a heading",
+          [e["school"] for e in analyse_page(caps, "Rahul Sharma | Khaitan & Co", "https://khaitanco.com/r", P)] == ["NALSAR Hyderabad"])
     bare = "Rahul Sharma\nKhaitan & Co\nEducation\nUniversity of Delhi"
     check("bare non-law university under EDUCATION is not asserted", analyse_page(bare, "Rahul Sharma | Khaitan & Co", "https://khaitanco.com/q", P) == [])
     print("ALL PASSED" if ok else "FAILURES")
