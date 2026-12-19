@@ -4,6 +4,7 @@
 Pipeline per partner (precision over recall, per CLAUDE.md):
   1. Candidate sources: Wikipedia; the firm's own site (domain auto-discovered);
      directories (Chambers, Legal 500, Who's Who Legal, ...); general web search;
+     JavaScript-built bios (headless Chromium via Playwright, auto fallback);
      and LinkedIn *search-result snippets* (linkedin.com itself is never fetched,
      only the snippet text the search engine shows; weak, corroborating weight).
   2. Identity gate: page must contain the full name AND the firm (or, for
@@ -29,7 +30,7 @@ Usage:
 Slow (~7 fetches per person) and search engines throttle: run it on Colab or
 locally, not in a restricted sandbox.
 """
-import argparse, csv, hashlib, json, random, re, sys, threading, time
+import argparse, csv, hashlib, json, os, random, re, sys, threading, time
 from collections import defaultdict
 from pathlib import Path
 from urllib.parse import parse_qs, quote_plus, unquote, urlparse
@@ -51,6 +52,12 @@ AGGREGATORS = DIRECTORIES + ("wikipedia.", "justdial.", "glassdoor.", "ambitionb
                              "linkedin.", "facebook.", "instagram.", "twitter.", "x.com", "youtube.",
                              "crunchbase.", "zaubacorp", "tofler", "livelaw.", "legallyindia.",
                              "legaleraonline.", "lexology.", "mondaq.", "medium.", "bing.", "duckduckgo.")
+# Known firm sites (a hint, re-verified at runtime by the identity gate). Others are auto-discovered.
+FIRM_SITES = {"cyril amarchand": "cyrilshroff.com", "trilegal": "trilegal.com", "khaitan": "khaitanco.com",
+              "shardul amarchand": "amsshardul.com", "jsa": "jsalaw.com", "azb": "azbpartners.com"}
+# Where firm sites usually keep a person's page; the one that works is learned per firm.
+PROFILE_PATHS = ("/people/{s}/", "/team/{s}/", "/professionals/{s}/", "/our-people/{s}/", "/lawyers/{s}/",
+                 "/people/{s}", "/profile/{s}/", "/partners/{s}/", "/our-team/{s}/", "/attorneys/{s}/")
 BLOCKED = ("linkedin.", "facebook.", "instagram.", "twitter.", "x.com",
            "youtube.", "zaubacorp", "tofler", "pinterest", "quora.")
 
@@ -249,25 +256,62 @@ def extract_from_text(text, name, firm, profile_mode):
     return out
 
 
-def analyse_page(html_text, title, url, person, is_wiki=False):
+def name_slugs(name):
+    """URL slugs a firm site might use: 'aashima-johur', then first-last only."""
+    toks = [re.sub(r"[^a-z0-9]", "", x.lower()) for x in re.split(r"[\s.]+", re.sub(r"\(.*?\)", "", name))]
+    toks = [x for x in toks if x and x not in {"dr", "mr", "ms", "mrs", "adv", "advocate"}]
+    out = ["-".join(toks)]
+    if len(toks) > 2:
+        out.append(f"{toks[0]}-{toks[-1]}")
+    return list(dict.fromkeys(s for s in out if s))
+
+
+def role_check(text, person):
+    """Is this page's person the *partner* we want? -> 'confirmed' | 'conflict' | 'unknown'.
+    Looks only at the top of the page (title/header block), where the designation sits."""
+    if "artner" not in (person.get("role_bucket") or "Partner"):
+        return "unknown"
+    head = text[:2500]
+    if re.search(r"partner", head, re.I):
+        return "confirmed"
+    if re.search(r"\b(?:associate|counsel|principal|consultant|paralegal|intern|trainee)\b", head, re.I):
+        return "conflict"                    # same name, junior designation: different person / stale
+    return "unknown"
+
+
+def is_firm_site(url, firm, firm_host=None):
+    host = urlparse(url).netloc.lower().replace("-", "")
+    fh = (firm_host or "").lower().removeprefix("www.")
+    return bool(fh and host.removeprefix("www.") == fh) or any(t in host for t in firm_tokens(firm)[:1])
+
+
+def analyse_page(html_text, title, url, person, is_wiki=False, firm_host=None):
     """Identity gate + extraction. Returns list of evidence dicts."""
     name, firm = person["name"], person["firm"] or ""
     rx = name_rx(name)
     if not rx or not rx.search(html_text):
         return []
     text_n = norm(html_text)
+    own_site = is_firm_site(url, firm, firm_host)
     if is_wiki:
         if not LEGAL_WORDS.search(html_text[:3000]):
             return []
-    elif not firm_on_page(firm, text_n):
+    elif not (own_site or firm_on_page(firm, text_n)):      # a firm's own domain vouches for the firm
         return []
     in_title = bool(rx.search(title or ""))
     profile = in_title and not is_wiki
-    host = urlparse(url).netloc.replace("-", "")
-    trusted = any(t in host for t in firm_tokens(firm)[:1]) or any(d in host for d in DIRECTORIES)
+    role = None
+    if profile and own_site:                                 # confirm it's the partner, not a namesake
+        role = role_check(html_text, person)
+        if role == "conflict":
+            return []
+    trusted = own_site or any(d in urlparse(url).netloc for d in DIRECTORIES)
     weight = 3 if (profile and trusted) else 2 if (profile or is_wiki and in_title) else 1
+    if role == "unknown":
+        weight = max(1, weight - 1)                          # designation not shown: slightly less sure
     dom = urlparse(url).netloc.removeprefix("www.")
-    return [{"school": s, "level": l, "snippet": sn, "url": url, "domain": dom, "weight": weight}
+    return [{"school": s, "level": l, "snippet": sn, "url": url, "domain": dom, "weight": weight,
+             "role_verified": role == "confirmed" if role else None}
             for s, l, sn in extract_from_text(html_text, name, firm, profile or (is_wiki and in_title))]
 
 
@@ -327,7 +371,9 @@ class Fetcher:
         self.s = requests.Session()
         self.s.headers["User-Agent"] = UA
         self.delay, self.lock, self.last = delay, threading.Lock(), 0.0
-        self._domains = {}
+        self._domains, self._learned, self.scheme = {}, {}, "https"
+        self._tl, self._renderer = threading.local(), None
+        self.can_render = None                      # None = untested; set on first render attempt
         CACHE.mkdir(exist_ok=True)
 
     def get(self, url, **kw):
@@ -364,10 +410,62 @@ class Fetcher:
                             "snippet": sn.get_text(" ", strip=True) if sn else ""})
         return out[:n]
 
+    # --- JavaScript rendering: Playwright objects are bound to the thread that made them,
+    # so one dedicated worker thread owns the browser and everyone else submits jobs to it.
+    def _render_job(self, url):
+        tl = self._tl
+        if not hasattr(tl, "browser"):
+            from playwright.sync_api import sync_playwright
+            tl.pw = sync_playwright().start()
+            opts = {"args": ["--no-sandbox"]}
+            if os.environ.get("CHROME_PATH"):
+                opts["executable_path"] = os.environ["CHROME_PATH"]
+            tl.browser = tl.pw.chromium.launch(**opts)
+        pg = tl.browser.new_page(user_agent=UA)
+        try:
+            try:
+                pg.goto(url, wait_until="networkidle", timeout=25000)
+                pg.evaluate("window.scrollTo(0, document.body.scrollHeight)")   # trigger lazy sections
+                pg.wait_for_timeout(800)
+            except Exception:
+                pass                                                              # keep whatever did load
+            return pg.content()
+        finally:
+            pg.close()
+
+    def render(self, url):
+        """Fully rendered HTML of url ('' if Playwright/Chromium is unavailable)."""
+        f = CACHE / (hashlib.sha1(("render:" + url).encode()).hexdigest() + ".txt")
+        if f.exists():
+            return f.read_text("utf-8")
+        if self.can_render is False:
+            return ""
+        from concurrent.futures import ThreadPoolExecutor
+        with self.lock:
+            if self._renderer is None:
+                self._renderer = ThreadPoolExecutor(1)
+            time.sleep(max(0, self.last + self.delay - time.time()))
+            self.last = time.time()
+        try:
+            body = self._renderer.submit(self._render_job, url).result(timeout=90)
+            self.can_render = True
+        except Exception as e:
+            if self.can_render is None:
+                print(f"[render disabled: {type(e).__name__}: {str(e)[:100]}] "
+                      "pip install playwright && playwright install chromium", file=sys.stderr)
+                self.can_render = False
+            return ""
+        f.write_text(body, "utf-8")
+        return body
+
     def firm_domain(self, firm):
         """Best guess at a firm's own website domain (cached per firm); None if unsure."""
         if firm in self._domains:
             return self._domains[firm]
+        for key, host in FIRM_SITES.items():
+            if norm(firm).startswith(key):
+                self._domains[firm] = host
+                return host
         toks = firm_tokens(firm)[:1]
         dom = None
         for r in self.search(f"{firm} law firm India official website", 6):
@@ -397,16 +495,74 @@ def page_text(html):
     return title, soup.get_text("\n", strip=True)
 
 
-def research(person, fx, results=5, min_conf="medium", fast=False):
+def load_page(fx, url, person, firm_site, render="auto"):
+    """(title, text) for url. On a firm's own site, fall back to a headless browser when
+    the plain HTML lacks the person's bio (JavaScript-built pages)."""
+    html = fx.get(url)
+    if not html:
+        return "", ""                         # 404 / blocked: nothing to render
+    title, text = page_text(html)
+    rx = name_rx(person["name"])
+    complete = bool(rx and rx.search(title) and (any(EDU_HEADING.match(l.strip()) for l in text.split("\n"))
+                                                  or any(True for _ in school_hits(text))))
+    if render == "always" or (render == "auto" and firm_site and not complete):
+        h2 = fx.render(url)
+        if h2:
+            title, text = page_text(h2)
+    return title, text
+
+
+def profile_links(html, base, person):
+    """Links on a listing/search page whose anchor text or slug is this person."""
+    from bs4 import BeautifulSoup
+    from urllib.parse import urljoin
+    rx, slugs, out = name_rx(person["name"]), name_slugs(person["name"]), []
+    for a in BeautifulSoup(html, "lxml").select("a[href]"):
+        label = a.get_text(" ", strip=True) + " " + (a.get("title") or "") + " " + (a.get("aria-label") or "")
+        href = urljoin(base, a["href"])
+        if (rx and rx.search(label)) or any(s in href.lower() for s in slugs):
+            if urlparse(href).netloc == urlparse(base).netloc and href not in out:
+                out.append(href)
+    return out[:3]
+
+
+def find_firm_profile(fx, dom, person, render="auto", max_probes=12):
+    """Locate and read this person's page on the firm's own site.
+    1) guess /people/<slug>/ style URLs (learning which pattern the firm uses),
+    2) fall back to the site's own search (?s=name) and follow the matching link."""
+    rx, evidence, probes = name_rx(person["name"]), [], 0
+    base = f"{fx.scheme}://{dom}"
+    templates = [fx._learned[dom]] if dom in fx._learned else list(PROFILE_PATHS)
+    urls = [(tpl, base + tpl.format(s=s)) for s in name_slugs(person["name"]) for tpl in templates]
+    for tpl, url in urls[:max_probes]:
+        title, text = load_page(fx, url, person, True, render)
+        if text and rx and rx.search(title):
+            fx._learned.setdefault(dom, tpl)
+            return analyse_page(text, title, url, person, firm_host=dom)
+    html = fx.get(f"{base}/?s={quote_plus(person['name'])}")       # WordPress-style site search
+    for url in profile_links(html, base, person) if html else []:
+        title, text = load_page(fx, url, person, True, render)
+        if text and rx and rx.search(title):
+            evidence += analyse_page(text, title, url, person, firm_host=dom)
+            break
+    return evidence
+
+
+def research(person, fx, results=5, min_conf="medium", fast=False, render="auto"):
     evidence, seen = [], set()
     name, firm = person["name"], person["firm"] or ""
+    dom = None if fast else fx.firm_domain(firm)
+    if dom:                                                     # firm's own profile page first
+        evidence += find_firm_profile(fx, dom, person, render)
+        first = decide(evidence, min_conf)
+        if first["llb"] and first["confidence"] == "high":      # verified partner page answered it
+            return first
     cands = [(u, True) for u in fx.wikipedia(name)]
     queries = [f'"{name}" {firm} partner', f'"{name}" {firm} LL.B LL.M education',
                f'"{name}" {firm} LinkedIn education']          # LinkedIn: snippets only
     if not fast:
-        dom = fx.firm_domain(firm)
         if dom:
-            queries.append(f'"{name}" site:{dom}')              # the firm's own profile page
+            queries.append(f'"{name}" site:{dom}')
         queries += [f'"{name}" {firm} site:chambers.com', f'"{name}" {firm} site:legal500.com',
                     f'"{name}" {firm} site:whoswholegal.com']
     for q in queries:
@@ -419,10 +575,10 @@ def research(person, fx, results=5, min_conf="medium", fast=False):
         if url in seen:
             continue
         seen.add(url)
-        html = fx.get(url)
-        if html:
-            title, text = page_text(html)
-            evidence += analyse_page(text, title, url, person, is_wiki=wiki)
+        site = is_firm_site(url, firm, dom)
+        title, text = load_page(fx, url, person, site, render)
+        if text:
+            evidence += analyse_page(text, title, url, person, is_wiki=wiki, firm_host=dom)
     return decide(evidence, min_conf)
 
 
@@ -442,11 +598,11 @@ def save(records):
     OUT_JSON.write_text(json.dumps(list(records.values()), indent=1, ensure_ascii=False), "utf-8")
     with open(OUT_CSV, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["id", "name", "firm", "role", "llb", "llm", "confidence", "status", "evidence_url", "snippet"])
+        w.writerow(["id", "name", "firm", "role", "llb", "llm", "confidence", "status", "role_verified", "evidence_url", "snippet"])
         for r in records.values():
             ev = (r.get("evidence") or [{}])[0]
             w.writerow([r["id"], r["name"], r["firm"], r["role"], r.get("llb"), r.get("llm"),
-                        r.get("confidence"), r["status"], ev.get("url"), ev.get("snippet")])
+                        r.get("confidence"), r["status"], ev.get("role_verified"), ev.get("url"), ev.get("snippet")])
 
 
 def main():
@@ -458,6 +614,8 @@ def main():
     ap.add_argument("--results", type=int, default=5, help="search results fetched per query")
     ap.add_argument("--min-confidence", choices=["low", "medium", "high"], default="medium")
     ap.add_argument("--fast", action="store_true", help="skip firm-site and directory queries (3 searches/person)")
+    ap.add_argument("--render", choices=["auto", "off", "always"], default="auto",
+                    help="headless-browser rendering for JS-built bios: auto (firm sites lacking the bio), off, always")
     ap.add_argument("--refresh", action="store_true", help="redo people already in alma_mater.json")
     ap.add_argument("--selftest", action="store_true")
     args = ap.parse_args()
@@ -472,7 +630,7 @@ def main():
 
     def work(p):
         try:
-            res = research(p, fx, args.results, args.min_confidence, args.fast)
+            res = research(p, fx, args.results, args.min_confidence, args.fast, args.render)
         except Exception as e:                        # never lose a run to one bad page
             res = {"llb": None, "llm": None, "confidence": None, "status": f"error: {e}", "candidates": [], "evidence": []}
         return {"id": p["id"], "name": p["name"], "firm": p["firm"], "role": p["role"], **res}
@@ -553,8 +711,74 @@ def selftest():
           ev == {("Army Institute of Law", "first"), ("Harvard Law School", "post")})
     bare = "Rahul Sharma\nKhaitan & Co\nEducation\nUniversity of Delhi"
     check("bare non-law university under EDUCATION is not asserted", analyse_page(bare, "Rahul Sharma | Khaitan & Co", "https://khaitanco.com/q", P) == [])
+    # --- confirming it is the partner we want (firm-site pages only)
+    FP = {"name": "Rahul Sharma", "firm": "Trilegal", "role_bucket": "Partner"}
+    u = "https://trilegal.com/people/rahul-sharma/"
+    page = "Rahul Sharma\n%s\nEducation\nNational Law University, Jodhpur"
+    wt = lambda role: [e["weight"] for e in analyse_page(page % role, "Rahul Sharma - Trilegal", u, FP)]
+    check("firm profile says Partner -> confirmed, weight 3", wt("Partner") == [3])
+    check("firm profile says Senior Associate -> namesake/other person, rejected", wt("Senior Associate") == [])
+    check("firm profile with no designation -> kept at weight 2", wt("Mumbai") == [2])
+    check("slugs", name_slugs("Aashima Johur") == ["aashima-johur"] and name_slugs("Dr. A. B. Kumar Rao") == ["a-b-kumar-rao", "a-rao"])
+    check("firm-site hint", Fetcher.firm_domain(type("X", (), {"_domains": {}})(), "Cyril Amarchand Mangaldas") == "cyrilshroff.com")
+    render_selftest(check)
     print("ALL PASSED" if ok else "FAILURES")
     return 0 if ok else 1
+
+
+def render_selftest(check):
+    """Local server: bio injected by JavaScript + /people/<slug>/ URL learning (needs Playwright)."""
+    import tempfile, http.server, socketserver
+    global CACHE
+    try:
+        import playwright.sync_api  # noqa: F401
+    except ImportError:
+        print("SKIP render test (pip install playwright && playwright install chromium)")
+        return
+    shell = ("<html><head><title>%(n)s | Acme Law</title></head><body><h1>%(n)s</h1><p>Partner, Acme Law</p>"
+             "<div id=bio>%(static)s</div><script>setTimeout(function(){document.getElementById('bio').innerHTML="
+             "'<h3>Education</h3><ul><li>National Law School of India University</li></ul>'},150)</script></body></html>")
+    pages = {"/people/jane-doe/": shell % {"n": "Jane Doe", "static": ""},
+             "/people/john-roe/": shell % {"n": "John Roe", "static": ""}}
+
+    class H(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            body = pages.get(self.path)
+            self.send_response(200 if body else 404)
+            self.send_header("Content-Type", "text/html")
+            self.end_headers()
+            self.wfile.write((body or "not found").encode())
+
+        def log_message(self, *a):
+            pass
+
+    srv = socketserver.TCPServer(("127.0.0.1", 0), H)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    dom = f"127.0.0.1:{srv.server_address[1]}"
+    os.environ["NO_PROXY"] = os.environ["no_proxy"] = "127.0.0.1"
+    if Path("/opt/pw-browsers/chromium").exists() and "CHROME_PATH" not in os.environ:
+        os.environ["CHROME_PATH"] = "/opt/pw-browsers/chromium"
+    old, CACHE = CACHE, Path(tempfile.mkdtemp())
+    try:
+        fx = Fetcher(delay=0)
+        fx.scheme = "http"
+        PJ = {"name": "Jane Doe", "firm": "Acme Law", "role_bucket": "Partner"}
+        off = find_firm_profile(fx, dom, PJ, render="off")
+        check("JS-built bio is invisible without rendering", off == [])
+        on = find_firm_profile(fx, dom, PJ, render="auto")
+        if fx.can_render is False:
+            print("SKIP render assertions (Chromium not launchable here)")
+            return
+        check("auto-render reads the JS-built bio (NLSIU, role confirmed)",
+              [(e["school"], e["level"], e["role_verified"]) for e in on] == [("NLSIU Bangalore", "first", True)])
+        check("profile URL pattern learned for the firm", fx._learned.get(dom) == "/people/{s}/")
+        PR = {"name": "John Roe", "firm": "Acme Law", "role_bucket": "Partner"}
+        check("second person found via learned pattern", [e["school"] for e in find_firm_profile(fx, dom, PR)] == ["NLSIU Bangalore"])
+        PN = {"name": "Nobody Here", "firm": "Acme Law", "role_bucket": "Partner"}
+        check("absent person -> nothing", find_firm_profile(fx, dom, PN) == [])
+    finally:
+        CACHE = old
+        srv.shutdown()
 
 
 if __name__ == "__main__":
