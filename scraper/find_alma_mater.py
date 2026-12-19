@@ -2,7 +2,10 @@
 """Find the law-school alma mater of every partner in legal_directory.json.
 
 Pipeline per partner (precision over recall, per CLAUDE.md):
-  1. Wikipedia search + web search ("<name> <firm> partner") -> candidate pages.
+  1. Candidate sources: Wikipedia; the firm's own site (domain auto-discovered);
+     directories (Chambers, Legal 500, Who's Who Legal, ...); general web search;
+     and LinkedIn *search-result snippets* (linkedin.com itself is never fetched,
+     only the snippet text the search engine shows; weak, corroborating weight).
   2. Identity gate: page must contain the full name AND the firm (or, for
      Wikipedia, a legal-profession word). Otherwise the page is ignored.
   3. Extract (school, degree level) pairs. A school only counts when it sits
@@ -40,6 +43,14 @@ UA = "Mozilla/5.0 (compatible; brag-brag-research/1.0)"
 
 PARTNER_BUCKETS = {"Partner", "Senior Partner", "Managing Partner",
                    "Associate Partner", "Founder"}
+# Authoritative lawyer directories: a profile here counts like a firm-site profile.
+DIRECTORIES = ("chambers.com", "legal500.com", "whoswholegal.com", "iflr1000.com",
+               "benchmarklitigation.com", "asialaw.com", "lawasia.asn.au", "barandbench.com")
+# never treated as a firm's own website when auto-discovering it
+AGGREGATORS = DIRECTORIES + ("wikipedia.", "justdial.", "glassdoor.", "ambitionbox.", "indeed.",
+                             "linkedin.", "facebook.", "instagram.", "twitter.", "x.com", "youtube.",
+                             "crunchbase.", "zaubacorp", "tofler", "livelaw.", "legallyindia.",
+                             "legaleraonline.", "lexology.", "mondaq.", "medium.", "bing.", "duckduckgo.")
 BLOCKED = ("linkedin.", "facebook.", "instagram.", "twitter.", "x.com",
            "youtube.", "zaubacorp", "tofler", "pinterest", "quora.")
 
@@ -114,6 +125,7 @@ FIRST_RX = re.compile(r"LL\.?\s?B|\bJ\.?D\.?\b|Juris Doctor|Bachelor of Laws?|la
                       r"\b(?:B\.?A|B\.?B\.?A|B\.?Com|B\.?Sc|B\.?Tech)\.?\s?,?\s?\(?(?:Hons\.?\)?)?\s?,?\s?LL", re.I)
 EDU_VERB = re.compile(r"graduat|alumn|educated|studied|degree|holds|obtained|earned|completed|pursued|"
                       r"qualified|read law|called to the bar|enrolled", re.I)
+EDU_LABEL = re.compile(r"\bEducation\b\s*[:\-–·]", re.I)      # "Education: NALSAR ..." (LinkedIn/Chambers)
 TEACHING = re.compile(r"visiting|guest (?:faculty|lecturer)|faculty|lecturer|adjunct|professor|teach|taught|"
                       r"moot|guest speaker|panel|seminar|conference|webinar|chief guest|judge", re.I)
 LEGAL_WORDS = re.compile(r"advocate|lawyer|solicitor|attorney|law firm|partner|barrister|jurist", re.I)
@@ -163,7 +175,7 @@ def classify(text, s, e, is_law):
     near = text[max(lo, s - 60): min(hi, e + 60)]
     post = POST_RX.search(around)
     first = FIRST_RX.search(around)
-    verb = EDU_VERB.search(near)
+    verb = EDU_VERB.search(near) or EDU_LABEL.search(around)
     if TEACHING.search(near) and not (post or first):
         return None
     base = s - max(lo, s - 140)
@@ -219,11 +231,24 @@ def analyse_page(html_text, title, url, person, is_wiki=False):
         return []
     in_title = bool(rx.search(title or ""))
     profile = in_title and not is_wiki
-    on_firm_domain = any(t in urlparse(url).netloc.replace("-", "") for t in firm_tokens(firm)[:1])
-    weight = 3 if (profile and on_firm_domain) else 2 if (profile or is_wiki and in_title) else 1
+    host = urlparse(url).netloc.replace("-", "")
+    trusted = any(t in host for t in firm_tokens(firm)[:1]) or any(d in host for d in DIRECTORIES)
+    weight = 3 if (profile and trusted) else 2 if (profile or is_wiki and in_title) else 1
     dom = urlparse(url).netloc.removeprefix("www.")
     return [{"school": s, "level": l, "snippet": sn, "url": url, "domain": dom, "weight": weight}
             for s, l, sn in extract_from_text(html_text, name, firm, profile or (is_wiki and in_title))]
+
+
+def analyse_snippet(title, snippet, url, person):
+    """Search-result text for a page we never fetch (LinkedIn). Weight 1 only:
+    it can corroborate a school found elsewhere but never settles one alone."""
+    name, firm = person["name"], person["firm"] or ""
+    rx = name_rx(name)
+    text = f"{title}\n{snippet}"
+    if not rx or not rx.search(title or "") or not firm_on_page(firm, norm(text)):
+        return []
+    return [{"school": s, "level": l, "snippet": sn, "url": url, "domain": "linkedin.com (snippet)", "weight": 1}
+            for s, l, sn in extract_from_text(text, name, firm, True)]
 
 
 # ----------------------------------------------------------------- scoring
@@ -270,6 +295,7 @@ class Fetcher:
         self.s = requests.Session()
         self.s.headers["User-Agent"] = UA
         self.delay, self.lock, self.last = delay, threading.Lock(), 0.0
+        self._domains = {}
         CACHE.mkdir(exist_ok=True)
 
     def get(self, url, **kw):
@@ -288,17 +314,37 @@ class Fetcher:
         return body
 
     def search(self, query, n=5):
-        """DuckDuckGo HTML results -> list of urls (swap here for another engine)."""
+        """DuckDuckGo HTML results -> [{url,title,snippet}] (swap here for another engine)."""
         from bs4 import BeautifulSoup
         html = self.get("https://html.duckduckgo.com/html/?q=" + quote_plus(query))
-        urls = []
-        for a in BeautifulSoup(html, "lxml").select("a.result__a"):
+        out, seen = [], set()
+        for div in BeautifulSoup(html, "lxml").select("div.result"):
+            a = div.select_one("a.result__a")
+            if not a:
+                continue
             h = a.get("href", "")
             if "uddg=" in h:
                 h = unquote(parse_qs(urlparse(h).query).get("uddg", [""])[0])
-            if h.startswith("http") and not any(b in h for b in BLOCKED) and h not in urls:
-                urls.append(h)
-        return urls[:n]
+            sn = div.select_one(".result__snippet")
+            if h.startswith("http") and h not in seen:
+                seen.add(h)
+                out.append({"url": h, "title": a.get_text(" ", strip=True),
+                            "snippet": sn.get_text(" ", strip=True) if sn else ""})
+        return out[:n]
+
+    def firm_domain(self, firm):
+        """Best guess at a firm's own website domain (cached per firm); None if unsure."""
+        if firm in self._domains:
+            return self._domains[firm]
+        toks = firm_tokens(firm)[:1]
+        dom = None
+        for r in self.search(f"{firm} law firm India official website", 6):
+            host = urlparse(r["url"]).netloc.lower().removeprefix("www.")
+            if toks and toks[0] in host.replace("-", "") and not any(a in host for a in AGGREGATORS):
+                dom = host
+                break
+        self._domains[firm] = dom
+        return dom
 
     def wikipedia(self, name):
         q = "https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&srlimit=2&srsearch=" \
@@ -319,12 +365,24 @@ def page_text(html):
     return title, soup.get_text("\n", strip=True)
 
 
-def research(person, fx, results=5, min_conf="medium"):
+def research(person, fx, results=5, min_conf="medium", fast=False):
     evidence, seen = [], set()
     name, firm = person["name"], person["firm"] or ""
     cands = [(u, True) for u in fx.wikipedia(name)]
-    for q in (f'"{name}" {firm} partner', f'"{name}" {firm} LL.B LL.M education'):
-        cands += [(u, False) for u in fx.search(q, results)]
+    queries = [f'"{name}" {firm} partner', f'"{name}" {firm} LL.B LL.M education',
+               f'"{name}" {firm} LinkedIn education']          # LinkedIn: snippets only
+    if not fast:
+        dom = fx.firm_domain(firm)
+        if dom:
+            queries.append(f'"{name}" site:{dom}')              # the firm's own profile page
+        queries += [f'"{name}" {firm} site:chambers.com', f'"{name}" {firm} site:legal500.com',
+                    f'"{name}" {firm} site:whoswholegal.com']
+    for q in queries:
+        for r in fx.search(q, results):
+            if "linkedin." in r["url"]:
+                evidence += analyse_snippet(r["title"], r["snippet"], r["url"], person)
+            elif not any(b in r["url"] for b in BLOCKED):
+                cands.append((r["url"], False))
     for url, wiki in cands:
         if url in seen:
             continue
@@ -367,6 +425,7 @@ def main():
     ap.add_argument("--workers", type=int, default=3)
     ap.add_argument("--results", type=int, default=5, help="search results fetched per query")
     ap.add_argument("--min-confidence", choices=["low", "medium", "high"], default="medium")
+    ap.add_argument("--fast", action="store_true", help="skip firm-site and directory queries (3 searches/person)")
     ap.add_argument("--refresh", action="store_true", help="redo people already in alma_mater.json")
     ap.add_argument("--selftest", action="store_true")
     args = ap.parse_args()
@@ -381,7 +440,7 @@ def main():
 
     def work(p):
         try:
-            res = research(p, fx, args.results, args.min_confidence)
+            res = research(p, fx, args.results, args.min_confidence, args.fast)
         except Exception as e:                        # never lose a run to one bad page
             res = {"llb": None, "llm": None, "confidence": None, "status": f"error: {e}", "candidates": [], "evidence": []}
         return {"id": p["id"], "name": p["name"], "firm": p["firm"], "role": p["role"], **res}
@@ -433,6 +492,18 @@ def selftest():
     check("two domains -> found medium+", decide(two)["llb"] == "NLSIU Bangalore")
     conf = [dict(one[0], weight=2), dict(one[0], school="NALSAR Hyderabad", weight=2, domain="b.com")]
     check("conflict -> blank", decide(conf)["llb"] is None and decide(conf)["status"] == "conflict")
+    li = analyse_snippet("Rahul Sharma - Partner - Khaitan & Co | LinkedIn",
+                         "Education: NALSAR University of Law · Experience: Khaitan & Co · Location: Mumbai",
+                         "https://in.linkedin.com/in/rs", P)
+    check("linkedin snippet: NALSAR, weight 1", [(e["school"], e["weight"]) for e in li] == [("NALSAR Hyderabad", 1)])
+    check("linkedin alone never asserts", decide(li)["llb"] is None and decide(li)["status"] == "needs_review")
+    check("linkedin + chambers agree -> found", decide(li + [dict(li[0], domain="chambers.com", weight=3)])["llb"] == "NALSAR Hyderabad")
+    ch = "Rahul Sharma\nKhaitan & Co\nEducation: LLB, National Law School of India University, 1998; LLM, University of Cambridge, 2001"
+    ev = analyse_page(ch, "Rahul Sharma - Khaitan & Co - Chambers", "https://chambers.com/lawyer/rahul-sharma", P)
+    check("chambers: weight 3, LLB NLSIU + LLM Cambridge",
+          {(e["level"], e["school"], e["weight"]) for e in ev} >= {("first", "NLSIU Bangalore", 3), ("post", "Cambridge", 3)})
+    other = analyse_snippet("Rahul Sharma - Associate - Trilegal | LinkedIn", "Education: NLSIU", "https://linkedin.com/in/x", P)
+    check("linkedin wrong firm ignored", other == [])
     print("ALL PASSED" if ok else "FAILURES")
     return 0 if ok else 1
 
