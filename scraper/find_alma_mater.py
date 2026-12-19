@@ -545,6 +545,12 @@ def selftest():
     caps = "Rahul Sharma\nKhaitan & Co\nEDUCATION\nNALSAR\nAWARDS\nNLSIU"
     check("ALL-CAPS school ('NALSAR') is not mistaken for a heading",
           [e["school"] for e in analyse_page(caps, "Rahul Sharma | Khaitan & Co", "https://khaitanco.com/r", P)] == ["NALSAR Hyderabad"])
+    PC = {"name": "Rahul Sharma", "firm": "Cyril Amarchand Mangaldas"}
+    qual = ("Rahul Sharma\nPartner\nCyril Amarchand Mangaldas\nQualifications\n2013 LL.M., Harvard Law School\n"
+            "2011\nB.A., LLB. (Hons.), Army Institute of Law, Mohali\nAdmitted\n2012 Bar Council of Delhi")
+    ev = {(e["school"], e["level"]) for e in analyse_page(qual, "Rahul Sharma | Cyril Amarchand Mangaldas", "https://www.cyrilshroff.com/people/rs", PC)}
+    check("'Qualifications' heading with year-prefixed degree lines (CAM site)",
+          ev == {("Army Institute of Law", "first"), ("Harvard Law School", "post")})
     bare = "Rahul Sharma\nKhaitan & Co\nEducation\nUniversity of Delhi"
     check("bare non-law university under EDUCATION is not asserted", analyse_page(bare, "Rahul Sharma | Khaitan & Co", "https://khaitanco.com/q", P) == [])
     print("ALL PASSED" if ok else "FAILURES")
