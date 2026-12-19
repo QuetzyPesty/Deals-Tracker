@@ -188,12 +188,44 @@ def classify(text, s, e, is_law):
     return None
 
 
+EDU_HEADING = re.compile(r"^(?:academic\s+)?(?:education|qualifications?)(?:\s*(?:&|and)\s*[\w ]{3,30})?\s*:?$", re.I)
+NEXT_HEADING = re.compile(r"^(?:experience|work|career|memberships?|affiliations?|awards?|recognitions?|accolades|"
+                          r"publications?|articles?|languages?|bar\b.*|admissions?|practice.*|expertise|areas?.*|"
+                          r"notable.*|professional.*|achievements?|contact.*|related.*|deals?|insights?|news|"
+                          r"credentials|honou?rs|courses|clients?|speaking.*|testimonials?|rankings?)\s*:?$", re.I)
+
+
+def tag_education_sections(text, max_lines=10):
+    """Firm sites put the school under a bare 'EDUCATION' heading, one <li> per line:
+        EDUCATION / National Law University, Jodhpur
+    Fold each such section into one 'Education: a · b · c' line so the usual
+    label/degree-cue logic sees heading and school together."""
+    lines, out, i = text.split("\n"), [], 0
+    while i < len(lines):
+        if EDU_HEADING.match(lines[i].strip()):
+            j, items = i + 1, []
+            while j < len(lines) and len(items) < max_lines:
+                ln = lines[j].strip()
+                if NEXT_HEADING.match(ln) or EDU_HEADING.match(ln) or re.fullmatch(r"[A-Z][A-Z &/]{3,35}", ln):
+                    break
+                items.append(ln)
+                j += 1
+            if items:
+                out.append("Education: " + " · ".join(items))
+                i = j
+                continue
+        out.append(lines[i])
+        i += 1
+    return "\n".join(out)
+
+
 def extract_from_text(text, name, firm, profile_mode):
     """Return [(school, level, snippet)] about this person found in text."""
     out = []
     if profile_mode:
         # whole page is about the person; ignore sentences about other people
         # by requiring no *other* person's heading -- profile pages are single-person.
+        text = tag_education_sections(text)
         for canon, law, s, e in school_hits(text):
             lvl = classify(text, s, e, law)
             if lvl:
@@ -504,6 +536,14 @@ def selftest():
           {(e["level"], e["school"], e["weight"]) for e in ev} >= {("first", "NLSIU Bangalore", 3), ("post", "Cambridge", 3)})
     other = analyse_snippet("Rahul Sharma - Associate - Trilegal | LinkedIn", "Education: NLSIU", "https://linkedin.com/in/x", P)
     check("linkedin wrong firm ignored", other == [])
+    shot = "Rahul Sharma\nPartner\nKhaitan & Co\nEDUCATION\nNational Law University, Jodhpur\nEXPERIENCE\nVisiting faculty, NALSAR"
+    ev = analyse_page(shot, "Rahul Sharma | Khaitan & Co", "https://www.khaitanco.com/people/rahul-sharma", P)
+    check("bare EDUCATION heading + <li> school (screenshot case)", [(e["school"], e["level"]) for e in ev] == [("NLU Jodhpur", "first")])
+    multi = "Rahul Sharma\nKhaitan & Co\nEducation\nLL.B.\nNLSIU Bangalore\nLL.M.\nUniversity of Cambridge\nAwards\nGuest of honour at NALSAR"
+    ev = {(e["school"], e["level"]) for e in analyse_page(multi, "Rahul Sharma | Khaitan & Co", "https://khaitanco.com/p", P)}
+    check("education section stops at next heading; degrees on separate lines", ev >= {("NLSIU Bangalore", "first")} and not any(s == "NALSAR Hyderabad" for s, _ in ev))
+    bare = "Rahul Sharma\nKhaitan & Co\nEducation\nUniversity of Delhi"
+    check("bare non-law university under EDUCATION is not asserted", analyse_page(bare, "Rahul Sharma | Khaitan & Co", "https://khaitanco.com/q", P) == [])
     print("ALL PASSED" if ok else "FAILURES")
     return 0 if ok else 1
 
