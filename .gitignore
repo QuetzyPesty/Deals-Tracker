@@ -16,3 +16,6 @@ local_tools/
 node_modules/
 test-results/
 playwright-report/
+
+# alma-mater lookup cache
+.alma_cache/
