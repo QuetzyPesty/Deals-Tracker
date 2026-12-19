@@ -2641,5 +2641,68 @@
       "fx_asof": "2026-09-01",
       "source": "body"
     }
+  },
+  {
+    "headline": "Dua Associates Advises RateGain Travel Technologies Limited On INR 340 Crore Term Loan Facility From HDFC ...",
+    "client": "RateGain Travel Technologies Limited",
+    "source": "LiveLaw",
+    "source_id": "livelaw",
+    "url": "https://www.livelaw.in/law-firms/deals/dua-associates-advises-rategain-travel-technologies-limited-on-inr-340-crore-term-loan-facility-hdfc-bank-limited-563394",
+    "snippet": "Dua Associates advised RateGain Travel Technologies Limited in connection with a rupee term loan facility of up to INR 340 crore availed from HDFC Bank Limited, pursuant to a Facility Agreement dated December 03, 2026. The facility has been availed for the purpose of on-lending to RateGain Technologies Limited, UK, a wholly owned subsidiary of RateGain Travel Technologies Limited to refinance existing foreign currency term loans and lower borrowing costs. The transaction was handled by a team co",
+    "law_firms": [
+      "Dua Associates"
+    ],
+    "transaction_types": [],
+    "people": [],
+    "published_at": "2026-12-19T18:07:08+05:30",
+    "keywords": [
+      "Dua Associates",
+      "RateGain Travel Technologies",
+      "HDFC Bank",
+      "₹340 Crore Term Loan",
+      "Banking and Finance",
+      "Corporate Financing",
+      "Foreign Currency Loan Refinancing"
+    ],
+    "deal_value": {
+      "raw": "INR 340 Crore",
+      "currency": "INR",
+      "amount": 3400000000,
+      "amount_inr": 3400000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    }
+  },
+  {
+    "headline": "UNUC Legal LLP Represents in ₹125 Crore Road Dispute",
+    "client": null,
+    "source": "LiveLaw",
+    "source_id": "livelaw",
+    "url": "https://www.livelaw.in/law-firms/deals/unuc-legal-llp-represents-in-125-crore-road-dispute-563134",
+    "snippet": "UNUC Legal LLP represented M/s SBEPL–GRIL (JV) in a ₹125 crore dispute arising out of a road-widening and improvement project in Odisha. The appeal filed by the Works Department, Government of Odisha, under Section 37 of the Arbitration and Conciliation Act, 1996, was dismissed, leaving the arbitral award undisturbed. The dispute involved claims relating to extension of time, site clearance, price escalation and additional costs incurred during the extended contract period, including overheads a",
+    "law_firms": [
+      "UNUC Legal"
+    ],
+    "transaction_types": [],
+    "people": [],
+    "published_at": "2026-12-18T10:35:44+05:30",
+    "keywords": [
+      "UNUC Legal LLP",
+      "Odisha Road Project",
+      "Section 37 Appeal",
+      "Arbitration Act",
+      "Arbitral Award",
+      "Works Department Odisha."
+    ],
+    "deal_value": {
+      "raw": "₹125 Crore",
+      "currency": "INR",
+      "amount": 1250000000,
+      "amount_inr": 1250000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    }
   }
 ]

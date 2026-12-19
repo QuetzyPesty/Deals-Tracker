@@ -1,17 +1,17 @@
 {
-  "input_records": 1092,
-  "output_records": 976,
-  "removed_duplicates": 116,
+  "input_records": 1110,
+  "output_records": 989,
+  "removed_duplicates": 121,
   "merges_by_rule": {
     "same-url": 1,
     "headline-entities": 14,
     "same-slug": 4,
     "nested-same-type": 13,
-    "same-core-headline": 10,
+    "same-core-headline": 11,
     "ipo-draft-then-final": 2,
     "same-team-near-identical": 6,
-    "same-team-and-entities": 8,
-    "same-team-same-issuer": 55,
+    "same-team-and-entities": 9,
+    "same-team-same-issuer": 58,
     "same-headline": 2,
     "copied-text": 4,
     "nested-entities": 1
@@ -258,6 +258,23 @@
     {
       "kept": {
         "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/amm-law-offices-dsk-legal-act-on-trefoil-300-crore-fundraise",
+        "headline": "AMM Law Offices, DSK Legal act on Trefoil ₹300 crore fundraise"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/dsk-legal-trefoil-packaging-investment-992921",
+          "headline": "DSK Legal Advised HealthKois Fund III And EAA Alternatives On INR 300 Crore Investment In Trefoil...",
+          "rules": [
+            "same-team-same-issuer"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
         "url": "https://www.barandbench.com/law-firms/dealstreet/anagram-partners-khaitan-co-act-on-brookfields-17-billion-acquisition-of-pgp-glass-from-blackstone",
         "headline": "Anagram Partners, Khaitan & Co act on Brookfield's $1.7 billion acquisition of PGP Glass from Blackstone"
       },
@@ -460,6 +477,23 @@
           "source": "LiveLaw",
           "url": "https://www.livelaw.in/law-firms/deals/happiest-minds-technologies-itc-infotech-enter-merger-framework-khaitan-co-advises-on-transaction-552365",
           "headline": "Happiest Minds Technologies, ITC Infotech Enter Merger Framework; Khaitan & Co Advises on Transaction",
+          "rules": [
+            "same-team-same-issuer"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/cyril-amarchand-mangaldas-sr-associates-linklaters-act-on-integris-medtech-1112-crore-ipo",
+        "headline": "Cyril Amarchand Mangaldas, S&R Associates, Linklaters act on Integris Medtech ₹1,112 crore IPO"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/cyril-amarchand-integris-medtech-ipo-992964",
+          "headline": "Cyril Amarchand Mangaldas Advised Integris Medtech Limited And Evercure Holdings On INR 11,126.03 Million ...",
           "rules": [
             "same-team-same-issuer"
           ]
@@ -989,6 +1023,23 @@
     },
     {
       "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-advises-sita-on-india-leg-of-acquisition-of-flightscape-from-cae-inc",
+        "headline": "Khaitan & Co advises SITA on India leg of acquisition of Flightscape from CAE Inc"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/khaitan-sita-flightscape-acquisition-992908",
+          "headline": "Khaitan & Co Advised SITA On Acquisition Of Flightscape, CAE Inc.'s Airline Operations Software Business",
+          "rules": [
+            "same-team-and-entities"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
         "source": "Legal Era",
         "url": "https://www.legaleraonline.com/deal-street/khaitan-co-advised-sumitomo-corporation-acquisition-49-percent-stake-clean-solar-power-baniyana-991161",
         "headline": "Khaitan & Co Advised Sumitomo Corporation On Acquisition Of 49% Equity Shareholding In Clean Solar Power..."
@@ -1125,6 +1176,23 @@
           "source": "Legal Era",
           "url": "https://www.legaleraonline.com/deal-street/khaitan-co-bling-brands-inr-400-crore-series-b-funding-990741",
           "headline": "Khaitan & Co Advised Bling Brands On INR 400 Crore Series B Funding",
+          "rules": [
+            "same-team-same-issuer"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-jsa-hogan-lovells-cadwalader-act-on-lalbaba-engineering-967-crore-ipo",
+        "headline": "Khaitan & Co, JSA, Hogan Lovells Cadwalader act on Lalbaba Engineering ₹967 crore IPO"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/khaitan-lalbaba-engineering-ipo-993002",
+          "headline": "Khaitan & Co Advised Lalbaba Engineering Limited On Its Proposed INR 9,670 Million IPO",
           "rules": [
             "same-team-same-issuer"
           ]
@@ -1511,6 +1579,23 @@
           "headline": "Trilegal Advised Bodhi Tree Systems On USD 180 Million Investment In Adyar Anand Bhavan",
           "rules": [
             "same-team-same-issuer"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Legal Era",
+        "url": "https://www.legaleraonline.com/deal-street/trilegal-circulate-capital-ssmi-investment-992965",
+        "headline": "Trilegal Advised Circulate Capital On USD 31 Million Equity Investment Commitment In Sree Sumangala..."
+      },
+      "duplicates": [
+        {
+          "source": "Bar & Bench",
+          "url": "https://www.barandbench.com/law-firms/dealstreet/trilegal-advises-circulate-capital-on-31-million-equity-investment-commitment-in-sree-sumangala",
+          "headline": "Trilegal advises Circulate Capital on $31 million equity investment commitment in Sree Sumangala",
+          "rules": [
+            "same-core-headline"
           ]
         }
       ]
@@ -2500,6 +2585,28 @@
       ],
       "shared_people": 25,
       "people_jaccard": 0.71,
+      "veto": "entity-clash"
+    },
+    {
+      "a": "Trilegal Advised Nexon Omniverse On INR 485 Crore Series E Fundraise Led By Venturi Partners And Co-Led...",
+      "a_url": "https://www.legaleraonline.com/deal-street/trilegal-style-union-series-e-fundraise-992936",
+      "b": "Trilegal advises Style Union on ₹485 crore Series E fundraise",
+      "b_url": "https://www.barandbench.com/law-firms/dealstreet/trilegal-advises-style-union-on-485-crore-series-e-fundraise",
+      "date_gap_days": 2,
+      "head_sim": 0.67,
+      "lede_sim": 0.3,
+      "shared_rare": [],
+      "a_only": [
+        "nexon",
+        "omniverse",
+        "venturi"
+      ],
+      "b_only": [
+        "style",
+        "union"
+      ],
+      "shared_people": 23,
+      "people_jaccard": 0.92,
       "veto": "entity-clash"
     }
   ]

@@ -33274,5 +33274,807 @@
         "firm": "DSK Legal"
       }
     ]
+  },
+  {
+    "headline": "Antares Legal acts on SAMHI Hotels - Marriott International collaboration to introduce Outdoor Collection by Marriott Bonvoy",
+    "client": "SAMHI Hotels - Marriott International collaboration to introduce Outdoor Collection by Marriott Bonvoy",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-19T04:12:10Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/antares-legal-acts-on-samhi-hotels-marriott-international-collaboration-to-introduce-outdoor-collection-by-marriott-bonvoy",
+    "snippet": "SAMHI Hotels has formed a strategic collaboration with Marriott International to introduce the Outdoor Collection by Marriott Bonvoy to South Asia, marking the brand's highly anticipated debut in Asia Pacific. Antares Legal advised SAMHI Hotels on this collaboration. The transaction team consisted of Siddharth Bhavnani (Partner) and Garima Thukral (Associate). This collaboration with the Outdoor Collection by Marriott Bonvoy follows SAMHI Hotels’ acquisition of a majority stake in RARE India , a",
+    "law_firms": [
+      "Antares Legal"
+    ],
+    "transaction_types": [],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Siddharth Bhavnani",
+        "role": "Partner",
+        "firm": "Antares Legal",
+        "client": "SAMHI Hotels"
+      },
+      {
+        "name": "Garima Thukral",
+        "role": "Associate",
+        "firm": "Antares Legal",
+        "client": "SAMHI Hotels"
+      }
+    ]
+  },
+  {
+    "headline": "Dua Associates advises RateGain Travel Technologies on availing ₹340 crore financing from HDFC Bank",
+    "client": "RateGain Travel Technologies",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-19T04:07:58Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/dua-associates-advises-rategain-travel-technologies-on-availing-340-crore-financing-from-hdfc-bank",
+    "snippet": "RateGain Travel Technologies Limited has availed a rupee term loan facility of up to ₹340 crore from HDFC Bank Limited, pursuant to a Facility Agreement dated December 03, 2026. Dua Associates advised RateGain Travel Technologies on this financing transaction. The transaction was handled by Munish Sharma (Partner), Iqbal Tahir (Partner) and Seema Salwan (Counsel). The facility has been availed for the purpose of on-lending to RateGain Technologies Limited, UK, a wholly owned subsidiary of RateGa",
+    "law_firms": [
+      "Dua Associates"
+    ],
+    "transaction_types": [
+      "financing"
+    ],
+    "deal_value": {
+      "raw": "₹340 crore",
+      "currency": "INR",
+      "amount": 3400000000,
+      "amount_inr": 3400000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Munish Sharma",
+        "role": "Partner",
+        "firm": "Dua Associates",
+        "client": "RateGain Travel Technologies"
+      },
+      {
+        "name": "Iqbal Tahir",
+        "role": "Partner",
+        "firm": "Dua Associates",
+        "client": "RateGain Travel Technologies"
+      },
+      {
+        "name": "Seema Salwan",
+        "role": "Counsel",
+        "firm": "Dua Associates",
+        "client": "RateGain Travel Technologies"
+      }
+    ]
+  },
+  {
+    "headline": "Trilegal advises Circulate Capital on $31 million equity investment commitment in Sree Sumangala",
+    "client": "Circulate Capital",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-19T04:07:24Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/trilegal-advises-circulate-capital-on-31-million-equity-investment-commitment-in-sree-sumangala",
+    "snippet": "Circulate Capital has made a commitment to invest USD 31 million (~₹300 crore) in Chennai-based Sree Sumangala Metals and Industries Private Limited (SSMI). Trilegal advised Circulate Capital on this transaction. The Firm's scope of work included legal due diligence on SSMI and its group entities, advising on the transaction structure, and drafting, negotiating and finalising the transaction documents. The Firm also advised on the corporate restructuring required to consolidate business operatio",
+    "law_firms": [
+      "Trilegal"
+    ],
+    "transaction_types": [
+      "investment"
+    ],
+    "deal_value": {
+      "raw": "$31 million",
+      "currency": "USD",
+      "amount": 31000000,
+      "amount_inr": 2728000000,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Nikhil Sachdeva",
+        "role": "Partner",
+        "firm": "Trilegal",
+        "client": "Circulate Capital"
+      },
+      {
+        "name": "Sidharth Pattnaik",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Circulate Capital"
+      },
+      {
+        "name": "Aman Bhardwaj",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Circulate Capital"
+      },
+      {
+        "name": "Apeksha Mattoo",
+        "role": "Partner",
+        "firm": "Trilegal",
+        "client": "Circulate Capital"
+      },
+      {
+        "name": "Maitreya Sharma",
+        "role": "Senior Associate",
+        "firm": "Trilegal",
+        "client": "Circulate Capital"
+      },
+      {
+        "name": "Harsh Bhatti",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Circulate Capital"
+      },
+      {
+        "name": "Vishrut Srivastava",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Circulate Capital"
+      }
+    ]
+  },
+  {
+    "headline": "Khaitan & Co, JSA, Hogan Lovells Cadwalader act on Lalbaba Engineering ₹967 crore IPO",
+    "client": "Lalbaba Engineering",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-19T04:05:27Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-jsa-hogan-lovells-cadwalader-act-on-lalbaba-engineering-967-crore-ipo",
+    "snippet": "Lalbaba Engineering Limited has raised ₹967 crore from an initial public offering of equity shares, comprising a fresh issue and an offer for sale. Khaitan & Co advised Lalbaba Engineering and the Promoter Selling Shareholder on this IPO. The transaction team consisted of Aditya Cheriyan (Partner), Oishik Bagchi (Partner), Dipen Chatterjee (Partner), Sanjeev Chowdhary (Principal Associate), Mainak Pal (Senior Associate), Associates Dipsa Prasanth, Nibha Yadav and Abhimanyu Kakrania. JSA Advocate",
+    "law_firms": [
+      "Khaitan & Co",
+      "JSA Advocates & Solicitors",
+      "Hogan Lovells Cadwalader"
+    ],
+    "transaction_types": [
+      "IPO"
+    ],
+    "deal_value": {
+      "raw": "₹967 crore",
+      "currency": "INR",
+      "amount": 9670000000,
+      "amount_inr": 9670000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Aditya Cheriyan",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Oishik Bagchi",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Dipen Chatterjee",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Sanjeev Chowdhary",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Mainak Pal",
+        "role": "Senior Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Dipsa Prasanth",
+        "role": "Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Nibha Yadav",
+        "role": "Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Abhimanyu Kakrania",
+        "role": "Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Madhurima Mukherjee Saha",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Anuj Pethia",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Priyanshi Bajaj",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Shivani Agrawal",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Devyani Mishra",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Shirish Sachdeva",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      {
+        "name": "Aditya Rajput",
+        "role": "Senior Associate",
+        "firm": "Hogan Lovells Cadwalader"
+      }
+    ]
+  },
+  {
+    "headline": "Cyril Amarchand Mangaldas, S&R Associates, Linklaters act on Integris Medtech ₹1,112 crore IPO",
+    "client": "Integris Medtech",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-18T12:45:38Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/cyril-amarchand-mangaldas-sr-associates-linklaters-act-on-integris-medtech-1112-crore-ipo",
+    "snippet": "Integris Medtech Limited has raised ₹1,112.603 crore from an initial public offering of equity shares comprising a fresh issue and an offer for sale by the Promoter Selling Shareholder, Evercure Holdings Pte. Ltd. Cyril Amarchand Mangaldas advised Integris Medtech as well as the Evercure Holdings on this IPO. The Firm also advised the Company and certain shareholders in a pre-IPO transfer of 5,859,314 equity shares aggregating to ₹277.146 crore. The transaction team advising the Company was led ",
+    "law_firms": [
+      "Cyril Amarchand Mangaldas",
+      "S&R Associates",
+      "Linklaters"
+    ],
+    "transaction_types": [
+      "IPO"
+    ],
+    "deal_value": {
+      "raw": "₹1,112 crore",
+      "currency": "INR",
+      "amount": 11120000000,
+      "amount_inr": 11120000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Abhiroop Lahiri",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Anjini Ganguly",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Abhinav Singh Chauhan",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Krishanu Paul",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Soumya Mohanty",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Bhuvan Singh",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Puneet Passi",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Medhashree Verma",
+        "role": "Senior Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Mahima Aggarwal",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Meher Mehta",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Vinayaditya Reddy",
+        "role": "Principal Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Mehar Kaur",
+        "role": "Senior Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Yash Kataria",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Bharath Reddy",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Dipti Khatri",
+        "role": "Principal Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Soumya Dasgupta",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Aviral Singhal",
+        "role": "Senior Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Rutu Gandhi",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Pratiksha Arekar",
+        "role": "Principal Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Aniket Panchal",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      {
+        "name": "Juhi Singh",
+        "role": "Partner",
+        "firm": "S&R Associates"
+      },
+      {
+        "name": "Amit Singh",
+        "role": "Partner",
+        "firm": "Linklaters"
+      }
+    ]
+  },
+  {
+    "headline": "Trilegal advises Style Union on ₹485 crore Series E fundraise",
+    "client": "Style Union",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-18T06:46:47Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/trilegal-advises-style-union-on-485-crore-series-e-fundraise",
+    "snippet": "Nexon Omniverse Limited, dba Style Union, has raised ₹485 crore from a Series E fundraise, led by Venturi Partners and co-led by Elev8 Venture Partners. The fund raise comprised a combination of primary subscription by Venturi and Elev8, along with participation from existing shareholders, and secondary of existing shares of the Company. Trilegal advised Style Union on this fundraise. The transaction was led by Sridhar Gorthi (Partner) and Tanya Nanda (Partner), with support from Ritum Kumar (Se",
+    "law_firms": [
+      "Trilegal"
+    ],
+    "transaction_types": [
+      "Series E",
+      "fundraise"
+    ],
+    "deal_value": {
+      "raw": "₹485 crore",
+      "currency": "INR",
+      "amount": 4850000000,
+      "amount_inr": 4850000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Sridhar Gorthi",
+        "role": "Partner",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Tanya Nanda",
+        "role": "Partner",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Ritum Kumar",
+        "role": "Senior Associate",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Adit Munshi",
+        "role": "Senior Associate",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Sanika Gadgil",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Sushmita Sharma",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Manashi Lodha",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Zoya Hassan",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Parvathy Tharamel",
+        "role": "Partner",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Koshy Mathen",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Shreya Sharma",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Srishti Murali",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Richa Choudhary",
+        "role": "Partner",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Avanti Kale",
+        "role": "Counsel",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Shruti Rajan",
+        "role": "Partner",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Anubhav Ghosh",
+        "role": "Partner",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Vivek Sameer Shah",
+        "role": "Counsel",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Paras Taneja",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Anugraha Jaising",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Gautam Chawla",
+        "role": "Partner",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Ankush Walia",
+        "role": "Counsel",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Shambhavi Sirothia",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Archit Jain",
+        "role": "Associate",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Meyyappan Nagappan",
+        "role": "Partner",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      },
+      {
+        "name": "Vibhore Batwara",
+        "role": "Senior Associate",
+        "firm": "Trilegal",
+        "client": "Style Union"
+      }
+    ]
+  },
+  {
+    "headline": "VERTICES PARTNERS advises NEPRA on securing ₹110 crore investment from PIDG",
+    "client": "NEPRA",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-18T06:17:17Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/vertices-partners-advises-nepra-on-securing-110-crore-investment-from-pidg",
+    "snippet": "NEPRA Resource Management Private Limited has raised ₹110 crore in equity funding from Singapore-based Private Infrastructure Development Group, through its project development arm InfraCo. VERTICES PARTNERS advised NEPRA on this transaction. The transaction was led by Vikrant Anand (Partner), along with a team that included Varun Kaka (Principal Associate), Manan Kapoor (Associate Manager) and Sajal Jain (Associate Manager). Founder and Managing Partner Vinayak Burman provided strategic inputs ",
+    "law_firms": [
+      "Vertices Partners"
+    ],
+    "transaction_types": [
+      "investment"
+    ],
+    "deal_value": {
+      "raw": "₹110 crore",
+      "currency": "INR",
+      "amount": 1100000000,
+      "amount_inr": 1100000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Vikrant Anand",
+        "role": "Partner",
+        "firm": "Vertices Partners",
+        "client": "NEPRA"
+      },
+      {
+        "name": "Varun Kaka",
+        "role": "Principal Associate",
+        "firm": "Vertices Partners",
+        "client": "NEPRA"
+      }
+    ]
+  },
+  {
+    "headline": "AMM Law Offices, DSK Legal act on Trefoil ₹300 crore fundraise",
+    "client": "Trefoil",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-18T06:15:03Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/amm-law-offices-dsk-legal-act-on-trefoil-300-crore-fundraise",
+    "snippet": "Trefoil Packaging Private Limited has raised ₹300 crore from a fundraise comprising a primary issuance of securities by Trefoil and a secondary acquisition of shares from its existing shareholders by HealthKois Fund III and EAA Alternatives. AMM Law Offices advised Trefoil on the fundraise. DSK Legal advised and assisted HealthKois Fund III and EAA Alternatives. The Firm provided end-to-end transaction support, including transaction structuring, legal due diligence, drafting and negotiation of t",
+    "law_firms": [
+      "DSK Legal",
+      "AMM Law Offices"
+    ],
+    "transaction_types": [
+      "fundraise"
+    ],
+    "deal_value": {
+      "raw": "₹300 crore",
+      "currency": "INR",
+      "amount": 3000000000,
+      "amount_inr": 3000000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Nakul Batra",
+        "role": "Partner",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Hema Patnaik",
+        "role": "Associate Partner",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Devbrat Singh",
+        "role": "Principal Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Daksh Krishnan",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Shriya Moitra",
+        "role": "Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Palak Sehgal",
+        "role": "Associate Partner",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Rishi Shah",
+        "role": "Senior Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Aankhi Anwesha",
+        "role": "Senior Associate",
+        "firm": "DSK Legal"
+      },
+      {
+        "name": "Utkarsh Sharma",
+        "role": "Senior Associate",
+        "firm": "DSK Legal"
+      }
+    ]
+  },
+  {
+    "headline": "Khaitan & Co advises SITA on India leg of acquisition of Flightscape from CAE Inc",
+    "client": "SITA",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-18T06:14:18Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-advises-sita-on-india-leg-of-acquisition-of-flightscape-from-cae-inc",
+    "snippet": "SITA has entered into an agreement to acquire Flightscape, the airline operations software business of CAE Inc. Khaitan & Co acted as Indian counsel to SITA. The Firm conducted legal due diligence on the Indian target entity, advised on the Indian law aspects of the transaction documents and assisted with signing. It continues to assist SITA with closing in India. The transaction team was led by Prasenjit Chakravarti (Partner), with the corporate team comprising Nitish Goel (Partner), Sanjana Bh",
+    "law_firms": [
+      "Khaitan & Co",
+      "Norton Rose Fulbright"
+    ],
+    "transaction_types": [
+      "acquisition"
+    ],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Prasenjit Chakravarti",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Nitish Goel",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Sanjana Bhatnagar",
+        "role": "Counsel",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Anant Pratap Singh",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Tisha Jain",
+        "role": "Associate",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Harsh Walia",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Khyati Goel",
+        "role": "Senior Associate",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Pranjal Prateek",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Toshika Soni",
+        "role": "Associate",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Shaily Gupta",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Bharat Jain",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Sudipta Bhattacharjee",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Mayank Jain",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Arjyadeep Roy",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Vikram Naik",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Shantanu Singh",
+        "role": "Associate",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Susanah Naushad",
+        "role": "Counsel",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Mrinal Sharma",
+        "role": "Associate",
+        "firm": "Khaitan & Co",
+        "client": "SITA"
+      },
+      {
+        "name": "Ryan Tomicic",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Ravi Latour",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Sanjuktha A. Yermal",
+        "role": "Senior Associate",
+        "firm": "Khaitan & Co",
+        "source": "ner"
+      }
+    ]
   }
 ]
