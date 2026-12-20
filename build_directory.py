@@ -246,7 +246,8 @@ def normalize_name(name):
     name = re.sub(r"\s+", " ", name).strip()
     # strip stray leading/trailing punctuation artifacts from truncated snippets
     name = name.strip(" .,;:-")
-    return name
+    # "and Rajdeep Mukherjee", "Trainees Roshan Bali": list words, not names
+    return re.sub(r"^(?:and|trainees)\s+", "", name, flags=re.I)
 
 
 ROLE_RANK = {

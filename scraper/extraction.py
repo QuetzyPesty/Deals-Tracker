@@ -645,7 +645,7 @@ _NON_PERSON_WORDS = re.compile(
     r"^(?:advised|advises|advising|acted|represented|assisted)\b|"
     r"\b(?:capital|securities|financial|finance|bank|shareholders?|brokers?|"
     r"healthcare|berhad|desserts|limited|ltd|holdings|ventures|investments?)\b|"
-    r"^jm financial$", re.I)
+    r"\btrainee\b|^jm financial$", re.I)
 
 
 def is_non_person_name(name):
