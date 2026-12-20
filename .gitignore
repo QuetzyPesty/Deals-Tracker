@@ -16,3 +16,6 @@ local_tools/
 node_modules/
 test-results/
 playwright-report/
+
+# research inputs for import_education.py; they live on the education-data branch
+education/

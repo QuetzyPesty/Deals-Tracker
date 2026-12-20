@@ -23,6 +23,7 @@ DB_PATH = BASE / "legal_directory.db"
 JSON_PATH = BASE / "legal_directory.json"
 VERIFICATION_PATH = BASE / "firm_history_verification.json"
 CORRECTIONS_PATH = BASE / "profile_corrections.json"
+EDUCATION_PATH = BASE / "education.json"
 
 # Canonicalize firm name variants that refer to the same firm.
 FIRM_ALIASES = {
@@ -113,7 +114,7 @@ FIRM_ALIASES = {
     "kanga & company": "Kanga & Co",
     "kanga and co": "Kanga & Co",
     "kanga & co": "Kanga & Co",
-    "hogan lovells": "Hogan Lovells",
+    "hogan lovells": "Hogan Lovells Cadwalader",
     "hogan lovells cadwalader": "Hogan Lovells Cadwalader",
     "mcdermott will & schulte": "McDermott Will & Schulte",
     "mcdermott will & emery": "McDermott Will & Emery",
@@ -433,6 +434,19 @@ def apply_profile_corrections(cur, corrections):
         row = rows(r["name"], r["firm"])
         if row:
             cur.execute("UPDATE people SET role = ? WHERE id = ?", (r["role"], row[0]))
+
+
+def attach_education(people):
+    """Law school from education.json, matched on name AND firm so that one
+    lawyer's degree never lands on a namesake elsewhere."""
+    if not EDUCATION_PATH.exists():
+        return
+    by_key = {(e["name"].lower(), canonical_firm(e["firm"])): e
+              for e in json.loads(EDUCATION_PATH.read_text())["people"]}
+    for p in people:
+        e = by_key.get((p["name"].lower(), p["firm"]))
+        if e:
+            p["education"] = {k: v for k, v in e.items() if k not in ("name", "firm") and v}
 
 
 def merge_unaffiliated_people(cur):
@@ -867,6 +881,8 @@ def main():
                 "snapshot": snapshot,
             }
         )
+
+    attach_education(people_out)
 
     # ---- Same-name-elsewhere cross-reference ----
     # We have no reliable date signal (the mbox "Date" header is the Google

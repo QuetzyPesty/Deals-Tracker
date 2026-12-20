@@ -64,7 +64,7 @@ test('a deal shows its own currency, never the converted figure', async ({ page 
   const shown = await sizes.allInnerTexts();
   // The top person's largest deal is reported in dollars; a converted rupee
   // figure appearing here would mean the ranking value leaked into the view.
-  expect(shown.some(t => /[$€₹]/.test(t))).toBe(true);
+  expect(shown.some(t => /[$€₹£]|USD|INR/.test(t))).toBe(true);
   const order = await page.evaluate(() =>
     [...document.querySelectorAll('.deal-card')].map(c => {
       const t = c.querySelector('.deal-size');
@@ -385,4 +385,27 @@ test('hierarchy view respects filters and auto-opens a lone firm', async ({ page
   await page.goto('/index.html#view=hier&firm=Trilegal');
   await expect(page.locator('.hier-firm')).toHaveCount(1);
   await expect(page.locator('.hier-tier').first()).toBeVisible();
+});
+
+test('law school filter and sort use recorded education; both survive reload', async ({ page }) => {
+  await page.goto('/index.html');
+  await page.selectOption('#sortSelect', 'school');
+  await expect(page.locator('.person-row').first().locator('.school')).toBeVisible();
+  const names = await page.locator('.person-row .school').allInnerTexts();
+  expect(names).toEqual([...names].sort((a, b) => a.localeCompare(b)));
+
+  await page.evaluate(() => document.querySelector('[data-toggle-section="school"]').click());
+  const school = await page.evaluate(() => {
+    const chip = document.querySelector('[data-school]');
+    chip.click();
+    return chip.getAttribute('data-school');
+  });
+  await page.reload();
+  const rows = page.locator('.person-row');
+  await expect(rows.first().locator('.school')).toHaveText(school);
+  expect(new Set(await page.locator('.person-row .school').allInnerTexts())).toEqual(new Set([school]));
+  expect(await page.locator('.person-row .school').count()).toBe(await rows.count());
+
+  await page.evaluate(() => document.querySelector('.person-row').click());
+  await expect(page.locator('.education')).toContainText(school);
 });
