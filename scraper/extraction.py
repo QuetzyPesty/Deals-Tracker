@@ -95,7 +95,8 @@ PLURAL_MARKERS_BY_LENGTH = sorted(
 FIRM_CONTEXT_RE = re.compile(
     r"^([A-Z][\w &.,’'-]*?)\s+"
     r"(advised|advises|is advising|represented|represents|is representing|"
-    r"acted for|acted as|acts for|acts as)\b"
+    r"acted for|acted as|acts for|acts as|"
+    r"(?:was|were|is) (?:the )?(?:lead |legal )*counsel)\b"
 )
 
 # Headline verb pattern: "<firms> <verb> <client> <deal desc>"
@@ -439,7 +440,8 @@ def _marker_ends_a_firm_name(tokens, start):
     if prev in (",", "and", "of", "by"):
         return False
     bare = prev.strip("()")
-    return bare[:1].isupper() and bare.isalpha() and not prev.endswith((".", ":", ";"))
+    # "S&R Associates Advised ..." -- an inner ampersand is still a firm name
+    return bare[:1].isupper() and bare.replace("&", "").isalpha() and not prev.endswith((".", ":", ";"))
 
 
 # "Partner Kartick Maheshwari, Principal Associate Debottam Chattopadhyay and
@@ -569,6 +571,9 @@ def known_firms_in_text(text):
 def leading_known_firm(paragraph):
     """Canonical firm if the paragraph OPENS with a firm from our corpus."""
     text = paragraph.strip()
+    # "The Hill Dickinson team was led by ..." opens with the firm too
+    if text.startswith("The ") and re.search(r"^The [^.]{1,60}? team\b", text):
+        text = text[4:]
     low = text.lower()
     for alias in _ALIAS_TEXTS:
         if not low.startswith(alias):
@@ -631,6 +636,20 @@ def _is_firm_not_person(name):
     low = name.lower()
     return (low in KNOWN_FIRMS or bool(leading_known_firm(name))
             or any(k.startswith(low + " ") for k in KNOWN_FIRMS))
+
+
+# Words that never occur in a lawyer's name but do occur in the headline verbs,
+# bankers and client descriptions the list scanner can sweep up ("Advised
+# Kotak", "Axis Capital", "Selling Shareholders").
+_NON_PERSON_WORDS = re.compile(
+    r"^(?:advised|advises|advising|acted|represented|assisted)\b|"
+    r"\b(?:capital|securities|financial|finance|bank|shareholders?|brokers?|"
+    r"healthcare|berhad|desserts|limited|ltd|holdings|ventures|investments?)\b|"
+    r"^jm financial$", re.I)
+
+
+def is_non_person_name(name):
+    return bool(_NON_PERSON_WORDS.search((name or "").strip()))
 
 
 def discover_corpus_firms(paragraphs, law_firms):
@@ -788,7 +807,7 @@ def extract_people(paragraphs, fallback_firm, known_firms=()):
             # Mangaldas (Partner)", crediting the firm itself rather than
             # a lawyer at it) would otherwise be captured as a fake person
             # -- reject anything that matches our own known-firm corpus
-            if _is_firm_not_person(name):
+            if _is_firm_not_person(name) or is_non_person_name(name):
                 continue
             key = (name.lower(), role, current_firm)
             if key in seen:
@@ -812,7 +831,7 @@ def extract_people(paragraphs, fallback_firm, known_firms=()):
             para, firm, known_firms_set, ROLE_WORDS, known_names_lower
         ):
             key = (extra["name"].lower(), extra["role"], extra["firm"])
-            if key in seen:
+            if key in seen or is_non_person_name(extra["name"]):
                 continue
             seen.add(key)
             known_names_lower.add(extra["name"].lower())

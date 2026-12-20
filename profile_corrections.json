@@ -1,0 +1,11 @@
+{
+  "_readme": "Hand-confirmed profile fixes applied by build_directory.py on every rebuild. 'merge': one lawyer listed at two firms (from_firm is folded into into_firm). 'role': the source article printed the wrong title.",
+  "merge": [
+    {"name": "Kashish Gupta", "from_firm": "Veritas Legal", "into_firm": "Khaitan & Co",
+     "evidence": "Confirmed as the same person by the repo owner, 2026-12-20. Khaitan & Co holds the later-dated deals."}
+  ],
+  "role": [
+    {"name": "Erin Malone-Shkurkin", "firm": "Wilson Sonsini Goodrich & Rosati", "role": "Associate",
+     "evidence": "https://www.wsgr.com/en/people/erin-malone-shkurkin.html (search-indexed copy, checked 2026-12-20); the Bar & Bench article says Partner."}
+  ]
+}

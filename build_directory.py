@@ -22,6 +22,7 @@ CCI_REPORT_PATH = BASE / "cci_report.json"
 DB_PATH = BASE / "legal_directory.db"
 JSON_PATH = BASE / "legal_directory.json"
 VERIFICATION_PATH = BASE / "firm_history_verification.json"
+CORRECTIONS_PATH = BASE / "profile_corrections.json"
 
 # Canonicalize firm name variants that refer to the same firm.
 FIRM_ALIASES = {
@@ -116,7 +117,7 @@ FIRM_ALIASES = {
     "hogan lovells cadwalader": "Hogan Lovells Cadwalader",
     "mcdermott will & schulte": "McDermott Will & Schulte",
     "mcdermott will & emery": "McDermott Will & Emery",
-    "k law": "K Law",
+    "k law": "Krishnamurthy & Co",
     "k&l gates": "K&L Gates",
     "knm & partners": "KNM & Partners",
     "chandhiok & mahajan": "Chandhiok & Mahajan",
@@ -153,6 +154,10 @@ FIRM_ALIASES = {
     "legacy law offices": "Legacy Law Offices",
     "dhir & dhir associates": "Dhir & Dhir Associates",
     "troutman pepper locke": "Troutman Pepper Locke",
+    "noerr": "Noerr",
+    "fenwick": "Fenwick",
+    "fenwick & west": "Fenwick",
+    "hill dickinson": "Hill Dickinson",
     "a&o shearman": "A&O Shearman",
     "allen & overy shearman": "A&O Shearman",
 }
@@ -407,6 +412,29 @@ def _deal_value_columns(v):
     )
 
 
+def apply_profile_corrections(cur, corrections):
+    """Hand-confirmed fixes that no parser can derive (profile_corrections.json):
+    one lawyer listed at two firms, and titles the source article got wrong."""
+    def rows(name, firm):
+        return cur.execute(
+            "SELECT p.id, p.role FROM people p JOIN firms f ON f.id = p.firm_id "
+            "WHERE p.name = ? AND f.name = ?", (name, firm)).fetchone()
+
+    for m in corrections.get("merge", []):
+        keep = rows(m["name"], m["into_firm"])
+        drop = rows(m["name"], m["from_firm"])
+        if not (keep and drop):
+            continue
+        cur.execute("UPDATE OR IGNORE person_deals SET person_id = ? WHERE person_id = ?",
+                    (keep[0], drop[0]))
+        cur.execute("DELETE FROM person_deals WHERE person_id = ?", (drop[0],))
+        cur.execute("DELETE FROM people WHERE id = ?", (drop[0],))
+    for r in corrections.get("role", []):
+        row = rows(r["name"], r["firm"])
+        if row:
+            cur.execute("UPDATE people SET role = ? WHERE id = ?", (r["role"], row[0]))
+
+
 def merge_unaffiliated_people(cur):
     """Fold a firm-less person row into the row that already carries their firm.
 
@@ -622,6 +650,9 @@ def main():
                 )
         return person_ids[key]
 
+    sys.path.insert(0, str(BASE / "scraper"))
+    from extraction import is_non_person_name  # late: extraction imports this module
+
     skipped_people = 0
 
     skipped_personnel_moves = 0
@@ -702,7 +733,7 @@ def main():
 
         for p in d.get("people", []):
             pname = p.get("name")
-            if not pname or len(pname.strip()) < 2:
+            if not pname or len(pname.strip()) < 2 or is_non_person_name(pname):
                 skipped_people += 1
                 continue
             # A person's own firm/client (confirmed from the source article) takes
@@ -734,6 +765,9 @@ def main():
     conn.commit()
     if merged:
         print(f"merged {merged} unaffiliated duplicates into their firmed record")
+    if CORRECTIONS_PATH.exists():
+        apply_profile_corrections(cur, json.loads(CORRECTIONS_PATH.read_text()))
+        conn.commit()
 
     # ---- Build JSON export (aggregated per person) ----
     people_rows = cur.execute(
