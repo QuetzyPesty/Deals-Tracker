@@ -1,6 +1,6 @@
 {
   "stats": {
-    "people": 4879,
+    "people": 4866,
     "firms": 169,
     "deals": 969,
     "practice_areas": 6
@@ -260,7 +260,7 @@
     },
     {
       "firm": "AZB & Partners",
-      "people_count": 273,
+      "people_count": 271,
       "practice_groups": [
         {
           "area": "Mergers & Acquisitions",
@@ -285,7 +285,6 @@
             2816,
             585,
             3140,
-            4565,
             4568,
             3814,
             408,
@@ -297,7 +296,7 @@
             553,
             228,
             222,
-            500,
+            1621,
             1356,
             2908,
             2128,
@@ -400,7 +399,6 @@
             498,
             585,
             3140,
-            4565,
             580,
             577,
             586,
@@ -408,7 +406,7 @@
             407,
             552,
             553,
-            500,
+            1621,
             1356,
             2986,
             3138,
@@ -491,7 +489,6 @@
             398,
             4599,
             821,
-            1621,
             849,
             400,
             396,
@@ -550,7 +547,6 @@
             525,
             4547,
             540,
-            4565,
             4544,
             538,
             529,
@@ -776,12 +772,11 @@
     },
     {
       "firm": "Argus Partners",
-      "people_count": 41,
+      "people_count": 40,
       "practice_groups": [
         {
           "area": "Private Equity & Venture Capital",
           "person_ids": [
-            432,
             431,
             2495,
             2494,
@@ -806,7 +801,6 @@
         {
           "area": "Mergers & Acquisitions",
           "person_ids": [
-            432,
             431,
             4378,
             2495,
@@ -922,7 +916,7 @@
     },
     {
       "firm": "Bharucha & Partners",
-      "people_count": 7,
+      "people_count": 6,
       "practice_groups": [
         {
           "area": "Private Equity & Venture Capital",
@@ -930,7 +924,6 @@
             2079,
             2078,
             2080,
-            2077,
             3228,
             2076
           ]
@@ -1260,7 +1253,7 @@
     },
     {
       "firm": "Cyril Amarchand Mangaldas",
-      "people_count": 726,
+      "people_count": 724,
       "practice_groups": [
         {
           "area": "Mergers & Acquisitions",
@@ -1268,7 +1261,6 @@
             4643,
             3075,
             1197,
-            874,
             1221,
             233,
             3433,
@@ -1279,7 +1271,6 @@
             4638,
             1129,
             735,
-            327,
             4072,
             3407,
             647,
@@ -1291,7 +1282,6 @@
             1910,
             472,
             4670,
-            323,
             781,
             664,
             2196,
@@ -1304,6 +1294,7 @@
             470,
             2881,
             872,
+            4565,
             1635,
             2337,
             630,
@@ -1565,6 +1556,7 @@
             1007,
             899,
             895,
+            4565,
             1099,
             3466,
             765,
@@ -1774,6 +1766,7 @@
             781,
             4611,
             471,
+            4565,
             1635,
             3326,
             630,
@@ -1964,8 +1957,8 @@
             698,
             1127,
             671,
-            23,
             762,
+            2762,
             382,
             691,
             3374,
@@ -2000,7 +1993,6 @@
             462,
             4674,
             3358,
-            2846,
             4602,
             1225,
             1224,
@@ -2054,6 +2046,7 @@
             19,
             18,
             4601,
+            2846,
             26,
             1226,
             674,
@@ -2763,15 +2756,22 @@
     },
     {
       "firm": "Freshfields",
-      "people_count": 4,
+      "people_count": 5,
       "practice_groups": [
         {
           "area": "Mergers & Acquisitions",
           "person_ids": [
             4502,
+            229,
             4501,
             4499,
             4500
+          ]
+        },
+        {
+          "area": "Banking & Finance",
+          "person_ids": [
+            229
           ]
         }
       ]
@@ -3773,7 +3773,7 @@
     },
     {
       "firm": "Khaitan & Co",
-      "people_count": 782,
+      "people_count": 781,
       "practice_groups": [
         {
           "area": "Mergers & Acquisitions",
@@ -3929,7 +3929,6 @@
             1561,
             1675,
             3742,
-            1850,
             3183,
             1838,
             3833,
@@ -3945,6 +3944,7 @@
             4725,
             600,
             3939,
+            4209,
             4375,
             4750,
             601,
@@ -5729,6 +5729,12 @@
             4785,
             4793
           ]
+        },
+        {
+          "area": "Private Equity & Venture Capital",
+          "person_ids": [
+            4760
+          ]
         }
       ]
     },
@@ -5953,7 +5959,7 @@
     },
     {
       "firm": "Shardul Amarchand Mangaldas & Co",
-      "people_count": 490,
+      "people_count": 484,
       "practice_groups": [
         {
           "area": "Mergers & Acquisitions",
@@ -5995,7 +6001,6 @@
             2253,
             1354,
             1355,
-            2050,
             2827,
             1349,
             2406,
@@ -6018,8 +6023,8 @@
             2237,
             1351,
             2227,
+            4172,
             2220,
-            2223,
             2389,
             2219,
             4156,
@@ -6344,7 +6349,6 @@
             2754,
             4114,
             2283,
-            2762,
             3600,
             611,
             4763,
@@ -6358,7 +6362,6 @@
             1876,
             2206,
             1137,
-            610,
             2250,
             4119,
             3599,
@@ -6370,7 +6373,6 @@
             2045,
             2270,
             2740,
-            3652,
             2751,
             4115,
             2303,
@@ -6436,7 +6438,6 @@
             1388,
             2433,
             2183,
-            452,
             3217,
             2487,
             2259,
@@ -7135,6 +7136,7 @@
             2174,
             563,
             4354,
+            874,
             4804,
             2565,
             1076,
@@ -7180,6 +7182,7 @@
             4350,
             567,
             2733,
+            2050,
             3303,
             2784,
             4356,
@@ -7529,7 +7532,6 @@
             2074,
             4186,
             2652,
-            2072,
             1848,
             568,
             2172,
@@ -7912,7 +7914,6 @@
             2894,
             2790,
             2648,
-            1132,
             188,
             4319,
             2731,
@@ -8293,7 +8294,7 @@
     },
     {
       "firm": "White & Case",
-      "people_count": 23,
+      "people_count": 22,
       "practice_groups": [
         {
           "area": "Unclassified",
@@ -8329,14 +8330,12 @@
         {
           "area": "Banking & Finance",
           "person_ids": [
-            229,
             230
           ]
         },
         {
           "area": "Mergers & Acquisitions",
           "person_ids": [
-            229,
             230
           ]
         }
@@ -11583,10 +11582,28 @@
         "Private Equity & Venture Capital"
       ],
       "clients": [
+        "Surya Hospitals & Dr. Bhupendra Avasthi",
         "PMI Electro Mobility",
+        "Syrma SGS",
         "BDR Pharmaceuticals"
       ],
       "deals": [
+        {
+          "headline": "Argus Partners, Trilegal act on Surya Hospitals securing investment from Novo Holdings",
+          "client": "Surya Hospitals & Dr. Bhupendra Avasthi",
+          "client_confirmed": true,
+          "at_firm": "Argus Partners",
+          "url": "https://www.barandbench.com/dealstreet/argus-partners-advises-surya-hospitals-on-securing-investment-from-novo-holdings",
+          "source": "Bar & Bench",
+          "published_at": "2026-01-23",
+          "types": [
+            "investment"
+          ],
+          "practice_areas": [
+            "Private Equity & Venture Capital"
+          ],
+          "value": null
+        },
         {
           "headline": "Trilegal, AZB & Partners act on PMI Electro Mobility securing $310 million investment from KKR",
           "client": "PMI Electro Mobility",
@@ -11609,6 +11626,22 @@
           }
         },
         {
+          "headline": "SAM advises Premier Energies on acquiring 51% stake in Ksolare Energy",
+          "client": "Syrma SGS",
+          "client_confirmed": true,
+          "at_firm": "Argus Partners",
+          "url": "https://www.barandbench.com/dealstreet/sam-advises-premier-energies-on-acquiring-51-stake-in-ksolare-energy",
+          "source": "Bar & Bench",
+          "published_at": "2025-10-29",
+          "types": [
+            "acquisition"
+          ],
+          "practice_areas": [
+            "Mergers & Acquisitions"
+          ],
+          "value": null
+        },
+        {
           "headline": "Trilegal Advised BDR Pharmaceuticals On Acquisition Of Acme Formulation From PAG And Viral Shah",
           "client": "BDR Pharmaceuticals",
           "url": "https://www.legaleraonline.com/deal-street/trilegal-advised-bdr-pharmaceuticals-acme-formulation-acquisition-992639",
@@ -11623,83 +11656,7 @@
           "value": null
         }
       ],
-      "snapshot": "Trilegal, AZB & Partners act on PMI Electro Mobility securing $310 million investment from KKR",
-      "same_name_elsewhere": [
-        {
-          "id": 432,
-          "firm": "Argus Partners",
-          "role": "Partner",
-          "deal_count": 2
-        }
-      ],
-      "firm_verification": {
-        "verdict": "DIFFERENT_PEOPLE",
-        "evidence": "Argus Partners' Aayush Kumar (2013 Symbiosis grad, ex-Nayara Energy) joined as Partner Sept 2024, per Bar & Bench/Legal500. Trilegal's own site separately lists a distinct Aayush Kumar, Corporate lawyer, Gurugram, with no Argus mention."
-      }
-    },
-    {
-      "id": 432,
-      "name": "Aayush Kumar",
-      "firm": "Argus Partners",
-      "role": "Partner",
-      "role_bucket": "Partner",
-      "transaction_types": [
-        "acquisition",
-        "investment"
-      ],
-      "practice_areas": [
-        "Mergers & Acquisitions",
-        "Private Equity & Venture Capital"
-      ],
-      "clients": [
-        "Surya Hospitals & Dr. Bhupendra Avasthi",
-        "Syrma SGS"
-      ],
-      "deals": [
-        {
-          "headline": "Argus Partners, Trilegal act on Surya Hospitals securing investment from Novo Holdings",
-          "client": "Surya Hospitals & Dr. Bhupendra Avasthi",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/argus-partners-advises-surya-hospitals-on-securing-investment-from-novo-holdings",
-          "source": "Bar & Bench",
-          "published_at": "2026-01-23",
-          "types": [
-            "investment"
-          ],
-          "practice_areas": [
-            "Private Equity & Venture Capital"
-          ],
-          "value": null
-        },
-        {
-          "headline": "SAM advises Premier Energies on acquiring 51% stake in Ksolare Energy",
-          "client": "Syrma SGS",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/sam-advises-premier-energies-on-acquiring-51-stake-in-ksolare-energy",
-          "source": "Bar & Bench",
-          "published_at": "2025-10-29",
-          "types": [
-            "acquisition"
-          ],
-          "practice_areas": [
-            "Mergers & Acquisitions"
-          ],
-          "value": null
-        }
-      ],
-      "snapshot": "Argus Partners, Trilegal act on Surya Hospitals securing investment from Novo Holdings",
-      "same_name_elsewhere": [
-        {
-          "id": 563,
-          "firm": "Trilegal",
-          "role": "Partner",
-          "deal_count": 2
-        }
-      ],
-      "firm_verification": {
-        "verdict": "DIFFERENT_PEOPLE",
-        "evidence": "Argus Partners' Aayush Kumar (2013 Symbiosis grad, ex-Nayara Energy) joined as Partner Sept 2024, per Bar & Bench/Legal500. Trilegal's own site separately lists a distinct Aayush Kumar, Corporate lawyer, Gurugram, with no Argus mention."
-      }
+      "snapshot": "Argus Partners, Trilegal act on Surya Hospitals securing investment from Novo Holdings"
     },
     {
       "id": 903,
@@ -13101,7 +13058,7 @@
     {
       "id": 874,
       "name": "Abhilash Pillai",
-      "firm": "Cyril Amarchand Mangaldas",
+      "firm": "Trilegal",
       "role": "Partner (Real Estate)",
       "role_bucket": "Partner",
       "transaction_types": [
@@ -13118,6 +13075,7 @@
           "headline": "Cyril Amarchand Mangaldas cements Ambuja – ACC merger - Bar and Bench",
           "client": "Both parties",
           "client_confirmed": true,
+          "at_firm": "Cyril Amarchand Mangaldas",
           "url": "https://www.barandbench.com/dealstreet/cam-cements-ambuja-acc-merger",
           "source": "Bar & Bench",
           "published_at": "2025-12-25",
@@ -24917,8 +24875,8 @@
       "id": 2909,
       "name": "Adoksh Shastry",
       "firm": "AZB & Partners",
-      "role": "Partner",
-      "role_bucket": "Partner",
+      "role": "Counsel",
+      "role_bucket": "Counsel",
       "transaction_types": [
         "acquisition"
       ],
@@ -27775,12 +27733,29 @@
         "Mergers & Acquisitions"
       ],
       "clients": [
+        "Inox Clean Energy",
         "India Exim Bank",
         "NaBFID",
         "Shrem InvIT",
         "Premier Energies"
       ],
       "deals": [
+        {
+          "headline": "CAM advises Inox Clean Energy on acquisition of SkyPower MENA - BarandBench",
+          "client": "Inox Clean Energy",
+          "client_confirmed": true,
+          "at_firm": "Cyril Amarchand Mangaldas",
+          "url": "https://www.barandbench.com/dealstreet/cam-advises-inox-clean-energy-on-acquisition-of-skypower-mena",
+          "source": "Bar & Bench",
+          "published_at": "2026-02-23",
+          "types": [
+            "acquisition"
+          ],
+          "practice_areas": [
+            "Mergers & Acquisitions"
+          ],
+          "value": null
+        },
         {
           "headline": "AZB & Partners Advised India Exim Bank On Refinancing Of Existing Facilities Of GMR Air Cargo and...",
           "client": "India Exim Bank",
@@ -27846,71 +27821,13 @@
           "value": null
         }
       ],
-      "snapshot": "AZB & Partners Advised India Exim Bank On Refinancing Of Existing Facilities Of GMR Air Cargo and...",
+      "snapshot": "CAM advises Inox Clean Energy on acquisition of SkyPower MENA - BarandBench",
       "education": {
         "school": "Symbiosis Pune",
         "degree": "Symbiosis Law School Pune",
         "year": "2003",
         "further": "LL.M. University of Liverpool (2004)",
         "source_url": "https://www.barandbench.com/amp/story/news/corporate/cam-partner-and-northern-region-head-ajay-sawhney-moves-to-azb-partners"
-      },
-      "same_name_elsewhere": [
-        {
-          "id": 327,
-          "firm": "Cyril Amarchand Mangaldas",
-          "role": "Northern Region Head, Partner (moving to AZB & Partners)",
-          "deal_count": 1
-        }
-      ],
-      "firm_verification": {
-        "verdict": "UNVERIFIED",
-        "evidence": "Not yet researched."
-      }
-    },
-    {
-      "id": 327,
-      "name": "Ajay Sawhney",
-      "firm": "Cyril Amarchand Mangaldas",
-      "role": "Northern Region Head, Partner (moving to AZB & Partners)",
-      "role_bucket": "Partner",
-      "transaction_types": [
-        "acquisition"
-      ],
-      "practice_areas": [
-        "Mergers & Acquisitions"
-      ],
-      "clients": [
-        "Inox Clean Energy"
-      ],
-      "deals": [
-        {
-          "headline": "CAM advises Inox Clean Energy on acquisition of SkyPower MENA - BarandBench",
-          "client": "Inox Clean Energy",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/cam-advises-inox-clean-energy-on-acquisition-of-skypower-mena",
-          "source": "Bar & Bench",
-          "published_at": "2026-02-23",
-          "types": [
-            "acquisition"
-          ],
-          "practice_areas": [
-            "Mergers & Acquisitions"
-          ],
-          "value": null
-        }
-      ],
-      "snapshot": "CAM advises Inox Clean Energy on acquisition of SkyPower MENA - BarandBench",
-      "same_name_elsewhere": [
-        {
-          "id": 4553,
-          "firm": "AZB & Partners",
-          "role": "Senior Partner",
-          "deal_count": 4
-        }
-      ],
-      "firm_verification": {
-        "verdict": "UNVERIFIED",
-        "evidence": "Not yet researched."
       }
     },
     {
@@ -35077,8 +34994,8 @@
       "id": 2985,
       "name": "Aman Jain",
       "firm": "AZB & Partners",
-      "role": "Partner",
-      "role_bucket": "Partner",
+      "role": "Counsel",
+      "role_bucket": "Counsel",
       "transaction_types": [
         "acquisition"
       ],
@@ -40936,12 +40853,13 @@
       "snapshot": "Shardul Amarchand Mangaldas advises Krishna Institute of Medical Sciences on ₹1,500 crore QIP"
     },
     {
-      "id": 323,
+      "id": 3168,
       "name": "Anchal Dhir",
-      "firm": "Cyril Amarchand Mangaldas",
+      "firm": "Anagram Partners",
       "role": "Partner",
       "role_bucket": "Partner",
       "transaction_types": [
+        "acquisition",
         "merger"
       ],
       "practice_areas": [
@@ -40949,13 +40867,15 @@
       ],
       "clients": [
         "Aditya Birla Capital Limited",
-        "Devyani International"
+        "Devyani International",
+        "Brookfield"
       ],
       "deals": [
         {
           "headline": "Advent International set to invest ~₹2,750 crore in Aditya Birla Housing Finance; CAM, AZB advise",
           "client": "Aditya Birla Capital Limited",
           "client_confirmed": true,
+          "at_firm": "Cyril Amarchand Mangaldas",
           "url": "https://www.barandbench.com/dealstreet/advent-international-set-to-invest-2750-crore-in-aditya-birla-housing-finance-cam-azb-advise",
           "source": "Bar & Bench",
           "published_at": "2026-02-10",
@@ -40973,6 +40893,7 @@
           "headline": "CAM, SAM act on Devyani International – Sapphire Foods merger",
           "client": "Devyani International",
           "client_confirmed": true,
+          "at_firm": "Cyril Amarchand Mangaldas",
           "url": "https://www.barandbench.com/dealstreet/major-qsr-operator-merger-cam-sam-act-on-devyani-international-sapphire-foods-merger",
           "source": "Bar & Bench",
           "published_at": "2026-01-09",
@@ -40983,44 +40904,7 @@
             "Mergers & Acquisitions"
           ],
           "value": null
-        }
-      ],
-      "snapshot": "Advent International set to invest ~₹2,750 crore in Aditya Birla Housing Finance; CAM, AZB advise",
-      "education": {
-        "school": "NALSAR Hyderabad",
-        "degree": "B.A. LL.B. - NALSAR University of Law Hyderabad",
-        "year": "2007",
-        "source_url": "https://www.cyrilshroff.com/?p=4118"
-      },
-      "same_name_elsewhere": [
-        {
-          "id": 3168,
-          "firm": "Anagram Partners",
-          "role": "Partner",
-          "deal_count": 1
-        }
-      ],
-      "firm_verification": {
-        "verdict": "UNVERIFIED",
-        "evidence": "Not yet researched."
-      }
-    },
-    {
-      "id": 3168,
-      "name": "Anchal Dhir",
-      "firm": "Anagram Partners",
-      "role": "Partner",
-      "role_bucket": "Partner",
-      "transaction_types": [
-        "acquisition"
-      ],
-      "practice_areas": [
-        "Mergers & Acquisitions"
-      ],
-      "clients": [
-        "Brookfield"
-      ],
-      "deals": [
+        },
         {
           "headline": "Anagram Partners, Khaitan & Co act on Brookfield's $1.7 billion acquisition of PGP Glass from Blackstone",
           "client": "Brookfield",
@@ -41049,24 +40933,12 @@
           }
         }
       ],
-      "snapshot": "Anagram Partners, Khaitan & Co act on Brookfield's $1.7 billion acquisition of PGP Glass from Blackstone",
+      "snapshot": "Advent International set to invest ~₹2,750 crore in Aditya Birla Housing Finance; CAM, AZB advise",
       "education": {
         "school": "NALSAR Hyderabad",
         "degree": "NALSAR Hyderabad",
         "year": "2007",
         "source_url": "https://www.barandbench.com/news/corporate/cam-partners-anchal-dhir-and-shubham-rastogi-have-resigned-to-join-anagram-partners"
-      },
-      "same_name_elsewhere": [
-        {
-          "id": 323,
-          "firm": "Cyril Amarchand Mangaldas",
-          "role": "Partner",
-          "deal_count": 2
-        }
-      ],
-      "firm_verification": {
-        "verdict": "UNVERIFIED",
-        "evidence": "Not yet researched."
       }
     },
     {
@@ -42746,8 +42618,8 @@
       "id": 1039,
       "name": "Anirud Sudarsan",
       "firm": "Cyril Amarchand Mangaldas",
-      "role": "Principal Associate (General Corporate)",
-      "role_bucket": "Principal Associate",
+      "role": "Partner",
+      "role_bucket": "Partner",
       "transaction_types": [
         "IPO"
       ],
@@ -42755,50 +42627,9 @@
         "Capital Markets"
       ],
       "clients": [
-        "ICICI Prudential AMC"
-      ],
-      "deals": [
-        {
-          "headline": "CAM, S&R, SAM, Sidley Austin act on ICICI Prudential AMC ₹10602 crore IPO",
-          "client": "ICICI Prudential AMC",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/cam-sr-sam-sidley-austin-act-on-icici-prudential-amc-10600-crore-ipo",
-          "source": "Bar & Bench",
-          "published_at": "2025-12-22",
-          "types": [
-            "IPO"
-          ],
-          "practice_areas": [
-            "Capital Markets"
-          ],
-          "value": {
-            "raw": "₹10602 crore",
-            "currency": "INR",
-            "amount": 106020000000,
-            "amount_inr": 106020000000,
-            "approx": false
-          }
-        }
-      ],
-      "snapshot": "CAM, S&R, SAM, Sidley Austin act on ICICI Prudential AMC ₹10602 crore IPO",
-      "education": {
-        "school": "NUJS Kolkata",
-        "degree": "B.A. LLB. (Hons.), West Bengal National University of Juridical Sciences, Kolkata",
-        "year": "2017",
-        "source_url": "https://www.cyrilshroff.com/people/anirud-sudarsan-r/"
-      }
-    },
-    {
-      "id": 23,
-      "name": "Anirud Sudarsan R",
-      "firm": "Cyril Amarchand Mangaldas",
-      "role": "Partner",
-      "role_bucket": "Partner",
-      "transaction_types": [],
-      "practice_areas": [],
-      "clients": [
         "QBE",
         "Axis Finance Limited and Axis Bank Limited",
+        "ICICI Prudential AMC",
         "Jio Financial Services",
         "BNP Paribas Cardif acquiring stake in IndiaFirst Life Insurance"
       ],
@@ -42828,6 +42659,27 @@
             "currency": "INR",
             "amount": 7500000000,
             "amount_inr": 7500000000,
+            "approx": false
+          }
+        },
+        {
+          "headline": "CAM, S&R, SAM, Sidley Austin act on ICICI Prudential AMC ₹10602 crore IPO",
+          "client": "ICICI Prudential AMC",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/cam-sr-sam-sidley-austin-act-on-icici-prudential-amc-10600-crore-ipo",
+          "source": "Bar & Bench",
+          "published_at": "2025-12-22",
+          "types": [
+            "IPO"
+          ],
+          "practice_areas": [
+            "Capital Markets"
+          ],
+          "value": {
+            "raw": "₹10602 crore",
+            "currency": "INR",
+            "amount": 106020000000,
+            "amount_inr": 106020000000,
             "approx": false
           }
         },
@@ -45961,7 +45813,7 @@
     {
       "id": 2762,
       "name": "Ankita Kumar",
-      "firm": "Shardul Amarchand Mangaldas & Co",
+      "firm": "Cyril Amarchand Mangaldas",
       "role": "Partner",
       "role_bucket": "Partner",
       "transaction_types": [],
@@ -45974,6 +45826,7 @@
           "headline": "Trilegal advises Pixxel on ₹1,200 crore+ PPP Project with IN-SPACe to build Indian Earth ...",
           "client": "IIFCL Projects (adviser to IN-SPACe)",
           "client_confirmed": true,
+          "at_firm": "Shardul Amarchand Mangaldas & Co",
           "url": "https://www.barandbench.com/dealstreet/trilegal-advises-pixxel-on-1200-crore-ppp-project-with-in-space-to-build-indian-earth-observation-satellite-constellation",
           "source": "Bar & Bench",
           "published_at": "2026-01-23",
@@ -47558,6 +47411,43 @@
       "snapshot": "Lakshmikumaran And Sridharan Attorneys Advises Brenntag Group On Sale Of Raj Petro Specialities To Shell..."
     },
     {
+      "id": 1777,
+      "name": "Anneka Randhawa",
+      "firm": "White & Case",
+      "role": "Partner (London)",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [
+        "Zentiva"
+      ],
+      "deals": [
+        {
+          "headline": "JSA, White & Case act on GTCR acquiring Zentiva for ₹36,600 crore",
+          "client": "Zentiva",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/jsa-white-case-act-on-gtcr-acquiring-zentiva-for-36600-crore",
+          "source": "Bar & Bench",
+          "published_at": "2025-09-18",
+          "types": [],
+          "practice_areas": [],
+          "value": {
+            "raw": "₹36,600 crore",
+            "currency": "INR",
+            "amount": 366000000000,
+            "amount_inr": 366000000000,
+            "approx": false
+          }
+        }
+      ],
+      "snapshot": "JSA, White & Case act on GTCR acquiring Zentiva for ₹36,600 crore",
+      "education": {
+        "school": "UCL (UK)",
+        "degree": "LLB, University College London",
+        "source_url": "https://www.whitecase.com/people/anneka-randhawa"
+      }
+    },
+    {
       "id": 319,
       "name": "Annie Kim",
       "firm": "Latham & Watkins",
@@ -47656,43 +47546,6 @@
         }
       ],
       "snapshot": "CPP Investments to invest ₹3,000 crore in Prestige Hospitality Ventures; Trilegal, CAM advise"
-    },
-    {
-      "id": 1777,
-      "name": "Annika Randhawa",
-      "firm": "White & Case",
-      "role": "Partner (London)",
-      "role_bucket": "Partner",
-      "transaction_types": [],
-      "practice_areas": [],
-      "clients": [
-        "Zentiva"
-      ],
-      "deals": [
-        {
-          "headline": "JSA, White & Case act on GTCR acquiring Zentiva for ₹36,600 crore",
-          "client": "Zentiva",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/jsa-white-case-act-on-gtcr-acquiring-zentiva-for-36600-crore",
-          "source": "Bar & Bench",
-          "published_at": "2025-09-18",
-          "types": [],
-          "practice_areas": [],
-          "value": {
-            "raw": "₹36,600 crore",
-            "currency": "INR",
-            "amount": 366000000000,
-            "amount_inr": 366000000000,
-            "approx": false
-          }
-        }
-      ],
-      "snapshot": "JSA, White & Case act on GTCR acquiring Zentiva for ₹36,600 crore",
-      "education": {
-        "school": "UCL (UK)",
-        "degree": "LLB, University College London",
-        "source_url": "https://www.whitecase.com/people/anneka-randhawa"
-      }
     },
     {
       "id": 899,
@@ -49687,7 +49540,7 @@
     {
       "id": 4565,
       "name": "Anshuman Bharadwaj",
-      "firm": "AZB & Partners",
+      "firm": "Cyril Amarchand Mangaldas",
       "role": "Partner",
       "role_bucket": "Partner",
       "transaction_types": [
@@ -49707,6 +49560,7 @@
         {
           "headline": "AZB & Partners Advised Amansa Investments On INR 170 Crore Pre-IPO Acquisition In Tonbo Imaging",
           "client": "Amansa Investments",
+          "at_firm": "AZB & Partners",
           "url": "https://www.legaleraonline.com/deal-street/azb-partners-advised-amansa-investments-tonbo-imaging-pre-ipo-acquisition-991646",
           "source": "Legal Era",
           "published_at": "2026-11-16",
@@ -55913,7 +55767,7 @@
     {
       "id": 2050,
       "name": "Apoorva Murali",
-      "firm": "Shardul Amarchand Mangaldas & Co",
+      "firm": "Trilegal",
       "role": "Partner",
       "role_bucket": "Partner",
       "transaction_types": [
@@ -55934,6 +55788,7 @@
           "headline": "Khaitan, Shardul Amarchand Mangaldas act on Bajaj Electricals' ₹168 crore acquisition of ...",
           "client": "Glen Electric",
           "client_confirmed": true,
+          "at_firm": "Shardul Amarchand Mangaldas & Co",
           "url": "https://www.barandbench.com/dealstreet/khaitan-shardul-amarchand-mangaldas-act-on-bajaj-electricals-168-crore-acquisition-of-morphy-richards",
           "source": "Bar & Bench",
           "published_at": "2026-05-06",
@@ -55955,6 +55810,7 @@
           "headline": "Shardul Amarchand Mangaldas, Khaitan, Davis Polk act on Crystal Crop Protection's ...",
           "client": "Crystal Crop Protection",
           "client_confirmed": true,
+          "at_firm": "Shardul Amarchand Mangaldas & Co",
           "url": "https://www.barandbench.com/dealstreet/shardul-amarchand-mangaldas-khaitan-davis-polk-act-on-crystal-crop-protections-2268-crore-acquisition-of-fmc-india",
           "source": "Bar & Bench",
           "published_at": "2026-05-14",
@@ -55969,6 +55825,7 @@
         {
           "headline": "Shardul Amarchand Mangaldas advises on Parijat Industries - HELM collaboration",
           "client": "on Parijat Industries - HELM collaboration",
+          "at_firm": "Shardul Amarchand Mangaldas & Co",
           "url": "https://www.barandbench.com/law-firms/dealstreet/shardul-amarchand-mangaldas-advises-on-parijat-industries-helm-collaboration",
           "source": "Bar & Bench",
           "published_at": "2026-09-08",
@@ -55979,6 +55836,7 @@
         {
           "headline": "Trilegal acts on Berry Street - Healthify merger",
           "client": "Berry Street - Healthify merger",
+          "at_firm": "Shardul Amarchand Mangaldas & Co",
           "url": "https://www.barandbench.com/law-firms/dealstreet/trilegal-acts-on-berry-street-healthify-merger",
           "source": "Bar & Bench",
           "published_at": "2026-08-27",
@@ -72360,12 +72218,87 @@
       "firm": "AZB & Partners",
       "role": "Senior Partner",
       "role_bucket": "Senior Partner",
-      "transaction_types": [],
-      "practice_areas": [],
+      "transaction_types": [
+        "acquisition",
+        "investment",
+        "stake acquisition"
+      ],
+      "practice_areas": [
+        "Mergers & Acquisitions",
+        "Private Equity & Venture Capital"
+      ],
       "clients": [
-        "KKR"
+        "TCS and HyperVault",
+        "KKR",
+        "Wipro",
+        "TVS Capital",
+        "Amansa Capital"
       ],
       "deals": [
+        {
+          "headline": "AZB, CAM, Latham act on TCS securing ₹9,000 crore investment from TPG for AI data ...",
+          "client": "TCS and HyperVault",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/azb-cam-latham-act-on-tcs-securing-9000-crore-investment-for-hypervault-from-tpg",
+          "source": "Bar & Bench",
+          "published_at": "2025-11-22",
+          "types": [
+            "investment"
+          ],
+          "practice_areas": [
+            "Private Equity & Venture Capital"
+          ],
+          "value": {
+            "raw": "₹9,000 crore",
+            "currency": "INR",
+            "amount": 90000000000,
+            "amount_inr": 90000000000,
+            "approx": false
+          }
+        },
+        {
+          "headline": "AZB, SAM, Trilegal act on KKR's ~₹3000 crore stake acquisition in National Highways ...",
+          "client": "KKR",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/azb-partners-advises-kkr-on-3000-crore-stake-acquisition-in-national-highways-infrastructure-trust",
+          "source": "Bar & Bench",
+          "published_at": "2025-12-11",
+          "types": [
+            "acquisition",
+            "stake acquisition"
+          ],
+          "practice_areas": [
+            "Mergers & Acquisitions"
+          ],
+          "value": {
+            "raw": "~₹3000 crore",
+            "currency": "INR",
+            "amount": 30000000000,
+            "amount_inr": 30000000000,
+            "approx": true
+          }
+        },
+        {
+          "headline": "Trilegal, AZB & Partners act on PMI Electro Mobility securing $310 million investment from KKR",
+          "client": "KKR",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/azb-partners-advises-kkr-on-proposed-310-million-investment-in-pmi-electro-mobility",
+          "source": "Bar & Bench",
+          "published_at": "2026-03-21",
+          "types": [
+            "investment"
+          ],
+          "practice_areas": [
+            "Private Equity & Venture Capital"
+          ],
+          "value": {
+            "raw": "$310 million",
+            "currency": "USD",
+            "amount": 310000000,
+            "amount_inr": 27280000000,
+            "approx": false
+          }
+        },
         {
           "headline": "JSA, A&G, Gibson Dunn, AZB, Simpson Thacher, Latham, CAM act on SingTel - KKR billion ...",
           "client": "KKR",
@@ -72376,9 +72309,67 @@
           "types": [],
           "practice_areas": [],
           "value": null
+        },
+        {
+          "headline": "Trilegal, K&L Gates, Baker & McKenzie, AZB act on Wipro's $375 million acquisition of ...",
+          "client": "Wipro",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/trilegal-kl-gates-baker-mckenzie-azb-act-on-wipros-375-million-acquisition-of-mindsprint-from-olam",
+          "source": "Bar & Bench",
+          "published_at": "2026-04-08",
+          "types": [
+            "acquisition"
+          ],
+          "practice_areas": [
+            "Mergers & Acquisitions"
+          ],
+          "value": {
+            "raw": "$375 million",
+            "currency": "USD",
+            "amount": 375000000,
+            "amount_inr": 33000000000,
+            "approx": false
+          }
+        },
+        {
+          "headline": "TT&A, Trilegal, Gibson Dunn act on Neysa securing $1 billion+ funding from",
+          "client": "TVS Capital",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/tta-trilegal-gibson-dunn-act-on-neysa-securing-1-billion-funding-from-blackstone",
+          "source": "Bar & Bench",
+          "published_at": "2026-02-17",
+          "types": [],
+          "practice_areas": [],
+          "value": {
+            "raw": "$1 billion+",
+            "currency": "USD",
+            "amount": 1000000000,
+            "amount_inr": 88000000000,
+            "approx": true
+          }
+        },
+        {
+          "headline": "Akasa Air secures fresh funding from Amansa Capital, MITIMCo; AZB advised",
+          "client": "Amansa Capital",
+          "url": "https://www.barandbench.com/law-firms/dealstreet/akasa-air-secures-fresh-funding-from-amansa-capital-mitimco-azb-advised",
+          "source": "Bar & Bench",
+          "published_at": "2026-12-14",
+          "also_reported_by": [
+            {
+              "source": "Legal Era",
+              "url": "https://www.legaleraonline.com/deal-street/azb-amansa-capital-akasa-air-investment-992888"
+            }
+          ],
+          "types": [
+            "investment"
+          ],
+          "practice_areas": [
+            "Private Equity & Venture Capital"
+          ],
+          "value": null
         }
       ],
-      "snapshot": "JSA, A&G, Gibson Dunn, AZB, Simpson Thacher, Latham, CAM act on SingTel - KKR billion ...",
+      "snapshot": "AZB, CAM, Latham act on TCS securing ₹9,000 crore investment from TPG for AI data ...",
       "education": {
         "school": "HNLU Raipur",
         "degree": "HNLU Raipur (degree not named)",
@@ -72556,160 +72547,6 @@
         "degree": "B.A. LL.B., NALSAR University",
         "year": "2008",
         "source_url": "https://www.cyrilshroff.com/people/bharath-reddy/"
-      }
-    },
-    {
-      "id": 500,
-      "name": "Bharat V Budholia",
-      "firm": "AZB & Partners",
-      "role": "Senior Partner",
-      "role_bucket": "Senior Partner",
-      "transaction_types": [
-        "acquisition",
-        "investment",
-        "stake acquisition"
-      ],
-      "practice_areas": [
-        "Mergers & Acquisitions",
-        "Private Equity & Venture Capital"
-      ],
-      "clients": [
-        "TCS and HyperVault",
-        "KKR",
-        "Wipro",
-        "TVS Capital",
-        "Amansa Capital"
-      ],
-      "deals": [
-        {
-          "headline": "AZB, CAM, Latham act on TCS securing ₹9,000 crore investment from TPG for AI data ...",
-          "client": "TCS and HyperVault",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/azb-cam-latham-act-on-tcs-securing-9000-crore-investment-for-hypervault-from-tpg",
-          "source": "Bar & Bench",
-          "published_at": "2025-11-22",
-          "types": [
-            "investment"
-          ],
-          "practice_areas": [
-            "Private Equity & Venture Capital"
-          ],
-          "value": {
-            "raw": "₹9,000 crore",
-            "currency": "INR",
-            "amount": 90000000000,
-            "amount_inr": 90000000000,
-            "approx": false
-          }
-        },
-        {
-          "headline": "AZB, SAM, Trilegal act on KKR's ~₹3000 crore stake acquisition in National Highways ...",
-          "client": "KKR",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/azb-partners-advises-kkr-on-3000-crore-stake-acquisition-in-national-highways-infrastructure-trust",
-          "source": "Bar & Bench",
-          "published_at": "2025-12-11",
-          "types": [
-            "acquisition",
-            "stake acquisition"
-          ],
-          "practice_areas": [
-            "Mergers & Acquisitions"
-          ],
-          "value": {
-            "raw": "~₹3000 crore",
-            "currency": "INR",
-            "amount": 30000000000,
-            "amount_inr": 30000000000,
-            "approx": true
-          }
-        },
-        {
-          "headline": "Trilegal, AZB & Partners act on PMI Electro Mobility securing $310 million investment from KKR",
-          "client": "KKR",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/azb-partners-advises-kkr-on-proposed-310-million-investment-in-pmi-electro-mobility",
-          "source": "Bar & Bench",
-          "published_at": "2026-03-21",
-          "types": [
-            "investment"
-          ],
-          "practice_areas": [
-            "Private Equity & Venture Capital"
-          ],
-          "value": {
-            "raw": "$310 million",
-            "currency": "USD",
-            "amount": 310000000,
-            "amount_inr": 27280000000,
-            "approx": false
-          }
-        },
-        {
-          "headline": "Trilegal, K&L Gates, Baker & McKenzie, AZB act on Wipro's $375 million acquisition of ...",
-          "client": "Wipro",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/trilegal-kl-gates-baker-mckenzie-azb-act-on-wipros-375-million-acquisition-of-mindsprint-from-olam",
-          "source": "Bar & Bench",
-          "published_at": "2026-04-08",
-          "types": [
-            "acquisition"
-          ],
-          "practice_areas": [
-            "Mergers & Acquisitions"
-          ],
-          "value": {
-            "raw": "$375 million",
-            "currency": "USD",
-            "amount": 375000000,
-            "amount_inr": 33000000000,
-            "approx": false
-          }
-        },
-        {
-          "headline": "TT&A, Trilegal, Gibson Dunn act on Neysa securing $1 billion+ funding from",
-          "client": "TVS Capital",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/tta-trilegal-gibson-dunn-act-on-neysa-securing-1-billion-funding-from-blackstone",
-          "source": "Bar & Bench",
-          "published_at": "2026-02-17",
-          "types": [],
-          "practice_areas": [],
-          "value": {
-            "raw": "$1 billion+",
-            "currency": "USD",
-            "amount": 1000000000,
-            "amount_inr": 88000000000,
-            "approx": true
-          }
-        },
-        {
-          "headline": "Akasa Air secures fresh funding from Amansa Capital, MITIMCo; AZB advised",
-          "client": "Amansa Capital",
-          "url": "https://www.barandbench.com/law-firms/dealstreet/akasa-air-secures-fresh-funding-from-amansa-capital-mitimco-azb-advised",
-          "source": "Bar & Bench",
-          "published_at": "2026-12-14",
-          "also_reported_by": [
-            {
-              "source": "Legal Era",
-              "url": "https://www.legaleraonline.com/deal-street/azb-amansa-capital-akasa-air-investment-992888"
-            }
-          ],
-          "types": [
-            "investment"
-          ],
-          "practice_areas": [
-            "Private Equity & Venture Capital"
-          ],
-          "value": null
-        }
-      ],
-      "snapshot": "AZB, CAM, Latham act on TCS securing ₹9,000 crore investment from TPG for AI data ...",
-      "education": {
-        "school": "HNLU Raipur",
-        "degree": "HNLU Raipur (degree not named)",
-        "year": "2009",
-        "source_url": "https://www.barandbench.com/news/cam-competition-partner-bharat-budholia-joins-azb-partners"
       }
     },
     {
@@ -73393,113 +73230,6 @@
         "degree": "B.A. LL.B. (Hons.), West Bengal National University of Juridical Sciences (NUJS), Kolkata",
         "year": "2012",
         "source_url": "https://www.cyrilshroff.com/people/bhargav-joshi/"
-      }
-    },
-    {
-      "id": 452,
-      "name": "Bhargava KS",
-      "firm": "Shardul Amarchand Mangaldas & Co",
-      "role": "Partner",
-      "role_bucket": "Partner",
-      "transaction_types": [
-        "Series A",
-        "Series B",
-        "fundraise",
-        "investment"
-      ],
-      "practice_areas": [
-        "Private Equity & Venture Capital"
-      ],
-      "clients": [
-        "Avataar Venture Partners",
-        "Attentive.ai",
-        "Business Nextgen Finance",
-        "AXISCADES acquiring"
-      ],
-      "deals": [
-        {
-          "headline": "Aritra Partners, JSA act on Ethereal Machines $28.5 million Series B fundraise",
-          "client": "Avataar Venture Partners",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/aritra-partners-jsa-act-on-ethereal-machines-285-million-series-b-fundraise",
-          "source": "Bar & Bench",
-          "published_at": "2026-06-22",
-          "types": [
-            "fundraise",
-            "Series B",
-            "investment"
-          ],
-          "practice_areas": [
-            "Private Equity & Venture Capital"
-          ],
-          "value": {
-            "raw": "$28.5 million",
-            "currency": "USD",
-            "amount": 28500000,
-            "amount_inr": 2508000000,
-            "approx": false
-          }
-        },
-        {
-          "headline": "SAM advises Attentive.ai on $30.5 million Series B fundraise - Bar and Bench",
-          "client": "Attentive.ai",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/sam-advises-attentiveai-on-their-305-million-series-b-fundraise",
-          "source": "Bar & Bench",
-          "published_at": "2025-12-22",
-          "types": [
-            "fundraise",
-            "Series B"
-          ],
-          "practice_areas": [
-            "Private Equity & Venture Capital"
-          ],
-          "value": {
-            "raw": "$30.5 million",
-            "currency": "USD",
-            "amount": 30500000,
-            "amount_inr": 2684000000,
-            "approx": false
-          }
-        },
-        {
-          "headline": "Shardul Amarchand Mangaldas, Khaitan, Touchstone Partners act on BizzNextgenFinance ₹215 crore Series A fundraise",
-          "client": "Business Nextgen Finance",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/law-firms/dealstreet/shardul-amarchand-mangaldas-khaitan-co-touchstone-partners-act-on-bizznextgenfinance-215-crore-series-a-fundraise",
-          "source": "Bar & Bench",
-          "published_at": "2026-09-28",
-          "types": [
-            "Series A",
-            "fundraise"
-          ],
-          "practice_areas": [
-            "Private Equity & Venture Capital"
-          ],
-          "value": {
-            "raw": "₹215 crore",
-            "currency": "INR",
-            "amount": 2150000000,
-            "amount_inr": 2150000000,
-            "approx": false
-          }
-        },
-        {
-          "headline": "Trilegal, Shardul Amarchand Mangaldas act on AXISCADES acquiring 90% stake in Cloud Wave Technologies",
-          "client": "AXISCADES acquiring",
-          "url": "https://www.barandbench.com/law-firms/dealstreet/trilegal-advises-axiscades-on-90-stake-acquisition-in-cloud-wave-technologies",
-          "source": "Bar & Bench",
-          "published_at": "2026-09-25",
-          "types": [],
-          "practice_areas": [],
-          "value": null
-        }
-      ],
-      "snapshot": "Aritra Partners, JSA act on Ethereal Machines $28.5 million Series B fundraise",
-      "education": {
-        "school": "JSS Law College Mysore",
-        "degree": "BA LL.B, J.S.S. Law College, University of Mysore",
-        "source_url": "https://www.amsshardul.com/wp-content/uploads/2026/08/GC_Bhargava-K.S.pdf"
       }
     },
     {
@@ -75260,10 +74990,22 @@
       "transaction_types": [],
       "practice_areas": [],
       "clients": [
+        "Super Diamond Enterprises",
         "Alpha Wave Global",
         "Velora Hospitality Private Limited"
       ],
       "deals": [
+        {
+          "headline": "Blackstone-backed Nexus shops for Kolkata mall Diamond Plaza; Khaitan, SAM advise",
+          "client": "Super Diamond Enterprises",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/blackstone-backed-nexus-shops-for-kolkata-mall-diamond-plaza-khaitan-sam-advise",
+          "source": "Bar & Bench",
+          "published_at": "2026-04-10",
+          "types": [],
+          "practice_areas": [],
+          "value": null
+        },
         {
           "headline": "CAM, Trilegal, SAM act on Bharti Airtel, Carlyle, Alpha Wave investing $1 billion in Airtel's Nxtra Data",
           "client": "Alpha Wave Global",
@@ -75288,32 +75030,6 @@
           "url": "https://www.barandbench.com/dealstreet/sam-advises-velora-hospitality-to-develop-marriott-branded-hotel-project-in-goa",
           "source": "Bar & Bench",
           "published_at": "2026-01-06",
-          "types": [],
-          "practice_areas": [],
-          "value": null
-        }
-      ],
-      "snapshot": "CAM, Trilegal, SAM act on Bharti Airtel, Carlyle, Alpha Wave investing $1 billion in Airtel's Nxtra Data"
-    },
-    {
-      "id": 610,
-      "name": "Bhoumik Vaidya",
-      "firm": "Shardul Amarchand Mangaldas & Co",
-      "role": "Partner",
-      "role_bucket": "Partner",
-      "transaction_types": [],
-      "practice_areas": [],
-      "clients": [
-        "Super Diamond Enterprises"
-      ],
-      "deals": [
-        {
-          "headline": "Blackstone-backed Nexus shops for Kolkata mall Diamond Plaza; Khaitan, SAM advise",
-          "client": "Super Diamond Enterprises",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/blackstone-backed-nexus-shops-for-kolkata-mall-diamond-plaza-khaitan-sam-advise",
-          "source": "Bar & Bench",
-          "published_at": "2026-04-10",
           "types": [],
           "practice_areas": [],
           "value": null
@@ -92537,15 +92253,33 @@
       "role": "Partner",
       "role_bucket": "Partner",
       "transaction_types": [
+        "acquisition",
         "financing"
       ],
       "practice_areas": [
-        "Banking & Finance"
+        "Banking & Finance",
+        "Mergers & Acquisitions"
       ],
       "clients": [
+        "Anzen India Energy Yield Plus Trust",
         "HPCL Rajasthan Refinery"
       ],
       "deals": [
+        {
+          "headline": "SAM advises Anzen India on acquisition of majority stake in 12 Solar",
+          "client": "Anzen India Energy Yield Plus Trust",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/sam-advises-anzen-india-on-acquisition-of-majority-stake-in-12-solar-portfolio-spvs",
+          "source": "Bar & Bench",
+          "published_at": "2026-03-15",
+          "types": [
+            "acquisition"
+          ],
+          "practice_areas": [
+            "Mergers & Acquisitions"
+          ],
+          "value": null
+        },
         {
           "headline": "Shardul Amarchand Mangaldas advises HPCL Rajasthan Refinery on refinancing and working capital financing arrangements",
           "client": "HPCL Rajasthan Refinery",
@@ -92567,7 +92301,7 @@
           }
         }
       ],
-      "snapshot": "Shardul Amarchand Mangaldas advises HPCL Rajasthan Refinery on refinancing and working capital financing..."
+      "snapshot": "SAM advises Anzen India on acquisition of majority stake in 12 Solar"
     },
     {
       "id": 3222,
@@ -93643,40 +93377,6 @@
         }
       ],
       "snapshot": "Shardul Amarchand Mangaldas, Trilegal act on Moneyview ₹1,091 crore IPO"
-    },
-    {
-      "id": 2223,
-      "name": "Dyanraj Desai",
-      "firm": "Shardul Amarchand Mangaldas & Co",
-      "role": "Partner (Due diligence)",
-      "role_bucket": "Partner",
-      "transaction_types": [
-        "acquisition"
-      ],
-      "practice_areas": [
-        "Mergers & Acquisitions"
-      ],
-      "clients": [
-        "Anzen India Energy Yield Plus Trust"
-      ],
-      "deals": [
-        {
-          "headline": "SAM advises Anzen India on acquisition of majority stake in 12 Solar",
-          "client": "Anzen India Energy Yield Plus Trust",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/sam-advises-anzen-india-on-acquisition-of-majority-stake-in-12-solar-portfolio-spvs",
-          "source": "Bar & Bench",
-          "published_at": "2026-03-15",
-          "types": [
-            "acquisition"
-          ],
-          "practice_areas": [
-            "Mergers & Acquisitions"
-          ],
-          "value": null
-        }
-      ],
-      "snapshot": "SAM advises Anzen India on acquisition of majority stake in 12 Solar"
     },
     {
       "id": 3351,
@@ -96542,7 +96242,14 @@
       "practice_areas": [],
       "clients": [],
       "deals": [],
-      "snapshot": null
+      "snapshot": null,
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "Law degree, Symbiosis Law School, Pune (degree title not stated)",
+        "year": "2006",
+        "further": "Master of Business Laws, NLSIU; LLM in Finance Laws, Goethe University Frankfurt",
+        "source_url": "https://www.barandbench.com/news/corporate/cam-partner-faraz-alam-sagar-joins-cms-induslaw-as-equity-partner"
+      }
     },
     {
       "id": 2894,
@@ -96586,7 +96293,13 @@
       "practice_areas": [],
       "clients": [],
       "deals": [],
-      "snapshot": null
+      "snapshot": null,
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "LL.B., Government Law College, Mumbai (University of Mumbai)",
+        "year": "1998 or 1999",
+        "source_url": "https://www.barandbench.com/news/corporate/jsas-farhana-malik-joins-dentons-link-legal-as-partner-in-real-estate-practice"
+      }
     },
     {
       "id": 3185,
@@ -96776,7 +96489,14 @@
           }
         }
       ],
-      "snapshot": "McDermott Will & Schulte, CAM, Trilegal, AZB act on KKR's €1.2 billion acquisition of Medicover India"
+      "snapshot": "McDermott Will & Schulte, CAM, Trilegal, AZB act on KKR's €1.2 billion acquisition of Medicover India",
+      "education": {
+        "school": "Oxford (UK)",
+        "degree": "BA in Jurisprudence, Brasenose College, Oxford (matriculated 2002)",
+        "year": "matriculated 2002",
+        "further": "LPC (provider not named)",
+        "source_url": "https://law.ox.ac.uk/content/fatema-orjela"
+      }
     },
     {
       "id": 3551,
@@ -97283,7 +97003,13 @@
           }
         }
       ],
-      "snapshot": "Aditya Birla acquires Sprng Energy from Shell for $1.8 billion; Khaitan & Co, Trilegal advise"
+      "snapshot": "Aditya Birla acquires Sprng Energy from Shell for $1.8 billion; Khaitan & Co, Trilegal advise",
+      "education": {
+        "school": "NLIU Bhopal",
+        "degree": "B.A., LL.B. (Hons.), National Law Institute University, Bhopal",
+        "year": "2005",
+        "source_url": "https://khaitanco.com/people/gahan-singh"
+      }
     },
     {
       "id": 2790,
@@ -97409,7 +97135,13 @@
           "value": null
         }
       ],
-      "snapshot": "Shardul Amarchand Mangaldas advises SageOne on acquisition by ASK Asset Management"
+      "snapshot": "Shardul Amarchand Mangaldas advises SageOne on acquisition by ASK Asset Management",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "West Bengal National University of Juridical Sciences (NUJS), Kolkata (degree not named)",
+        "year": "2007",
+        "source_url": "https://trilegal.com/people/ganesh-rao/"
+      }
     },
     {
       "id": 2470,
@@ -97483,7 +97215,13 @@
           }
         }
       ],
-      "snapshot": "Slaughter and May, Eversheds Sutherland, Khaitan & Co act on Brahma AI $150 million fundraise"
+      "snapshot": "Slaughter and May, Eversheds Sutherland, Khaitan & Co act on Brahma AI $150 million fundraise",
+      "education": {
+        "school": "Sheffield (UK)",
+        "degree": "Law, University of Sheffield (degree title not named)",
+        "year": "1995",
+        "source_url": "https://www.legal500.com/firms/3087-slaughter-and-may/481-london-england/lawyers/681111-gareth-miles/"
+      }
     },
     {
       "id": 2652,
@@ -97790,7 +97528,14 @@
           "value": null
         }
       ],
-      "snapshot": "CAM Finance Partner Garima Shahani moves to SAM - BarandBench"
+      "snapshot": "CAM Finance Partner Garima Shahani moves to SAM - BarandBench",
+      "education": {
+        "school": "NLU Jodhpur",
+        "degree": "B.A. (Hons.), LL.B. (Trade Law Hons.), National Law University, Jodhpur (gold medal, highest CGPA)",
+        "year": "2015",
+        "further": "LL.M., New York University School of Law (2018)",
+        "source_url": "https://www.amsshardul.com/team/garima-shahani/"
+      }
     },
     {
       "id": 4153,
@@ -98321,7 +98066,13 @@
           }
         }
       ],
-      "snapshot": "Blackstone-backed Nexus shops for Kolkata mall Diamond Plaza; Khaitan, SAM advise"
+      "snapshot": "Blackstone-backed Nexus shops for Kolkata mall Diamond Plaza; Khaitan, SAM advise",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "B.A., LL.B. (Hons.), National University of Juridical Sciences, Kolkata",
+        "year": "2007",
+        "source_url": "https://khaitanco.com/people/gaurav-dasgupta"
+      }
     },
     {
       "id": 4259,
@@ -98487,7 +98238,13 @@
           }
         }
       ],
-      "snapshot": "Axis Finance secures ₹750 crore from Kedaara Capital; Cyril Amarchand Mangaldas ..."
+      "snapshot": "Axis Finance secures ₹750 crore from Kedaara Capital; Cyril Amarchand Mangaldas ...",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "B.A. LL.B., National Law School of India University, Bengaluru",
+        "year": "2005",
+        "source_url": "https://www.cyrilshroff.com/people/gaurav-gupte/"
+      }
     },
     {
       "id": 2648,
@@ -98762,7 +98519,13 @@
           }
         }
       ],
-      "snapshot": "Khaitan & Co advises Blackstone on ₹5,000 crore equity investment in IIFL Finance"
+      "snapshot": "Khaitan & Co advises Blackstone on ₹5,000 crore equity investment in IIFL Finance",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "B.A., LL.B. (Hons.), West Bengal National University of Juridical Sciences, Kolkata",
+        "year": "2014",
+        "source_url": "https://khaitanco.com/people/gaurav-malhotra"
+      }
     },
     {
       "id": 3549,
@@ -98979,15 +98742,43 @@
       "snapshot": "Trilegal, Khaitan & Co act on Varmora Granito ₹708 crore IPO"
     },
     {
-      "id": 1132,
-      "name": "Gauri Chabbra",
+      "id": 1848,
+      "name": "Gauri Chhabra",
       "firm": "Trilegal",
-      "role": "Partner (competition law)",
+      "role": "Partner",
       "role_bucket": "Partner",
-      "transaction_types": [],
-      "practice_areas": [],
+      "transaction_types": [
+        "Series B",
+        "Series E",
+        "acquisition",
+        "fundraise",
+        "investment",
+        "merger",
+        "stake acquisition"
+      ],
+      "practice_areas": [
+        "Mergers & Acquisitions",
+        "Private Equity & Venture Capital"
+      ],
       "clients": [
-        "Carlyle Group"
+        "Carlyle Group",
+        "Blackstone/EPL",
+        "Hornbill Capital",
+        "CA Sardo Investments/Carlyle (competition law)",
+        "Körber Group",
+        "Sona Comstar",
+        "Oxane Partners securing investment from TA Associates",
+        "iMerit and shareholders",
+        "Sarvam AI & Founders",
+        "Blackstone",
+        "CPPIB",
+        "SageOne",
+        "AXISCADES",
+        "Bodhi Tree Systems",
+        "EAAA India Alternatives",
+        "Motilal Oswal Group",
+        "Impact Fund Denmark investing",
+        "Blackstone-Backed ASK Investment Managers"
       ],
       "deals": [
         {
@@ -99006,89 +98797,7 @@
             "amount_inr": 88000000000,
             "approx": false
           }
-        }
-      ],
-      "snapshot": "CAM, Trilegal, SAM act on Bharti Airtel, Carlyle, Alpha Wave investing $1 billion in Airtel's Nxtra Data"
-    },
-    {
-      "id": 2072,
-      "name": "Gauri Chabbria",
-      "firm": "Trilegal",
-      "role": "Partner (competition law)",
-      "role_bucket": "Partner",
-      "transaction_types": [
-        "Series E",
-        "fundraise"
-      ],
-      "practice_areas": [
-        "Private Equity & Venture Capital"
-      ],
-      "clients": [
-        "Hornbill Capital"
-      ],
-      "deals": [
-        {
-          "headline": "KreditBee becomes Unicorn with $280 million Series E fundraise; Touchstone, Trilegal ...",
-          "client": "Hornbill Capital",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/kreditbee-becomes-unicorn-with-280-million-series-e-fundraise-touchstone-advises-investors",
-          "source": "Bar & Bench",
-          "published_at": "2026-04-15",
-          "types": [
-            "fundraise",
-            "Series E"
-          ],
-          "practice_areas": [
-            "Private Equity & Venture Capital"
-          ],
-          "value": {
-            "raw": "$280 million",
-            "currency": "USD",
-            "amount": 280000000,
-            "amount_inr": 24640000000,
-            "approx": false
-          }
-        }
-      ],
-      "snapshot": "KreditBee becomes Unicorn with $280 million Series E fundraise; Touchstone, Trilegal ..."
-    },
-    {
-      "id": 1848,
-      "name": "Gauri Chhabra",
-      "firm": "Trilegal",
-      "role": "Partner",
-      "role_bucket": "Partner",
-      "transaction_types": [
-        "Series B",
-        "acquisition",
-        "fundraise",
-        "investment",
-        "merger",
-        "stake acquisition"
-      ],
-      "practice_areas": [
-        "Mergers & Acquisitions",
-        "Private Equity & Venture Capital"
-      ],
-      "clients": [
-        "Blackstone/EPL",
-        "CA Sardo Investments/Carlyle (competition law)",
-        "Körber Group",
-        "Sona Comstar",
-        "Oxane Partners securing investment from TA Associates",
-        "iMerit and shareholders",
-        "Sarvam AI & Founders",
-        "Blackstone",
-        "CPPIB",
-        "SageOne",
-        "AXISCADES",
-        "Bodhi Tree Systems",
-        "EAAA India Alternatives",
-        "Motilal Oswal Group",
-        "Impact Fund Denmark investing",
-        "Blackstone-Backed ASK Investment Managers"
-      ],
-      "deals": [
+        },
         {
           "headline": "Khaitan & Co, Trilegal act on Blackstone-backed EPL - Indovida Packaging merger",
           "client": "Blackstone/EPL",
@@ -99112,6 +98821,28 @@
             "Mergers & Acquisitions"
           ],
           "value": null
+        },
+        {
+          "headline": "KreditBee becomes Unicorn with $280 million Series E fundraise; Touchstone, Trilegal ...",
+          "client": "Hornbill Capital",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/kreditbee-becomes-unicorn-with-280-million-series-e-fundraise-touchstone-advises-investors",
+          "source": "Bar & Bench",
+          "published_at": "2026-04-15",
+          "types": [
+            "fundraise",
+            "Series E"
+          ],
+          "practice_areas": [
+            "Private Equity & Venture Capital"
+          ],
+          "value": {
+            "raw": "$280 million",
+            "currency": "USD",
+            "amount": 280000000,
+            "amount_inr": 24640000000,
+            "approx": false
+          }
         },
         {
           "headline": "Trilegal advises Carlyle on ₹2,100 crore stake acquisition in Edelweiss's Nido Home Finance",
@@ -99392,7 +99123,14 @@
           "value": null
         }
       ],
-      "snapshot": "Khaitan & Co, Trilegal act on Blackstone-backed EPL - Indovida Packaging merger"
+      "snapshot": "CAM, Trilegal, SAM act on Bharti Airtel, Carlyle, Alpha Wave investing $1 billion in Airtel's Nxtra Data",
+      "education": {
+        "school": "Amity",
+        "degree": "Bachelors of Law, Amity Law School, New Delhi",
+        "year": "2005",
+        "further": "Masters of Law, New York University School of Law, 2007",
+        "source_url": "https://trilegal.com/people/gauri-chhabra/"
+      }
     },
     {
       "id": 4608,
@@ -99596,7 +99334,13 @@
           "value": null
         }
       ],
-      "snapshot": "Trilegal advised Patel Greentech on tender process for 700 MW solar project in Gujarat"
+      "snapshot": "Trilegal advised Patel Greentech on tender process for 700 MW solar project in Gujarat",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "LL.B., Symbiosis Law School, Pune",
+        "year": "2011",
+        "source_url": "https://trilegal.com/people/gautam-chabra/"
+      }
     },
     {
       "id": 568,
@@ -99845,7 +99589,13 @@
           }
         }
       ],
-      "snapshot": "Trilegal, AZB & Partners act on PMI Electro Mobility securing $310 million investment from KKR"
+      "snapshot": "Trilegal, AZB & Partners act on PMI Electro Mobility securing $310 million investment from KKR",
+      "education": {
+        "school": "Christ University",
+        "degree": "School of Law, Christ University, Bengaluru (degree not stated)",
+        "year": "2011",
+        "source_url": "https://trilegal.com/news-insights/trilegal-elects-five-counsels-to-partnership/"
+      }
     },
     {
       "id": 1204,
@@ -99965,7 +99715,12 @@
           }
         }
       ],
-      "snapshot": "Cyril Amarchand Mangaldas advises Kotak Mahindra Bank on acquisition of Private ..."
+      "snapshot": "Cyril Amarchand Mangaldas advises Kotak Mahindra Bank on acquisition of Private ...",
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "Law graduate, Government Law College, Mumbai (degree title not stated)",
+        "source_url": "https://www.barandbench.com/news/wadia-ghandy-banking-finance-partner-gautam-ganjawala-joins-azb-partners-in-mumbai"
+      }
     },
     {
       "id": 3285,
@@ -99990,7 +99745,13 @@
           "value": null
         }
       ],
-      "snapshot": "CMS INDUSLAW advises Prestige Group on securing residential project in Sector 109, Gurgaon"
+      "snapshot": "CMS INDUSLAW advises Prestige Group on securing residential project in Sector 109, Gurgaon",
+      "education": {
+        "school": "RGNUL Patiala",
+        "degree": "B.A. LL.B. (Hons.), Rajiv Gandhi National University of Law",
+        "year": "2013",
+        "source_url": "https://cms-induslaw.com/en/ind/people/gautam-kumar-bhargava"
+      }
     },
     {
       "id": 3232,
@@ -100292,7 +100053,14 @@
           "value": null
         }
       ],
-      "snapshot": "Trilegal advises JM Financial on ₹150 crore investment in NG Electro - Bar and Bench"
+      "snapshot": "Trilegal advises JM Financial on ₹150 crore investment in NG Electro - Bar and Bench",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "B.A. LL.B. (Hons.), National Law School of India University, Bangalore",
+        "year": "1999",
+        "further": "BCL, Queen's College, University of Oxford, 2003 (Chevening scholar)",
+        "source_url": "https://tta.in/?p=7883"
+      }
     },
     {
       "id": 2172,
@@ -100365,7 +100133,12 @@
           "value": null
         }
       ],
-      "snapshot": "Parinam Law Associates, Trilegal act on Home Credit's ₹967 crore acquisition of Varthana"
+      "snapshot": "Parinam Law Associates, Trilegal act on Home Credit's ₹967 crore acquisition of Varthana",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "Symbiosis University of Pune (degree not stated)",
+        "source_url": "https://trilegal.com/people/gautam-singh/"
+      }
     },
     {
       "id": 1787,
@@ -100417,7 +100190,13 @@
           "value": null
         }
       ],
-      "snapshot": "Capitaland sells ITPC Chennai to Mindspace, 360 One for ₹3000 crore - Bar and Bench"
+      "snapshot": "Capitaland sells ITPC Chennai to Mindspace, 360 One for ₹3000 crore - Bar and Bench",
+      "education": {
+        "school": "Christ University",
+        "degree": "B.A., LL.B. (Hons.), Christ University School of Law, Bangalore",
+        "year": "2015",
+        "source_url": "https://khaitanco.com/people/gautam-suseel"
+      }
     },
     {
       "id": 1867,
@@ -100727,7 +100506,13 @@
           }
         }
       ],
-      "snapshot": "Khaitan & Co, Trilegal, Hogan Lovells act on Milestone Gears ₹1,100 crore proposed IPO"
+      "snapshot": "Khaitan & Co, Trilegal, Hogan Lovells act on Milestone Gears ₹1,100 crore proposed IPO",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "B.A., LL.B. (Hons.), National Law School of India University",
+        "year": "2004",
+        "source_url": "https://khaitanco.com/people/gautham-srinivas"
+      }
     },
     {
       "id": 89,
@@ -100951,7 +100736,13 @@
           }
         }
       ],
-      "snapshot": "SAM, CAM, Latham act on Groww ₹6,632 crore IPO - Bar and Bench"
+      "snapshot": "SAM, CAM, Latham act on Groww ₹6,632 crore IPO - Bar and Bench",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "Graduated West Bengal National University of Juridical Sciences (degree title not stated)",
+        "year": "2014",
+        "source_url": "https://www.barandbench.com/news/corporate/gayathri-ramachandran-rejoins-cam-as-partner-in-capital-markets-practice"
+      }
     },
     {
       "id": 3027,
@@ -100994,7 +100785,14 @@
           }
         }
       ],
-      "snapshot": "TT&A, Paul Weiss, Avisen Legal act on Carrier acquiring 75F Inc."
+      "snapshot": "TT&A, Paul Weiss, Avisen Legal act on Carrier acquiring 75F Inc.",
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "Government Law College, Mumbai (degree not named)",
+        "year": "2014",
+        "further": "Bachelor of Civil Law (BCL), University of Oxford, 2015",
+        "source_url": "https://www.barandbench.com/amp/story/law-firms/corporate/tta-promotes-gayatri-chadha-and-rebha-dakshini-to-partnership"
+      }
     },
     {
       "id": 2149,
@@ -101118,7 +100916,13 @@
           }
         }
       ],
-      "snapshot": "Cyril Amarchand Mangaldas Advised Asian Infrastructure Investment Bank On Seven Separate Financings..."
+      "snapshot": "Cyril Amarchand Mangaldas Advised Asian Infrastructure Investment Bank On Seven Separate Financings...",
+      "education": {
+        "school": "NLIU Bhopal",
+        "degree": "B.A. LLB., National Law Institute University",
+        "year": "2014",
+        "source_url": "https://www.cyrilshroff.com/?p=15283"
+      }
     },
     {
       "id": 716,
@@ -101192,7 +100996,14 @@
           "value": null
         }
       ],
-      "snapshot": "CAM advises Hiranandani Financial Services on raising ₹800 crore from Vitruvian"
+      "snapshot": "CAM advises Hiranandani Financial Services on raising ₹800 crore from Vitruvian",
+      "education": {
+        "school": "Amity",
+        "degree": "B.A. LL.B., Amity Law School",
+        "year": "2006",
+        "further": "BCL, University of Oxford (2007)",
+        "source_url": "https://www.cyrilshroff.com/people/gazal-rawal/"
+      }
     },
     {
       "id": 1698,
@@ -101312,7 +101123,12 @@
           }
         }
       ],
-      "snapshot": "JSA, ELP act on TravelPlus ₹250 crore+ IPO filing - Bar and Bench"
+      "snapshot": "JSA, ELP act on TravelPlus ₹250 crore+ IPO filing - Bar and Bench",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "Law degree, NLSIU Bangalore (degree name not stated)",
+        "source_url": "https://www.barandbench.com/law-firms/corporate/luthra-partner-geeta-dhania-quits-to-join-elp"
+      }
     },
     {
       "id": 4014,
@@ -102011,7 +101827,14 @@
           }
         }
       ],
-      "snapshot": "CAM acts on Offer for Sale of Indian Railway FinCorp share by Ministry of Railways"
+      "snapshot": "CAM acts on Offer for Sale of Indian Railway FinCorp share by Ministry of Railways",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "B.A. LL.B. (Hons.), National Law School of India University, Bengaluru",
+        "year": "2003",
+        "further": "LL.M., Northwestern University Pritzker School of Law (2007)",
+        "source_url": "https://www.cyrilshroff.com/people/gokul-rajan/"
+      }
     },
     {
       "id": 3135,
@@ -102337,7 +102160,13 @@
           }
         }
       ],
-      "snapshot": "Khaitan, Shardul Amarchand Mangaldas act on Bajaj Electricals' ₹168 crore acquisition of ..."
+      "snapshot": "Khaitan, Shardul Amarchand Mangaldas act on Bajaj Electricals' ₹168 crore acquisition of ...",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "BBA LL.B., Symbiosis Law School",
+        "further": "LL.M. (Taxation), Harvard Law School",
+        "source_url": "https://www.amsshardul.com/wp-content/uploads/2026/11/Tax_Gouri-Puri.pdf"
+      }
     },
     {
       "id": 3513,
@@ -102602,7 +102431,13 @@
           "value": null
         }
       ],
-      "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI"
+      "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI",
+      "education": {
+        "school": "Yale (US)",
+        "degree": "JD, Yale Law School",
+        "year": "2002",
+        "source_url": "https://www.lw.com/en/people/grace-m-lee"
+      }
     },
     {
       "id": 2965,
@@ -102642,7 +102477,12 @@
           }
         }
       ],
-      "snapshot": "Trilegal, Sheppard act on $310 million acquisition of iMerit by EXL - Bar and Bench"
+      "snapshot": "Trilegal, Sheppard act on $310 million acquisition of iMerit by EXL - Bar and Bench",
+      "education": {
+        "school": "Western State (US)",
+        "degree": "J.D., Western State University College of Law",
+        "source_url": "https://www.sheppard.com/people/greg-berk"
+      }
     },
     {
       "id": 2937,
@@ -102676,7 +102516,13 @@
           "value": null
         }
       ],
-      "snapshot": "Trilegal, Latham & Watkins, Goodwin act on Oxane Partners securing investment from TA Associates"
+      "snapshot": "Trilegal, Latham & Watkins, Goodwin act on Oxane Partners securing investment from TA Associates",
+      "education": {
+        "school": "Canterbury (New Zealand)",
+        "degree": "Law Degree, University of Canterbury, New Zealand",
+        "year": "1998",
+        "source_url": "https://www.goodwinlaw.com/people/s/scott-gretchen"
+      }
     },
     {
       "id": 2814,
@@ -103175,7 +103021,14 @@
           "value": null
         }
       ],
-      "snapshot": "Dhir & Dhir Associates assists in Powertronix Engineering proposed IPO"
+      "snapshot": "Dhir & Dhir Associates assists in Powertronix Engineering proposed IPO",
+      "education": {
+        "school": "MJP Rohilkhand University",
+        "degree": "LLB, MJPR University, U.P.",
+        "year": "2007",
+        "further": "LLM, University of Warwick, 2008",
+        "source_url": "https://www.dhirassociates.com/personnel/guranpreet-singh-sarna/"
+      }
     },
     {
       "id": 4859,
@@ -103383,7 +103236,13 @@
           }
         }
       ],
-      "snapshot": "JSA assists Continuum Green Energy on securing ₹1,350 crore from Chubu Electric Power Co."
+      "snapshot": "JSA assists Continuum Green Energy on securing ₹1,350 crore from Chubu Electric Power Co.",
+      "education": {
+        "school": "Delhi University",
+        "degree": "Campus Law Centre, University of Delhi (degree type not stated)",
+        "year": "1999",
+        "source_url": "https://www.barandbench.com/news/corporate/gyanendra-mishra-joins-dentons-link-legal"
+      }
     },
     {
       "id": 4617,
@@ -103871,7 +103730,13 @@
           "value": null
         }
       ],
-      "snapshot": "Khaitan, Baker McKenzie, AZB, LKS, DMD act on Yonex acquiring 50% stake in distributor Sunrise Sports"
+      "snapshot": "Khaitan, Baker McKenzie, AZB, LKS, DMD act on Yonex acquiring 50% stake in distributor Sunrise Sports",
+      "education": {
+        "school": "Delhi University",
+        "degree": "Bachelor of Law, Campus Law Centre (CLC), Delhi University",
+        "year": "1995",
+        "source_url": "https://www.azbpartners.com/wp-content/uploads/2021/09/Hardeep-Sachdeva-2024.pdf"
+      }
     },
     {
       "id": 1677,
@@ -104079,7 +103944,13 @@
           "value": null
         }
       ],
-      "snapshot": "Khaitan & Co, JSA act on Arboreal ₹230 crore Series A fundraise"
+      "snapshot": "Khaitan & Co, JSA act on Arboreal ₹230 crore Series A fundraise",
+      "education": {
+        "school": "Bharati Vidyapeeth Pune",
+        "degree": "B.A. LL.B., Bharati Vidyapeeth University, Pune",
+        "year": "2012",
+        "source_url": "https://khaitanco.com/people/hardik-bhatia"
+      }
     },
     {
       "id": 2078,
@@ -104305,7 +104176,13 @@
           }
         }
       ],
-      "snapshot": "CAM advises Cerberus and IFC on ₹1,600 crore NCD subscription - Bar and Bench"
+      "snapshot": "CAM advises Cerberus and IFC on ₹1,600 crore NCD subscription - Bar and Bench",
+      "education": {
+        "school": "Jindal Global Law School",
+        "degree": "B.A. LL.B. (Hons.), Jindal Global Law School, O.P. Jindal Global University",
+        "year": "2017",
+        "source_url": "https://www.cyrilshroff.com/people/hariharan-kumar/"
+      }
     },
     {
       "id": 2522,
@@ -104646,38 +104523,6 @@
       "snapshot": "Khaitan & Co Advised Sumitomo Corporation On Acquisition Of 49% Equity Shareholding In Clean Solar Power..."
     },
     {
-      "id": 2846,
-      "name": "Harish S",
-      "firm": "Cyril Amarchand Mangaldas",
-      "role": "Partner",
-      "role_bucket": "Partner",
-      "transaction_types": [],
-      "practice_areas": [],
-      "clients": [
-        "Sattva Group and Colive"
-      ],
-      "deals": [
-        {
-          "headline": "Trilegal, CAM set up Bain Capital - Sattva Group $100 million co-living platform under 'Colive' brand",
-          "client": "Sattva Group and Colive",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/trilegal-cam-set-up-bain-capital-sattva-group-100-million-co-living-platform-under-colive-brand",
-          "source": "Bar & Bench",
-          "published_at": "2025-09-18",
-          "types": [],
-          "practice_areas": [],
-          "value": {
-            "raw": "$100 million",
-            "currency": "USD",
-            "amount": 100000000,
-            "amount_inr": 8800000000,
-            "approx": false
-          }
-        }
-      ],
-      "snapshot": "Trilegal, CAM set up Bain Capital - Sattva Group $100 million co-living platform under 'Colive' brand"
-    },
-    {
       "id": 2011,
       "name": "Harishankar Raghunath",
       "firm": "Khaitan & Co",
@@ -104837,7 +104682,14 @@
           "value": null
         }
       ],
-      "snapshot": "CAM, Trilegal, SAM act on Bharti Airtel, Carlyle, Alpha Wave investing $1 billion in Airtel's Nxtra Data"
+      "snapshot": "CAM, Trilegal, SAM act on Bharti Airtel, Carlyle, Alpha Wave investing $1 billion in Airtel's Nxtra Data",
+      "education": {
+        "school": "MD University Rohtak",
+        "degree": "LL.B., M.D. University",
+        "year": "2003",
+        "further": "LL.M., King's College London, 2005 (education list says Corporate and Commercial Law; narrative says Competition Law under Prof Richard Whish); PG Diploma in International Commercial and Construction Arbitration, Queen Mary College, 2006",
+        "source_url": "https://www.amsshardul.com/wp-content/uploads/2026/10/CL_Harman-Singh-Sandhu.pdf"
+      }
     },
     {
       "id": 4225,
@@ -105437,6 +105289,11 @@
         }
       ],
       "snapshot": "Trilegal, Resolution Law act on Prosus' $28 million stake acquisition in",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "National Law School of India University, Bangalore (degree not stated)",
+        "source_url": "https://trilegal.com/people/harsh-jain/"
+      },
       "same_name_elsewhere": [
         {
           "id": 619,
@@ -105537,7 +105394,13 @@
           "value": null
         }
       ],
-      "snapshot": "Aditya Birla acquires Sprng Energy from Shell for $1.8 billion; Khaitan & Co, Trilegal advise"
+      "snapshot": "Aditya Birla acquires Sprng Energy from Shell for $1.8 billion; Khaitan & Co, Trilegal advise",
+      "education": {
+        "school": "NALSAR Hyderabad",
+        "degree": "B.A., LL.B. (Hons.), NALSAR University of Law, Hyderabad",
+        "year": "2015 (2010-15)",
+        "source_url": "https://khaitanco.com/people/harsh-khemka"
+      }
     },
     {
       "id": 1044,
@@ -105738,7 +105601,13 @@
           "value": null
         }
       ],
-      "snapshot": "CAM, Latham, Trilegal, JSA, Khaitan act on Manipal Hospitals ₹8,000 crore proposed IPO"
+      "snapshot": "CAM, Latham, Trilegal, JSA, Khaitan act on Manipal Hospitals ₹8,000 crore proposed IPO",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "B.S.L. LL.B., Symbiosis Law School, Pune",
+        "year": "2007",
+        "source_url": "https://trilegal.com/people/harsh-maggon/"
+      }
     },
     {
       "id": 4182,
@@ -105936,7 +105805,13 @@
           }
         }
       ],
-      "snapshot": "Capitaland sells ITPC Chennai to Mindspace, 360 One for ₹3000 crore - Bar and Bench"
+      "snapshot": "Capitaland sells ITPC Chennai to Mindspace, 360 One for ₹3000 crore - Bar and Bench",
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "LL.B., Government Law College, Mumbai",
+        "year": "2009",
+        "source_url": "https://khaitanco.com/sites/default/files/upload-cv/Khaitan"
+      }
     },
     {
       "id": 4411,
@@ -106372,7 +106247,13 @@
           }
         }
       ],
-      "snapshot": "CAM advises JP Morgan on setting up of Asia's largest GCC in Mumbai - Bar and Bench"
+      "snapshot": "CAM advises JP Morgan on setting up of Asia's largest GCC in Mumbai - Bar and Bench",
+      "education": {
+        "school": "Bangalore Institute of Legal Studies",
+        "degree": "B.A. LL.B., Bangalore Institute of Legal Studies, Bengaluru",
+        "year": "2009",
+        "source_url": "https://www.cyrilshroff.com/people/harsha-sudhindra/"
+      }
     },
     {
       "id": 3493,
@@ -106761,6 +106642,12 @@
         }
       ],
       "snapshot": "CAM, TT&A assist in Juspay securing $50 million from Westbridge Capital",
+      "education": {
+        "school": "GNLU Gandhinagar",
+        "degree": "Gujarat National Law University, Gandhinagar (degree not named)",
+        "year": "2014",
+        "source_url": "https://www.barandbench.com/law-firms/corporate/talwar-thakore-associates-elevates-3-lawyers-to-partnership-announces-other-promotions"
+      },
       "same_name_elsewhere": [
         {
           "id": 3122,
@@ -106965,7 +106852,13 @@
           "value": null
         }
       ],
-      "snapshot": "JSA advises NIIF Infrastructure Finance on ₹1,200 crore refinancing of Vijayapura Tollway Project"
+      "snapshot": "JSA advises NIIF Infrastructure Finance on ₹1,200 crore refinancing of Vijayapura Tollway Project",
+      "education": {
+        "school": "NorthCap University Gurugram",
+        "degree": "B.B.A. LL.B. (Hons.), The NorthCap University, Gurugram (formerly ITM University, Gurgaon)",
+        "year": "2016",
+        "source_url": "https://jsalaw.com/wp-content/uploads/2024/07/Harshit-Dusad-JSA.pdf"
+      }
     },
     {
       "id": 4602,
@@ -108167,7 +108060,13 @@
           }
         }
       ],
-      "snapshot": "CAM, Khaitan, SAM act on Clean Max Enviro Energy IPO"
+      "snapshot": "CAM, Khaitan, SAM act on Clean Max Enviro Energy IPO",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "BBA LL.B., Symbiosis International University",
+        "year": "2004",
+        "source_url": "https://www.barandbench.com/law-firms/corporate/nda-private-equity-head-harshita-srivastava-joins-sam-as-partner-in-general-corporate-practice"
+      }
     },
     {
       "id": 1974,
@@ -108537,7 +108436,12 @@
           "value": null
         }
       ],
-      "snapshot": "DSK Legal, Cyril Amarchand Mangaldas act on TiL investing $1 billion in Adani Vizhinjam Port"
+      "snapshot": "DSK Legal, Cyril Amarchand Mangaldas act on TiL investing $1 billion in Adani Vizhinjam Port",
+      "education": {
+        "school": "Delhi University",
+        "degree": "LL.B., Faculty of Law, Delhi University",
+        "source_url": "https://dsklegal.com/team/harvinder-singh/"
+      }
     },
     {
       "id": 806,
@@ -108708,7 +108612,13 @@
           }
         }
       ],
-      "snapshot": "JSA, White & Case act on GTCR acquiring Zentiva for ₹36,600 crore"
+      "snapshot": "JSA, White & Case act on GTCR acquiring Zentiva for ₹36,600 crore",
+      "education": {
+        "school": "The College of Law (UK)",
+        "degree": "CPE (law conversion), College of Law",
+        "further": "LPC, College of Law",
+        "source_url": "https://www.whitecase.com/people/helen-croke"
+      }
     },
     {
       "id": 3603,
@@ -108794,7 +108704,13 @@
           "value": null
         }
       ],
-      "snapshot": "AMM Law Offices, DSK Legal act on Trefoil ₹300 crore fundraise"
+      "snapshot": "AMM Law Offices, DSK Legal act on Trefoil ₹300 crore fundraise",
+      "education": {
+        "school": "NLU Odisha",
+        "degree": "B.B.A. LL.B., National Law University Odisha",
+        "year": "2014",
+        "source_url": "https://dsklegal.com/team/hema-priyadarshini-patnaik/"
+      }
     },
     {
       "id": 2108,
@@ -109018,7 +108934,14 @@
           }
         }
       ],
-      "snapshot": "CAM, AZB act on Warburg Pincus acquiring stake in Fleur Hotels - Bar and Bench"
+      "snapshot": "CAM, AZB act on Warburg Pincus acquiring stake in Fleur Hotels - Bar and Bench",
+      "education": {
+        "school": "GNLU Gandhinagar",
+        "degree": "BA LLB (Hons.), Gujarat National Law University, Gandhinagar",
+        "year": "2010",
+        "further": "LL.M. (Law, Science and Technology), Stanford Law School (2017)",
+        "source_url": "https://www.azbpartners.com/wp-content/uploads/2021/09/Hemangini-Dadwal-2024-2.pdf"
+      }
     },
     {
       "id": 1795,
@@ -109344,7 +109267,13 @@
           "value": null
         }
       ],
-      "snapshot": "Khaitan & Co advises Reliance on exclusive India partnership with Fabletics"
+      "snapshot": "Khaitan & Co advises Reliance on exclusive India partnership with Fabletics",
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "B.L.S., LL.B., Government Law College, Mumbai",
+        "year": "2009",
+        "source_url": "https://khaitanco.com/people/hetal-thakkar"
+      }
     },
     {
       "id": 4379,
@@ -109452,7 +109381,7 @@
     },
     {
       "id": 3656,
-      "name": "Himani Singh",
+      "name": "Himani Singh Sood",
       "firm": "HSA Advocates",
       "role": "Partner",
       "role_bucket": "Partner",
@@ -109582,7 +109511,13 @@
           "value": null
         }
       ],
-      "snapshot": "CAM, AZB act on Warburg Pincus acquiring stake in Fleur Hotels - Bar and Bench"
+      "snapshot": "CAM, AZB act on Warburg Pincus acquiring stake in Fleur Hotels - Bar and Bench",
+      "education": {
+        "school": "ILS Pune",
+        "degree": "BSL LLB, ILS Law College, Pune",
+        "year": "2006",
+        "source_url": "https://www.azbpartners.com/wp-content/uploads/2024/02/Himanshoo-Tembe10480528.1.pdf"
+      }
     },
     {
       "id": 738,
@@ -110110,7 +110045,12 @@
           "value": null
         }
       ],
-      "snapshot": "CMS INDUSLAW advises Shriram Pistons on €159 million acquisition of three companies ..."
+      "snapshot": "CMS INDUSLAW advises Shriram Pistons on €159 million acquisition of three companies ...",
+      "education": {
+        "school": "NLIU Bhopal",
+        "degree": "B.A., LL.B. (Hons.), National Law Institute University (NLIU), Bhopal",
+        "source_url": "https://khaitanco.com/people/hirak-mukhopadhyay"
+      }
     },
     {
       "id": 1526,
@@ -110328,7 +110268,13 @@
           "value": null
         }
       ],
-      "snapshot": "Vidhigya Associates advises Modi family on additional stake acquisition and open offer for The South India..."
+      "snapshot": "Vidhigya Associates advises Modi family on additional stake acquisition and open offer for The South India...",
+      "education": {
+        "school": "Nirma University",
+        "degree": "Nirma University, Ahmedabad (degree not stated)",
+        "year": "2014",
+        "source_url": "https://www.barandbench.com/news/corporate/hitesh-agrawal-joins-vidhigya-associates-as-partner-to-lead-ma-general-corporate-practice"
+      }
     },
     {
       "id": 1101,
@@ -111084,7 +111030,13 @@
           }
         }
       ],
-      "snapshot": "AZB & Partners Advised Aegis Logistics On INR 3,500 Crore QIP"
+      "snapshot": "AZB & Partners Advised Aegis Logistics On INR 3,500 Crore QIP",
+      "education": {
+        "school": "Mumbai University (college not named)",
+        "degree": "Bachelor of Laws, University of Mumbai (Legally India: KC Law College)",
+        "year": "2002",
+        "source_url": "https://www.azbpartners.com/wp-content/uploads/2021/08/Hufriz-Wadia-2024-1.pdf"
+      }
     },
     {
       "id": 2216,
@@ -111150,7 +111102,13 @@
           "value": null
         }
       ],
-      "snapshot": "JSA, A&G, Gibson Dunn, AZB, Simpson Thacher, Latham, CAM act on SingTel - KKR billion ..."
+      "snapshot": "JSA, A&G, Gibson Dunn, AZB, Simpson Thacher, Latham, CAM act on SingTel - KKR billion ...",
+      "education": {
+        "school": "Fordham (US)",
+        "degree": "J.D., Fordham University School of Law (magna cum laude, Order of the Coif)",
+        "year": "2005",
+        "source_url": "https://www.stblaw.com/our-team/partners/ian-c-ho"
+      }
     },
     {
       "id": 3266,
@@ -111326,7 +111284,12 @@
           "value": null
         }
       ],
-      "snapshot": "Linklaters advises ReNew on the recommended offer by a consortium led by CPP Investments"
+      "snapshot": "Linklaters advises ReNew on the recommended offer by a consortium led by CPP Investments",
+      "education": {
+        "school": "Fordham (US)",
+        "degree": "Juris Doctor, Fordham University School of Law",
+        "source_url": "https://www.legal500.com/firms/2086-linklaters-llp/r-england/lawyers/5835312-igor-rogovoy"
+      }
     },
     {
       "id": 841,
@@ -111426,7 +111389,13 @@
           "value": null
         }
       ],
-      "snapshot": "Clifford Chance Advised Lenders On The Financing Of 2.6GW Taweelah C Power Plant In Abu Dhabi"
+      "snapshot": "Clifford Chance Advised Lenders On The Financing Of 2.6GW Taweelah C Power Plant In Abu Dhabi",
+      "education": {
+        "school": "Oxford (UK)",
+        "degree": "BA Jurisprudence, St Edmund Hall, University of Oxford",
+        "year": "2007",
+        "source_url": "https://cliffordchance.com/people_and_places/people/partners/ae/inaamul-laher.html"
+      }
     },
     {
       "id": 1760,
@@ -111686,7 +111655,13 @@
           "value": null
         }
       ],
-      "snapshot": "CAM advises QBE Holdings on acquiring Raheja QBE General Insurance Company"
+      "snapshot": "CAM advises QBE Holdings on acquiring Raheja QBE General Insurance Company",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "B.A. LL.B., National University of Juridical Sciences (NUJS), Kolkata",
+        "year": "2005",
+        "source_url": "https://www.cyrilshroff.com/people/indranath-bishnu/"
+      }
     },
     {
       "id": 4213,
@@ -111805,7 +111780,14 @@
           }
         }
       ],
-      "snapshot": "Uría Menéndez, CAM, Pérez-Llorca, Weil, Khaitan act on €600 million acquisition of Ayesa ..."
+      "snapshot": "Uría Menéndez, CAM, Pérez-Llorca, Weil, Khaitan act on €600 million acquisition of Ayesa ...",
+      "education": {
+        "school": "Pompeu Fabra (Spain)",
+        "degree": "Law Degree, Universitat Pompeu Fabra",
+        "year": "1999",
+        "further": "Postgraduate Degree in International Business Law, ESADE, Barcelona, 2000",
+        "source_url": "https://www.uria.com/en/abogados/ipa-ingrid-pi-i-amoros"
+      }
     },
     {
       "id": 1942,
@@ -112247,7 +112229,13 @@
           }
         }
       ],
-      "snapshot": "AZB, CAM, Latham act on TCS securing ₹9,000 crore investment from TPG for AI data ..."
+      "snapshot": "AZB, CAM, Latham act on TCS securing ₹9,000 crore investment from TPG for AI data ...",
+      "education": {
+        "school": "LSE (UK)",
+        "degree": "LL.B., London School of Economics and Political Science",
+        "further": "J.D., Columbia Law School (Harlan Fiske Stone Scholar)",
+        "source_url": "https://www.cyrilshroff.com/wp-content/uploads/2025/06/CAM-Annoucement-Iqbal-Khan.pdf"
+      }
     },
     {
       "id": 3571,
@@ -112474,7 +112462,13 @@
           }
         }
       ],
-      "snapshot": "Uría Menéndez, CAM, Pérez-Llorca, Weil, Khaitan act on €600 million acquisition of Ayesa ..."
+      "snapshot": "Uría Menéndez, CAM, Pérez-Llorca, Weil, Khaitan act on €600 million acquisition of Ayesa ...",
+      "education": {
+        "school": "Carlos III Madrid (Spain)",
+        "degree": "Degree in Law, Universidad Carlos III de Madrid",
+        "year": "2009",
+        "source_url": "https://www.perezllorca.com/en/print-pdf/11987"
+      }
     },
     {
       "id": 3086,
@@ -112514,7 +112508,13 @@
           }
         }
       ],
-      "snapshot": "Uría Menéndez, CAM, Pérez-Llorca, Weil, Khaitan act on €600 million acquisition of Ayesa ..."
+      "snapshot": "Uría Menéndez, CAM, Pérez-Llorca, Weil, Khaitan act on €600 million acquisition of Ayesa ...",
+      "education": {
+        "school": "Carlos III Madrid (Spain)",
+        "degree": "Degree in Law, Universidad Carlos III, Madrid",
+        "year": "2007",
+        "source_url": "https://www.perezllorca.com/en/lawyer/isabel-villa/"
+      }
     },
     {
       "id": 2980,
@@ -113158,7 +113158,13 @@
           }
         }
       ],
-      "snapshot": "Khaitan, CAM guide Saregama India's ₹325 crore investment in Sanjay Leela Bhansali's studio"
+      "snapshot": "Khaitan, CAM guide Saregama India's ₹325 crore investment in Sanjay Leela Bhansali's studio",
+      "education": {
+        "school": "ILS Pune",
+        "degree": "ILS Law College, University of Pune (degree not named)",
+        "year": "2014",
+        "source_url": "https://khaitanco.com/people/ishan-johri"
+      }
     },
     {
       "id": 1805,
@@ -113260,6 +113266,13 @@
         }
       ],
       "snapshot": "Khaitan, Latham, SAM, Linklaters act on Persistent Systems ₹4,264 crore QIP",
+      "education": {
+        "school": "NALSAR Hyderabad",
+        "degree": "NALSAR University of Law, Hyderabad (degree not named)",
+        "year": "2016",
+        "further": "LL.M. (Securities Law), New York University School of Law, 2020",
+        "source_url": "https://www.barandbench.com/law-firms/corporate/shardul-amarchand-mangaldas-appoints-ishan-seth-as-partner-in-capital-markets-practice"
+      },
       "same_name_elsewhere": [
         {
           "id": 1024,
@@ -114243,7 +114256,13 @@
           }
         }
       ],
-      "snapshot": "CAM, S&R, SAM, Sidley Austin act on ICICI Prudential AMC ₹10602 crore IPO"
+      "snapshot": "CAM, S&R, SAM, Sidley Austin act on ICICI Prudential AMC ₹10602 crore IPO",
+      "education": {
+        "school": "Delhi University",
+        "degree": "LL.B., Campus Law Centre, Faculty of Law, Delhi University",
+        "year": "2012",
+        "source_url": "https://www.cyrilshroff.com/people/ishita-khandelwal/"
+      }
     },
     {
       "id": 3967,
@@ -114901,7 +114920,13 @@
           }
         }
       ],
-      "snapshot": "Anagram Partners, River Law act on Investcorp's ₹500 crore acquisition of 20Cube"
+      "snapshot": "Anagram Partners, River Law act on Investcorp's ₹500 crore acquisition of 20Cube",
+      "education": {
+        "school": "Christ University",
+        "degree": "Christ University, Bengaluru (degree not named)",
+        "year": "2016",
+        "source_url": "https://www.barandbench.com/law-firms/corporate/river-law-promotes-jacob-george-to-partnership"
+      }
     },
     {
       "id": 299,
@@ -115759,7 +115784,13 @@
           }
         }
       ],
-      "snapshot": "CAM advises JP Morgan on setting up of Asia's largest GCC in Mumbai - Bar and Bench"
+      "snapshot": "CAM advises JP Morgan on setting up of Asia's largest GCC in Mumbai - Bar and Bench",
+      "education": {
+        "school": "NALSAR Hyderabad",
+        "degree": "NALSAR, Hyderabad (degree type not stated)",
+        "year": "2016",
+        "source_url": "https://www.cyrilshroff.com/wp-content/uploads/2025/04/CAM-Announcement-Partner-Promotions-2025-2.pdf"
+      }
     },
     {
       "id": 4489,
@@ -115782,7 +115813,14 @@
           "value": null
         }
       ],
-      "snapshot": "US Universities to establish physical campuses in India; Trilegal advises"
+      "snapshot": "US Universities to establish physical campuses in India; Trilegal advises",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "B.A. LL.B. (Hons.), W.B. National University of Juridical Sciences, Kolkata",
+        "year": "2013",
+        "further": "LL.M. (Law and Technology), University of California Berkeley School of Law, 2016",
+        "source_url": "https://trilegal.com/people/jaideep-reddy/"
+      }
     },
     {
       "id": 3210,
@@ -115816,7 +115854,12 @@
           "value": null
         }
       ],
-      "snapshot": "Argus Partners advises MakeMyTrip on acquisition of majority stake in Quick Ride"
+      "snapshot": "Argus Partners advises MakeMyTrip on acquisition of majority stake in Quick Ride",
+      "education": {
+        "school": "GNLU Gandhinagar",
+        "degree": "Graduated from GNLU, Gandhinagar (degree title not stated)",
+        "source_url": "https://www.argus-p.com/our-people/our-partners/jaidrath-zaveri/"
+      }
     },
     {
       "id": 1759,
@@ -115941,7 +115984,13 @@
           "value": null
         }
       ],
-      "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI"
+      "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI",
+      "education": {
+        "school": "Berkeley (US)",
+        "degree": "JD, University of California, Berkeley, School of Law",
+        "year": "2004",
+        "source_url": "https://www.lw.com/en/people/james-metz"
+      }
     },
     {
       "id": 2939,
@@ -116279,7 +116328,12 @@
           "value": null
         }
       ],
-      "snapshot": "Cyril Amarchand Mangaldas, Linklaters advise Adani Ports on acquisition of Evos"
+      "snapshot": "Cyril Amarchand Mangaldas, Linklaters advise Adani Ports on acquisition of Evos",
+      "education": {
+        "school": "Rotterdam (Netherlands)",
+        "degree": "Civil law, University of Rotterdam (degree not named)",
+        "source_url": "https://www.linklaters.com/en/find-a-lawyer/jan-willem-de-boer"
+      }
     },
     {
       "id": 303,
@@ -116313,7 +116367,14 @@
           "value": null
         }
       ],
-      "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI"
+      "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI",
+      "education": {
+        "school": "Hamburg (Germany)",
+        "degree": "First German State Exam, University of Hamburg",
+        "year": "2002",
+        "further": "LLM, University of Miami School of Law (2004); Dr. jur., University of Hamburg (2007); Second German State Exam, Higher Regional Court Hamburg (2007)",
+        "source_url": "https://www.lw.com/en/people/jana-dammann"
+      }
     },
     {
       "id": 2666,
@@ -116501,7 +116562,13 @@
           }
         }
       ],
-      "snapshot": "Accelerating India's AI Adoption: SAM, Hogan Lovells, Cooley act on $100 million Reliance–Meta JV"
+      "snapshot": "Accelerating India's AI Adoption: SAM, Hogan Lovells, Cooley act on $100 million Reliance–Meta JV",
+      "education": {
+        "school": "McGill (Canada)",
+        "degree": "LL.B., McGill University, with distinction",
+        "year": "1997",
+        "source_url": "https://hlc.com/en/professionals/ross-jane"
+      }
     },
     {
       "id": 3320,
@@ -116864,7 +116931,13 @@
           }
         }
       ],
-      "snapshot": "CAM, Latham, Trilegal, JSA, Khaitan act on Manipal Hospitals ₹8,000 crore proposed IPO"
+      "snapshot": "CAM, Latham, Trilegal, JSA, Khaitan act on Manipal Hospitals ₹8,000 crore proposed IPO",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "B.A. LL.B. (Hons.), National Law School of India University, Bengaluru",
+        "year": "2013",
+        "source_url": "https://www.cyrilshroff.com/people/janhavi-manohar/"
+      }
     },
     {
       "id": 388,
@@ -117000,7 +117073,13 @@
           }
         }
       ],
-      "snapshot": "AZB, JSA act on Canara Robeco ~₹1,326 crore IPO"
+      "snapshot": "AZB, JSA act on Canara Robeco ~₹1,326 crore IPO",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "B.B.A. LL.B., Symbiosis International University",
+        "year": "2012",
+        "source_url": "https://www.azbpartners.com/wp-content/uploads/2024/10/Janhavi-Seksaria-2024.pdf"
+      }
     },
     {
       "id": 1093,
@@ -117246,7 +117325,12 @@
           }
         }
       ],
-      "snapshot": "Trilegal advises Apollo on subscribing to $500 million notes issued by an Adani Energy ..."
+      "snapshot": "Trilegal advises Apollo on subscribing to $500 million notes issued by an Adani Energy ...",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "B.A. LLB, National Law School of India University, Bangalore",
+        "source_url": "https://trilegal.com/people/janmali-manikala/"
+      }
     },
     {
       "id": 3405,
@@ -117495,7 +117579,13 @@
           "value": null
         }
       ],
-      "snapshot": "Anagram, SAM, Trilegal, AZB act on Mensa Group reverse merger to India"
+      "snapshot": "Anagram, SAM, Trilegal, AZB act on Mensa Group reverse merger to India",
+      "education": {
+        "school": "Mumbai University (college not named)",
+        "degree": "Bachelor of Law, Mumbai University",
+        "year": "2005",
+        "source_url": "https://www.azbpartners.com/wp-content/uploads/2021/08/Jasmin-Karkhanis-4.pdf"
+      }
     },
     {
       "id": 70,
@@ -117990,7 +118080,14 @@
           "value": null
         }
       ],
-      "snapshot": "CAM, AZB act on Warburg Pincus acquiring stake in Fleur Hotels - Bar and Bench"
+      "snapshot": "CAM, AZB act on Warburg Pincus acquiring stake in Fleur Hotels - Bar and Bench",
+      "education": {
+        "school": "Amity",
+        "degree": "B.A. LL.B. (Hons), Amity Law School, GGSIP University, Delhi",
+        "year": "2011",
+        "further": "Masters in Business Laws, NLSIU Bangalore (2015); P.G. Diploma (Corporate Laws & Management), Indian Law Institute, New Delhi (2011)",
+        "source_url": "https://www.azbpartners.com/wp-content/uploads/2021/09/Jatinder-Singh-Saluja-2024.pdf"
+      }
     },
     {
       "id": 3085,
@@ -118235,7 +118332,13 @@
           "value": null
         }
       ],
-      "snapshot": "CAM, Khaitan, SAM act on Clean Max Enviro Energy IPO"
+      "snapshot": "CAM, Khaitan, SAM act on Clean Max Enviro Energy IPO",
+      "education": {
+        "school": "Mumbai University (college not named)",
+        "degree": "LL.B., Mumbai University",
+        "further": "Solicitor qualification, Bombay Incorporated Law Society",
+        "source_url": "https://www.amsshardul.com/wp-content/uploads/2026/11/GC_Jay-Gandhi.pdf"
+      }
     },
     {
       "id": 646,
@@ -118331,7 +118434,13 @@
           }
         }
       ],
-      "snapshot": "CAM advises Adani on ₹1,342 crore acquisition of D P Jain TOT Toll Roads"
+      "snapshot": "CAM advises Adani on ₹1,342 crore acquisition of D P Jain TOT Toll Roads",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "B.A. LL.B. (Hons.), NUJS, Kolkata",
+        "year": "2006",
+        "source_url": "https://www.cyrilshroff.com/people/jay-parikh/"
+      }
     },
     {
       "id": 3512,
@@ -119105,7 +119214,12 @@
           }
         }
       ],
-      "snapshot": "Fox Mandal & Associates advises on Brigade Enterprises’ entry into Coimbatore"
+      "snapshot": "Fox Mandal & Associates advises on Brigade Enterprises’ entry into Coimbatore",
+      "education": {
+        "school": "Madras/TN Dr Ambedkar Law University",
+        "degree": "B.A. (Law) and B.L., University of Madras",
+        "source_url": "https://foxmandal.in/ourexpert/jayaprakash-padmanaban/"
+      }
     },
     {
       "id": 3531,
@@ -119224,7 +119338,13 @@
           "value": null
         }
       ],
-      "snapshot": "TT&A, Paul Weiss, Avisen Legal act on Carrier acquiring 75F Inc."
+      "snapshot": "TT&A, Paul Weiss, Avisen Legal act on Carrier acquiring 75F Inc.",
+      "education": {
+        "school": "Harvard (US)",
+        "degree": "J.D., Harvard Law School (cum laude)",
+        "year": "1992",
+        "source_url": "https://paulweiss.com/professionals/partners-and-counsel/jean-m-mcloughlin"
+      }
     },
     {
       "id": 281,
@@ -119258,7 +119378,13 @@
           "value": null
         }
       ],
-      "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI"
+      "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI",
+      "education": {
+        "school": "Washington (US)",
+        "degree": "J.D., University of Washington School of Law (With Honors; Order of the Coif)",
+        "year": "2004",
+        "source_url": "https://www.wsgr.com/en/people/jeana-s-kim.html"
+      }
     },
     {
       "id": 138,
@@ -119631,7 +119757,13 @@
           }
         }
       ],
-      "snapshot": "White & Case, AZB, Sullivan, Cyril Amarchand Mangaldas act on Sun Pharma's $11.75 ..."
+      "snapshot": "White & Case, AZB, Sullivan, Cyril Amarchand Mangaldas act on Sun Pharma's $11.75 ...",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "NUJS Kolkata (degree not stated)",
+        "year": "2013",
+        "source_url": "https://www.barandbench.com/news/corporate/azb-partners-elevates-3-lawyers-to-partnership-across-practices"
+      }
     },
     {
       "id": 1636,
@@ -119698,7 +119830,13 @@
           "value": null
         }
       ],
-      "snapshot": "JSA, A&G, Gibson Dunn, AZB, Simpson Thacher, Latham, CAM act on SingTel - KKR billion ..."
+      "snapshot": "JSA, A&G, Gibson Dunn, AZB, Simpson Thacher, Latham, CAM act on SingTel - KKR billion ...",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "NUJS Kolkata (degree not stated)",
+        "year": "2008",
+        "source_url": "https://www.barandbench.com/news/corporate/jeeta-nayak-rejoins-cyril-amarchand-mangaldas-as-partner-in-corporate-practice"
+      }
     },
     {
       "id": 3368,
@@ -119997,7 +120135,13 @@
           }
         }
       ],
-      "snapshot": "Trilegal, Sheppard act on $310 million acquisition of iMerit by EXL - Bar and Bench"
+      "snapshot": "Trilegal, Sheppard act on $310 million acquisition of iMerit by EXL - Bar and Bench",
+      "education": {
+        "school": "Vanderbilt (US)",
+        "degree": "J.D., Vanderbilt University",
+        "year": "1989",
+        "source_url": "https://www.sheppard.com/people/jennifer-redmond"
+      }
     },
     {
       "id": 2372,
@@ -120103,7 +120247,13 @@
           "value": null
         }
       ],
-      "snapshot": "Cyril Amarchand Mangaldas, Linklaters advise Adani Ports on acquisition of Evos"
+      "snapshot": "Cyril Amarchand Mangaldas, Linklaters advise Adani Ports on acquisition of Evos",
+      "education": {
+        "school": "Amsterdam (Netherlands)",
+        "degree": "Master's degree in tax law, University of Amsterdam",
+        "further": "Studied at NYU (degree not stated)",
+        "source_url": "https://stibbe.com/people/jeroen-smits"
+      }
     },
     {
       "id": 1379,
@@ -120176,7 +120326,13 @@
           }
         }
       ],
-      "snapshot": "Khaitan & Co Advised Shree Naman Developers On Acquisition Of Gstaad Hotels And Neo Capricorn Plaza"
+      "snapshot": "Khaitan & Co Advised Shree Naman Developers On Acquisition Of Gstaad Hotels And Neo Capricorn Plaza",
+      "education": {
+        "school": "Pravin Gandhi College of Law Mumbai",
+        "degree": "B.L.S. LL.B., Pravin Gandhi College of Law, Mumbai",
+        "year": "2013",
+        "source_url": "https://www.khaitanco.com/people/jessica-gandhi"
+      }
     },
     {
       "id": 1775,
@@ -120208,7 +120364,13 @@
           }
         }
       ],
-      "snapshot": "JSA, White & Case act on GTCR acquiring Zentiva for ₹36,600 crore"
+      "snapshot": "JSA, White & Case act on GTCR acquiring Zentiva for ₹36,600 crore",
+      "education": {
+        "school": "Oxford (UK)",
+        "degree": "Merton College, University of Oxford (degree not named)",
+        "further": "Harvard Law School (degree not named)",
+        "source_url": "https://www.whitecase.com/people/jessica-kemp"
+      }
     },
     {
       "id": 1508,
@@ -120808,7 +120970,13 @@
           }
         }
       ],
-      "snapshot": "Advent International set to invest ~₹2,750 crore in Aditya Birla Housing Finance; CAM, AZB advise"
+      "snapshot": "Advent International set to invest ~₹2,750 crore in Aditya Birla Housing Finance; CAM, AZB advise",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "NLSIU Bangalore (degree not stated)",
+        "year": "2009",
+        "source_url": "https://www.barandbench.com/news/corporate/icici-banks-jian-johnson-quits-to-join-cyril-amarchand-mangaldas-as-partner-in-the-finance-practice"
+      }
     },
     {
       "id": 2457,
@@ -120874,7 +121042,13 @@
           "value": null
         }
       ],
-      "snapshot": "JSA, A&G, Gibson Dunn, AZB, Simpson Thacher, Latham, CAM act on SingTel - KKR billion ..."
+      "snapshot": "JSA, A&G, Gibson Dunn, AZB, Simpson Thacher, Latham, CAM act on SingTel - KKR billion ...",
+      "education": {
+        "school": "Melbourne (Australia)",
+        "degree": "LL.B. (Hons), University of Melbourne",
+        "year": "2011",
+        "source_url": "https://www.stblaw.com/our-team/partners/jiaying-zhang"
+      }
     },
     {
       "id": 3120,
@@ -120976,7 +121150,13 @@
           "value": null
         }
       ],
-      "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI"
+      "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI",
+      "education": {
+        "school": "Texas (US)",
+        "degree": "JD, University of Texas School of Law",
+        "year": "1999",
+        "source_url": "https://www.lw.com/en/people/jim-morrone"
+      }
     },
     {
       "id": 1920,
@@ -121187,7 +121367,13 @@
           "value": null
         }
       ],
-      "snapshot": "Cyril Amarchand Mangaldas acts on Ambuja Cements – Orient Cement merger"
+      "snapshot": "Cyril Amarchand Mangaldas acts on Ambuja Cements – Orient Cement merger",
+      "education": {
+        "school": "Pravin Gandhi College of Law Mumbai",
+        "degree": "B.A. LL.B., Usha Pravin Gandhi College of Law, Mumbai",
+        "year": "2010",
+        "source_url": "https://www.cyrilshroff.com/people/jinal-mehta/"
+      }
     },
     {
       "id": 2563,
@@ -121715,7 +121901,12 @@
           "value": null
         }
       ],
-      "snapshot": "Trilegal advises Carlyle on ₹2,100 crore stake acquisition in Edelweiss's Nido Home Finance"
+      "snapshot": "Trilegal advises Carlyle on ₹2,100 crore stake acquisition in Edelweiss's Nido Home Finance",
+      "education": {
+        "school": "NLU Delhi",
+        "degree": "B.A. LL.B. (Hons.), National Law University, Delhi",
+        "source_url": "https://trilegal.com/people/jishnu-sanyal/"
+      }
     },
     {
       "id": 2556,
@@ -121868,7 +122059,14 @@
           }
         }
       ],
-      "snapshot": "CAM, S&R, Hogan Lovells act on Sudeep Pharma ₹895 crore IPO - BarandBench"
+      "snapshot": "CAM, S&R, Hogan Lovells act on Sudeep Pharma ₹895 crore IPO - BarandBench",
+      "education": {
+        "school": "NALSAR Hyderabad",
+        "degree": "B.A., LL.B. (Hons.), NALSAR University of Law, Hyderabad",
+        "year": "2005",
+        "further": "LL.M., New York University School of Law, 2011",
+        "source_url": "https://www.snrlaw.in/Jitesh-Shahani/"
+      }
     },
     {
       "id": 582,
@@ -122202,7 +122400,13 @@
           }
         }
       ],
-      "snapshot": "Accelerating India's AI Adoption: SAM, Hogan Lovells, Cooley act on $100 million Reliance–Meta JV"
+      "snapshot": "Accelerating India's AI Adoption: SAM, Hogan Lovells, Cooley act on $100 million Reliance–Meta JV",
+      "education": {
+        "school": "Chicago (US)",
+        "degree": "J.D. with honors, The University of Chicago Law School",
+        "year": "1996",
+        "source_url": "https://www.legal500.com/firms/2116-hogan-lovells-cadwalader/c-united-states/lawyers/593271-john-brockland"
+      }
     },
     {
       "id": 3041,
@@ -122228,7 +122432,13 @@
           "value": null
         }
       ],
-      "snapshot": "TT&A, Paul Weiss, Avisen Legal act on Carrier acquiring 75F Inc."
+      "snapshot": "TT&A, Paul Weiss, Avisen Legal act on Carrier acquiring 75F Inc.",
+      "education": {
+        "school": "Harvard (US)",
+        "degree": "J.D., Harvard Law School",
+        "year": "1999",
+        "source_url": "https://www.paulweiss.com/professionals/partners-and-counsel/john-p-carlin"
+      }
     },
     {
       "id": 4570,
@@ -122261,7 +122471,14 @@
           "value": null
         }
       ],
-      "snapshot": "AZB & Partners Advised L Catterton On Strategic Investment In Glance"
+      "snapshot": "AZB & Partners Advised L Catterton On Strategic Investment In Glance",
+      "education": {
+        "school": "HNLU Raipur",
+        "degree": "B.A. LL.B. (Hons.), HNLU Raipur",
+        "year": "2011",
+        "further": "LL.M., Harvard Law School, 2017",
+        "source_url": "https://azbpartners.com/wp-content/uploads/2021/10/Brief-Profile-John-Raghav.pdf"
+      }
     },
     {
       "id": 1074,
@@ -122327,7 +122544,14 @@
           }
         }
       ],
-      "snapshot": "TT&A, Trilegal, Gibson Dunn act on Neysa securing $1 billion+ funding from"
+      "snapshot": "TT&A, Trilegal, Gibson Dunn act on Neysa securing $1 billion+ funding from",
+      "education": {
+        "school": "Oxford Brookes (UK)",
+        "degree": "Graduate Diploma in Law, Oxford Brookes University",
+        "year": "2003",
+        "further": "Postgraduate Diploma in Law, Oxford Institute of Legal Practice (2004); Solicitor England and Wales",
+        "source_url": "https://www.gibsondunn.com/lawyer/bowden-jon/"
+      }
     },
     {
       "id": 3777,
@@ -122426,7 +122650,13 @@
           "value": null
         }
       ],
-      "snapshot": "JSA, A&G, Gibson Dunn, AZB, Simpson Thacher, Latham, CAM act on SingTel - KKR billion ..."
+      "snapshot": "JSA, A&G, Gibson Dunn, AZB, Simpson Thacher, Latham, CAM act on SingTel - KKR billion ...",
+      "education": {
+        "school": "Harvard (US)",
+        "degree": "J.D., Harvard Law School",
+        "year": "2009",
+        "source_url": "https://www.stblaw.com/our-team/associates/our-team/pdf/pdf/jonathan--hwang"
+      }
     },
     {
       "id": 4228,
@@ -122669,7 +122899,13 @@
           }
         }
       ],
-      "snapshot": "Trilegal acts on Adani Enterprises ₹1,000 crore NCD issue - Bar and Bench"
+      "snapshot": "Trilegal acts on Adani Enterprises ₹1,000 crore NCD issue - Bar and Bench",
+      "education": {
+        "school": "ILS Pune",
+        "degree": "ILS Law College, Pune (degree not named)",
+        "year": "2002",
+        "source_url": "https://www.barandbench.com/news/joseph-jimmy-leaves-cam-to-join-trilegal-as-partner"
+      }
     },
     {
       "id": 3977,
@@ -123045,7 +123281,13 @@
           "value": null
         }
       ],
-      "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI"
+      "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI",
+      "education": {
+        "school": "Stanford (US)",
+        "degree": "JD, Stanford Law School",
+        "year": "2000",
+        "source_url": "https://www.lw.com/people/joshua-holian"
+      }
     },
     {
       "id": 4487,
@@ -123189,7 +123431,14 @@
           }
         }
       ],
-      "snapshot": "Uría Menéndez, CAM, Pérez-Llorca, Weil, Khaitan act on €600 million acquisition of Ayesa ..."
+      "snapshot": "Uría Menéndez, CAM, Pérez-Llorca, Weil, Khaitan act on €600 million acquisition of Ayesa ...",
+      "education": {
+        "school": "Alicante (Spain)",
+        "degree": "Degree in Law, Universidad de Alicante",
+        "year": "2012",
+        "further": "LL.M., Georgetown University Law Center, 2013 (with distinction)",
+        "source_url": "https://www.perezllorca.com/en/lawyer/jose-luis-romeu/"
+      }
     },
     {
       "id": 1412,
@@ -123299,7 +123548,14 @@
           }
         }
       ],
-      "snapshot": "Uría Menéndez, CAM, Pérez-Llorca, Weil, Khaitan act on €600 million acquisition of Ayesa ..."
+      "snapshot": "Uría Menéndez, CAM, Pérez-Llorca, Weil, Khaitan act on €600 million acquisition of Ayesa ...",
+      "education": {
+        "school": "CEU San Pablo Madrid (Spain)",
+        "degree": "Law Degree, Universidad Complutense - Colegio Universitario San Pablo CEU",
+        "year": "1996",
+        "further": "European Community Law Degree with Honours, Colegio Universitario San Pablo CEU, 1997",
+        "source_url": "https://www.uria.com/en/abogados/jcm-juan-carlos-machuca-siguero"
+      }
     },
     {
       "id": 1578,
@@ -123737,7 +123993,14 @@
           }
         }
       ],
-      "snapshot": "OYO IPO 3.0: The law firms behind its ₹6650 crore public issue"
+      "snapshot": "OYO IPO 3.0: The law firms behind its ₹6650 crore public issue",
+      "education": {
+        "school": "Delhi University",
+        "degree": "LL.B., Faculty of Law, University of Delhi",
+        "year": "1996",
+        "further": "LL.M., Harvard Law School, 1999",
+        "source_url": "https://www.snrlaw.in/juhi-singh/"
+      }
     },
     {
       "id": 4294,
@@ -123810,7 +124073,14 @@
           }
         }
       ],
-      "snapshot": "Uría Menéndez, CAM, Pérez-Llorca, Weil, Khaitan act on €600 million acquisition of Ayesa ..."
+      "snapshot": "Uría Menéndez, CAM, Pérez-Llorca, Weil, Khaitan act on €600 million acquisition of Ayesa ...",
+      "education": {
+        "school": "Universidad Panamericana (Mexico)",
+        "degree": "Licenciatura en Derecho, Universidad Panamericana (México)",
+        "year": "2002",
+        "further": "Máster de Asesoría Jurídica de Empresas, Instituto de Empresa (Madrid), 2003",
+        "source_url": "https://www.perezllorca.com/?p=12062"
+      }
     },
     {
       "id": 3150,
@@ -123844,7 +124114,14 @@
           "value": null
         }
       ],
-      "snapshot": "ALMT Legal, SAM, Greenberg Traurig, McDermott act on Prochant securing investment from Longshore Capital..."
+      "snapshot": "ALMT Legal, SAM, Greenberg Traurig, McDermott act on Prochant securing investment from Longshore Capital...",
+      "education": {
+        "school": "Dr Ambedkar Govt Law College Chennai",
+        "degree": "B.A. B.L., Dr. Ambedkar Government Law College, Chennai (University of Madras)",
+        "year": "2001",
+        "further": "Master of Laws (International Law and Constitutional Law), University of Madras, 2003",
+        "source_url": "https://almtlegal.com/partner/junia-sebastian/"
+      }
     },
     {
       "id": 259,
@@ -123930,7 +124207,12 @@
           "value": null
         }
       ],
-      "snapshot": "Trilegal, Latham & Watkins, Goodwin act on Oxane Partners securing investment from TA Associates"
+      "snapshot": "Trilegal, Latham & Watkins, Goodwin act on Oxane Partners securing investment from TA Associates",
+      "education": {
+        "school": "William & Mary (US)",
+        "degree": "J.D., William & Mary School of Law (summa cum laude, Order of the Coif)",
+        "year": "2016"
+      }
     },
     {
       "id": 4607,
@@ -124230,7 +124512,12 @@
           "value": null
         }
       ],
-      "snapshot": "CAM, Trilegal act on MEIL Energy acquiring a 250 MW thermal power project in Tamil Nadu ..."
+      "snapshot": "CAM, Trilegal act on MEIL Energy acquiring a 250 MW thermal power project in Tamil Nadu ...",
+      "education": {
+        "school": "Christ University",
+        "degree": "School of Law, Christ University, Bengaluru (degree not named)",
+        "source_url": "https://trilegal.com/people/jyotsna-jayaram/"
+      }
     },
     {
       "id": 2884,
@@ -124503,46 +124790,74 @@
       "snapshot": "Trilegal acts on Capital Infra Trust ₹1,250 crore QIP and ₹345 crore preferential issue"
     },
     {
-      "id": 3652,
-      "name": "K. S. Bhargava",
-      "firm": "Shardul Amarchand Mangaldas & Co",
-      "role": "Partner",
-      "role_bucket": "Partner",
-      "transaction_types": [],
-      "practice_areas": [],
-      "clients": [
-        "Canada-based Infotech acquiring Zluri"
-      ],
-      "deals": [
-        {
-          "headline": "Fox & Mandal, Shardul Amarchand Mangaldas act on Canada-based Infotech acquiring Zluri",
-          "client": "Canada-based Infotech acquiring Zluri",
-          "url": "https://www.barandbench.com/law-firms/dealstreet/fox-mandal-shardul-amarchand-mangaldas-act-on-canada-based-infotech-acquiring-zluri",
-          "source": "Bar & Bench",
-          "published_at": "2026-10-26",
-          "types": [],
-          "practice_areas": [],
-          "value": null
-        }
-      ],
-      "snapshot": "Fox & Mandal, Shardul Amarchand Mangaldas act on Canada-based Infotech acquiring Zluri"
-    },
-    {
       "id": 3216,
       "name": "KS Bhargava",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
       "role_bucket": "Partner",
       "transaction_types": [
-        "fundraise"
+        "Series A",
+        "Series B",
+        "fundraise",
+        "investment"
       ],
       "practice_areas": [
         "Private Equity & Venture Capital"
       ],
       "clients": [
-        "Ideaspring Capital"
+        "Avataar Venture Partners",
+        "Attentive.ai",
+        "Ideaspring Capital",
+        "Canada-based Infotech acquiring Zluri",
+        "Business Nextgen Finance",
+        "AXISCADES acquiring"
       ],
       "deals": [
+        {
+          "headline": "Aritra Partners, JSA act on Ethereal Machines $28.5 million Series B fundraise",
+          "client": "Avataar Venture Partners",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/aritra-partners-jsa-act-on-ethereal-machines-285-million-series-b-fundraise",
+          "source": "Bar & Bench",
+          "published_at": "2026-06-22",
+          "types": [
+            "fundraise",
+            "Series B",
+            "investment"
+          ],
+          "practice_areas": [
+            "Private Equity & Venture Capital"
+          ],
+          "value": {
+            "raw": "$28.5 million",
+            "currency": "USD",
+            "amount": 28500000,
+            "amount_inr": 2508000000,
+            "approx": false
+          }
+        },
+        {
+          "headline": "SAM advises Attentive.ai on $30.5 million Series B fundraise - Bar and Bench",
+          "client": "Attentive.ai",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/sam-advises-attentiveai-on-their-305-million-series-b-fundraise",
+          "source": "Bar & Bench",
+          "published_at": "2025-12-22",
+          "types": [
+            "fundraise",
+            "Series B"
+          ],
+          "practice_areas": [
+            "Private Equity & Venture Capital"
+          ],
+          "value": {
+            "raw": "$30.5 million",
+            "currency": "USD",
+            "amount": 30500000,
+            "amount_inr": 2684000000,
+            "approx": false
+          }
+        },
         {
           "headline": "Aritra Partners, GameChanger Law, Shardul Amarchand Mangaldas act on Arborum pre-Series fundraise",
           "client": "Ideaspring Capital",
@@ -124557,9 +124872,56 @@
             "Private Equity & Venture Capital"
           ],
           "value": null
+        },
+        {
+          "headline": "Fox & Mandal, Shardul Amarchand Mangaldas act on Canada-based Infotech acquiring Zluri",
+          "client": "Canada-based Infotech acquiring Zluri",
+          "url": "https://www.barandbench.com/law-firms/dealstreet/fox-mandal-shardul-amarchand-mangaldas-act-on-canada-based-infotech-acquiring-zluri",
+          "source": "Bar & Bench",
+          "published_at": "2026-10-26",
+          "types": [],
+          "practice_areas": [],
+          "value": null
+        },
+        {
+          "headline": "Shardul Amarchand Mangaldas, Khaitan, Touchstone Partners act on BizzNextgenFinance ₹215 crore Series A fundraise",
+          "client": "Business Nextgen Finance",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/law-firms/dealstreet/shardul-amarchand-mangaldas-khaitan-co-touchstone-partners-act-on-bizznextgenfinance-215-crore-series-a-fundraise",
+          "source": "Bar & Bench",
+          "published_at": "2026-09-28",
+          "types": [
+            "Series A",
+            "fundraise"
+          ],
+          "practice_areas": [
+            "Private Equity & Venture Capital"
+          ],
+          "value": {
+            "raw": "₹215 crore",
+            "currency": "INR",
+            "amount": 2150000000,
+            "amount_inr": 2150000000,
+            "approx": false
+          }
+        },
+        {
+          "headline": "Trilegal, Shardul Amarchand Mangaldas act on AXISCADES acquiring 90% stake in Cloud Wave Technologies",
+          "client": "AXISCADES acquiring",
+          "url": "https://www.barandbench.com/law-firms/dealstreet/trilegal-advises-axiscades-on-90-stake-acquisition-in-cloud-wave-technologies",
+          "source": "Bar & Bench",
+          "published_at": "2026-09-25",
+          "types": [],
+          "practice_areas": [],
+          "value": null
         }
       ],
-      "snapshot": "Aritra Partners, GameChanger Law, Shardul Amarchand Mangaldas act on Arborum pre-Series fundraise"
+      "snapshot": "Aritra Partners, JSA act on Ethereal Machines $28.5 million Series B fundraise",
+      "education": {
+        "school": "Mysore University",
+        "degree": "B.A. LL.B., J.S.S. Law College, University of Mysore",
+        "source_url": "https://www.amsshardul.com/wp-content/uploads/2026/08/GC_Bhargava-K.S.pdf"
+      }
     },
     {
       "id": 3323,
@@ -124788,7 +125150,12 @@
           "value": null
         }
       ],
-      "snapshot": "Trilegal advises Allana Group on JV with Captain Fresh to launch India's largest ... - Bar and Bench"
+      "snapshot": "Trilegal advises Allana Group on JV with Captain Fresh to launch India's largest ... - Bar and Bench",
+      "education": {
+        "school": "NLU Jodhpur",
+        "degree": "Dual degree in Business and Law, National Law University, Jodhpur",
+        "source_url": "https://trilegal.com/people/kabeer-mathur/"
+      }
     },
     {
       "id": 4747,
@@ -124838,7 +125205,13 @@
           "value": null
         }
       ],
-      "snapshot": "Khaitan & Co Advised Premji Invest On Acquisition Of Minority Stake In Hical Technologies"
+      "snapshot": "Khaitan & Co Advised Premji Invest On Acquisition Of Minority Stake In Hical Technologies",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "B.A. LL.B. (Hons.), National Law School of India University, Bangalore",
+        "year": "2004",
+        "source_url": "https://khaitanco.com/people/kabir-bogra"
+      }
     },
     {
       "id": 797,
@@ -126192,7 +126565,13 @@
           }
         }
       ],
-      "snapshot": "JSA acts on Davaindia ₹350 crore QIP - Bar and Bench"
+      "snapshot": "JSA acts on Davaindia ₹350 crore QIP - Bar and Bench",
+      "education": {
+        "school": "NALSAR Hyderabad",
+        "degree": "B.A. LL.B., NALSAR University of Law, Hyderabad",
+        "further": "LL.M., National University of Singapore",
+        "source_url": "https://cms-induslaw.com/en/ind/people/kanika-sachdeva"
+      }
     },
     {
       "id": 4496,
@@ -126491,7 +126870,12 @@
           }
         }
       ],
-      "snapshot": "CAM, Trilegal act on MEIL Energy acquiring a 250 MW thermal power project in Tamil Nadu ..."
+      "snapshot": "CAM, Trilegal act on MEIL Energy acquiring a 250 MW thermal power project in Tamil Nadu ...",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "BBA LLB, Symbiosis Law School",
+        "source_url": "https://trilegal.com/people/kanishka-maggon/"
+      }
     },
     {
       "id": 961,
@@ -126548,7 +126932,12 @@
           "value": null
         }
       ],
-      "snapshot": "CAM, Latham, Trilegal, JSA, Khaitan act on Manipal Hospitals ₹8,000 crore proposed IPO"
+      "snapshot": "CAM, Latham, Trilegal, JSA, Khaitan act on Manipal Hospitals ₹8,000 crore proposed IPO",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "National Law School of India University, Bengaluru (degree not named)",
+        "source_url": "https://www.barandbench.com/news/jsa-kannan-rahul-join-trilegal-partnership"
+      }
     },
     {
       "id": 2209,
@@ -126851,7 +127240,13 @@
           }
         }
       ],
-      "snapshot": "Khaitan & Co advises Kaynes Semicon on Fiscal Support Agreement with India ..."
+      "snapshot": "Khaitan & Co advises Kaynes Semicon on Fiscal Support Agreement with India ...",
+      "education": {
+        "school": "GNLU Gandhinagar",
+        "degree": "B.Com., LL.B. (Hons.), Gujarat National Law University",
+        "year": "2012",
+        "source_url": "https://khaitanco.com/people/kapish-mandhyan"
+      }
     },
     {
       "id": 4285,
@@ -126877,7 +127272,13 @@
           "value": null
         }
       ],
-      "snapshot": "Touchstone Partners advises Tencent on exit from Swiggy"
+      "snapshot": "Touchstone Partners advises Tencent on exit from Swiggy",
+      "education": {
+        "school": "Cambridge (UK)",
+        "degree": "MA LLB (First Class), Magdalene College, University of Cambridge",
+        "year": "1995",
+        "source_url": "https://touchstonepartners.com/key-people/karam-daulet-singh/"
+      }
     },
     {
       "id": 1195,
@@ -127690,7 +128091,13 @@
           "value": null
         }
       ],
-      "snapshot": "JSA advises 6 SPVs of Gemstar on securing finances for smart metering projects"
+      "snapshot": "JSA advises 6 SPVs of Gemstar on securing finances for smart metering projects",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "B.A. LL.B. (Hons.), West Bengal National University of Juridical Sciences (NUJS) Kolkata",
+        "year": "2008",
+        "source_url": "https://www.jsalaw.com/wp-content/uploads/2025/06/Karan-Mitroo_May-2025.pdf"
+      }
     },
     {
       "id": 876,
@@ -127721,7 +128128,13 @@
           "value": null
         }
       ],
-      "snapshot": "Cyril Amarchand Mangaldas cements Ambuja – ACC merger - Bar and Bench"
+      "snapshot": "Cyril Amarchand Mangaldas cements Ambuja – ACC merger - Bar and Bench",
+      "education": {
+        "school": "RGNUL Patiala",
+        "degree": "B.A. LL.B. (Hons.), Rajiv Gandhi National University of Law, Punjab",
+        "year": "2015",
+        "source_url": "https://www.cyrilshroff.com/?p=15693"
+      }
     },
     {
       "id": 1841,
@@ -127764,7 +128177,14 @@
           "value": null
         }
       ],
-      "snapshot": "Khaitan & Co, Trilegal act on Blackstone-backed EPL - Indovida Packaging merger"
+      "snapshot": "Khaitan & Co, Trilegal act on Blackstone-backed EPL - Indovida Packaging merger",
+      "education": {
+        "school": "Amity",
+        "degree": "LL.B., Amity Delhi",
+        "year": "2006",
+        "further": "BCL, University of Oxford, 2007",
+        "source_url": "https://legallyindia.com/lawfirms/luthra-managing-associate-karan-chandhiok-starts-up-disputes-regulatory-practice-20140221-4369"
+      }
     },
     {
       "id": 3785,
@@ -128318,7 +128738,13 @@
           }
         }
       ],
-      "snapshot": "Cyril Amarchand Mangaldas advises Kotak Mahindra Bank on acquisition of Private ..."
+      "snapshot": "Cyril Amarchand Mangaldas advises Kotak Mahindra Bank on acquisition of Private ...",
+      "education": {
+        "school": "NLU Jodhpur",
+        "degree": "BBA LL.B., National Law University Jodhpur",
+        "year": "2012",
+        "source_url": "https://www.azbpartners.com/wp-content/uploads/2022/04/Karthik-Mudaliar-_2024.pdf"
+      }
     },
     {
       "id": 2844,
@@ -128500,7 +128926,13 @@
           "value": null
         }
       ],
-      "snapshot": "JSA assists Continuum Green Energy on securing ₹1,350 crore from Chubu Electric Power Co."
+      "snapshot": "JSA assists Continuum Green Energy on securing ₹1,350 crore from Chubu Electric Power Co.",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "B.A., LL.B (Hons), National Law School of India University, Bengaluru",
+        "further": "LL.M., University of Pennsylvania Law School",
+        "source_url": "https://khaitanco.com/people/kartick-maheshwari"
+      }
     },
     {
       "id": 694,
@@ -128759,6 +129191,11 @@
         }
       ],
       "snapshot": "JSA acts on Action Construction Equipment - KATO Works Co JV - Bar and Bench",
+      "education": {
+        "school": "Delhi University",
+        "degree": "LL.B., Delhi University",
+        "source_url": "https://www.jsalaw.com/wp-content/uploads/2024/01/Kartik-Jain.pdf"
+      },
       "same_name_elsewhere": [
         {
           "id": 3460,
@@ -129305,7 +129742,12 @@
           }
         }
       ],
-      "snapshot": "JSA advises Aseem Infrastructure Finance on sanctioning ₹255 crore to Clean Max group ..."
+      "snapshot": "JSA advises Aseem Infrastructure Finance on sanctioning ₹255 crore to Clean Max group ...",
+      "education": {
+        "school": "NLIU Bhopal",
+        "degree": "B.A. LL.B. (Hons.), National Law University Bhopal",
+        "source_url": "https://www.jsalaw.com/wp-content/uploads/2025/07/Kartikeya-Dubey_July-2025.pdf"
+      }
     },
     {
       "id": 1516,
@@ -129345,41 +129787,13 @@
           }
         }
       ],
-      "snapshot": "JSA advises Indigrid on ₹372 crore acquisition of Gadag Transmission - Bar and Bench"
-    },
-    {
-      "id": 1850,
-      "name": "Kartikeya Prakash",
-      "firm": "Khaitan & Co",
-      "role": "Partner",
-      "role_bucket": "Partner",
-      "transaction_types": [
-        "acquisition"
-      ],
-      "practice_areas": [
-        "Mergers & Acquisitions"
-      ],
-      "clients": [
-        "Algonomy"
-      ],
-      "deals": [
-        {
-          "headline": "Khaitan & Co advises Algonomy on acquisition by Malaysia-based ADA",
-          "client": "Algonomy",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/khaitan-co-advises-algonomy-on-acquisition-by-malaysia-based-ada",
-          "source": "Bar & Bench",
-          "published_at": "2026-08-06",
-          "types": [
-            "acquisition"
-          ],
-          "practice_areas": [
-            "Mergers & Acquisitions"
-          ],
-          "value": null
-        }
-      ],
-      "snapshot": "Khaitan & Co advises Algonomy on acquisition by Malaysia-based ADA"
+      "snapshot": "JSA advises Indigrid on ₹372 crore acquisition of Gadag Transmission - Bar and Bench",
+      "education": {
+        "school": "GNLU Gandhinagar",
+        "degree": "B.A. LL.B. (Hons.), Gujarat National Law University",
+        "year": "2011",
+        "source_url": "https://www.iflr.com/iflr1000/practitioners/kartikeya-gajjala"
+      }
     },
     {
       "id": 4246,
@@ -129651,7 +130065,12 @@
           }
         }
       ],
-      "snapshot": "SAM, JSA act on CORONA Remedies ₹655 crore IPO"
+      "snapshot": "SAM, JSA act on CORONA Remedies ₹655 crore IPO",
+      "education": {
+        "school": "ILS Pune",
+        "degree": "B.S.L. LL.B., ILS Law College, Pune University",
+        "source_url": "https://www.amsshardul.com/wp-content/uploads/2026/10/GC_Karun-Prakash.pdf"
+      }
     },
     {
       "id": 3183,
@@ -129677,6 +130096,7 @@
           "headline": "Axis Finance secures ₹750 crore from Kedaara Capital; Cyril Amarchand Mangaldas ...",
           "client": "Kedaara Capital",
           "client_confirmed": true,
+          "at_firm": "Veritas Legal",
           "url": "https://www.barandbench.com/dealstreet/axis-finance-secures-750-crore-from-kedaara-capital-cyril-amarchand-mangaldas-veritas-legal-advise",
           "source": "Bar & Bench",
           "published_at": "2026-05-05",
@@ -130130,7 +130550,13 @@
           "value": null
         }
       ],
-      "snapshot": "Herbert Smith Freehills Kramer, Khaitan & Co advise the University of Western Australia on setting up a..."
+      "snapshot": "Herbert Smith Freehills Kramer, Khaitan & Co advise the University of Western Australia on setting up a...",
+      "education": {
+        "school": "BPP University (UK)",
+        "degree": "GDL (law conversion), BPP University Law School, London",
+        "further": "LPC, BPP University Law School",
+        "source_url": "https://www.hsfkramer.com/zh/our-people/k/kathryn-coveney"
+      }
     },
     {
       "id": 4034,
@@ -130245,7 +130671,12 @@
           }
         }
       ],
-      "snapshot": "Snabbit snaps up $56 million from Series D fundraise; JSA, Shardul Amarchand Mangaldas ..."
+      "snapshot": "Snabbit snaps up $56 million from Series D fundraise; JSA, Shardul Amarchand Mangaldas ...",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "B.A., LL.B. (Hons.), National Law School of India University",
+        "source_url": "https://globallawexperts.com/quadra-legal/india/karnataka/legal/international-ma/kaushalya-venkataraman-9708"
+      }
     },
     {
       "id": 4267,
@@ -130370,7 +130801,13 @@
           }
         }
       ],
-      "snapshot": "CMS INDUSLAW, Clifford Chance, Trilegal, Linklaters act on Sammaan Capital $450 million ..."
+      "snapshot": "CMS INDUSLAW, Clifford Chance, Trilegal, Linklaters act on Sammaan Capital $450 million ...",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "BSL LL.B., Symbiosis Law College, Pune University",
+        "year": "2003",
+        "source_url": "https://cms-induslaw.com/en/ind/people/kaushik-mukherjee"
+      }
     },
     {
       "id": 2580,
@@ -131034,7 +131471,13 @@
           }
         }
       ],
-      "snapshot": "Antares, SAM guide IHCL acquisition of 51% stake in Brij Hotels - Bar and Bench"
+      "snapshot": "Antares, SAM guide IHCL acquisition of 51% stake in Brij Hotels - Bar and Bench",
+      "education": {
+        "school": "NLIU Bhopal",
+        "degree": "B.A. LL.B. (Hons.), National Law Institute University, Bhopal",
+        "further": "Master of Corporate Laws (MCL), University of Cambridge",
+        "source_url": "https://www.amsshardul.com/wp-content/uploads/2026/10/GC_Kaustubh-Verma.pdf"
+      }
     },
     {
       "id": 4677,
@@ -131386,7 +131829,12 @@
           }
         }
       ],
-      "snapshot": "SAM, Sidley Austin, Trilegal act on Brookfield India REIT ₹3,500 crore QIP"
+      "snapshot": "SAM, Sidley Austin, Trilegal act on Brookfield India REIT ₹3,500 crore QIP",
+      "education": {
+        "school": "Harvard (US)",
+        "degree": "JD, Harvard Law School",
+        "source_url": "https://www.whitecase.com/people/kaya-proudian"
+      }
     },
     {
       "id": 2723,
@@ -131537,7 +131985,7 @@
     {
       "id": 229,
       "name": "Keith Hallam",
-      "firm": "White & Case",
+      "firm": "Freshfields",
       "role": "Partner",
       "role_bucket": "Partner",
       "transaction_types": [
@@ -131557,6 +132005,7 @@
           "headline": "White & Case, AZB, Sullivan, Cyril Amarchand Mangaldas act on Sun Pharma's $11.75 ...",
           "client": "Sun Pharma",
           "client_confirmed": true,
+          "at_firm": "White & Case",
           "url": "https://www.barandbench.com/amp/story/dealstreet/white-case-azb-partners-sullivan-cromwell-cyril-amarchand-mangaldas-act-on-sun-pharmas-billion-dollar-acquisition-of-organon",
           "source": "Bar & Bench",
           "published_at": "2026-04-27",
@@ -131584,7 +132033,12 @@
           }
         }
       ],
-      "snapshot": "White & Case, AZB, Sullivan, Cyril Amarchand Mangaldas act on Sun Pharma's $11.75 ..."
+      "snapshot": "White & Case, AZB, Sullivan, Cyril Amarchand Mangaldas act on Sun Pharma's $11.75 ...",
+      "education": {
+        "school": "Penn (US)",
+        "degree": "JD, University of Pennsylvania Law School",
+        "source_url": "https://www.freshfields.com/en/find-a-lawyer/h/hallam-keith"
+      }
     },
     {
       "id": 269,
@@ -131790,7 +132244,12 @@
           }
         }
       ],
-      "snapshot": "Saraf and Partners acts on Fortis - SLJ Society collaboration for super specialty hospital in Ashok Vihar,..."
+      "snapshot": "Saraf and Partners acts on Fortis - SLJ Society collaboration for super specialty hospital in Ashok Vihar,...",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "B.A./B.Sc. LL.B. (Hons.), West Bengal National University of Juridical Sciences, Kolkata",
+        "source_url": "https://sarafpartners.com/wp-content/uploads/2026/08/Keshav-Pareek-Profile.pdf"
+      }
     },
     {
       "id": 3833,
@@ -131978,7 +132437,14 @@
           "value": null
         }
       ],
-      "snapshot": "CAM assists BNP Paribas on restructuring - Bar and Bench"
+      "snapshot": "CAM assists BNP Paribas on restructuring - Bar and Bench",
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "B.A. LL.B., Government Law College, Mumbai",
+        "year": "2005",
+        "further": "Solicitor, Bombay Incorporated Law Society (2007)",
+        "source_url": "https://www.barandbench.com/law-firms/corporate/cyril-amarchand-mangaldas-ketaki-gor-mehta-partner-gift-city-office"
+      }
     },
     {
       "id": 678,
@@ -132205,7 +132671,12 @@
           "value": null
         }
       ],
-      "snapshot": "Kochhar & Co acts on Novargi Group - Cerec Metalform JV"
+      "snapshot": "Kochhar & Co acts on Novargi Group - Cerec Metalform JV",
+      "education": {
+        "school": "NALSAR Hyderabad",
+        "degree": "NALSAR University of Law, Hyderabad (degree not named)",
+        "source_url": "https://www.barandbench.com/law-firms/corporate/kochhar-co-onboards-burgeon-law-partners-ketan-mukhija-abhinav-agnihotri-and-guneet-singh-chadha"
+      }
     },
     {
       "id": 2638,
@@ -132458,7 +132929,13 @@
           "value": null
         }
       ],
-      "snapshot": "Trilegal advises Bluspring Enterprises on acquisition of Steag Energy Services"
+      "snapshot": "Trilegal advises Bluspring Enterprises on acquisition of Steag Energy Services",
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "B.L.S., LL.B., Government Law College, Mumbai",
+        "further": "LL.M. (Constitutional Law), University of Mumbai",
+        "source_url": "https://www.khaitanco.com/people/kevin-shah"
+      }
     },
     {
       "id": 2933,
@@ -132693,8 +133170,8 @@
       "id": 2022,
       "name": "Khusboo Agarwal",
       "firm": "Khaitan & Co",
-      "role": "Principal Associate",
-      "role_bucket": "Principal Associate",
+      "role": "Counsel",
+      "role_bucket": "Counsel",
       "transaction_types": [
         "fundraise",
         "investment"
@@ -134020,7 +134497,13 @@
           }
         }
       ],
-      "snapshot": "Khaitan, Baker McKenzie, AZB, LKS, DMD act on Yonex acquiring 50% stake in distributor Sunrise Sports"
+      "snapshot": "Khaitan, Baker McKenzie, AZB, LKS, DMD act on Yonex acquiring 50% stake in distributor Sunrise Sports",
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "BLS., LL.B., Government Law College, Mumbai",
+        "year": "2009",
+        "source_url": "https://khaitanco.com/people/kingshuk-banerjee"
+      }
     },
     {
       "id": 403,
@@ -134111,7 +134594,14 @@
           "value": null
         }
       ],
-      "snapshot": "TT&A, S&R, SAM, Agram act on Tata Motors acquiring controlling stake in Freight Tiger"
+      "snapshot": "TT&A, S&R, SAM, Agram act on Tata Motors acquiring controlling stake in Freight Tiger",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "B.A., LL.B. (Hons.), Symbiosis Law School, Pune",
+        "year": "2009",
+        "further": "LL.M., London School of Economics, 2012",
+        "source_url": "https://www.snrlaw.in/kinnari-sanghvi/"
+      }
     },
     {
       "id": 3834,
@@ -134193,7 +134683,13 @@
           }
         }
       ],
-      "snapshot": "Khaitan & Co advised RR Kabel on acquisition of U M Cables"
+      "snapshot": "Khaitan & Co advised RR Kabel on acquisition of U M Cables",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "B.A., LL.B. (Hons.), NUJS, Kolkata",
+        "year": "2010",
+        "source_url": "https://www.khaitanco.com/people/kinshuk-jhunjhunwala"
+      }
     },
     {
       "id": 3537,
@@ -134232,7 +134728,13 @@
           "value": null
         }
       ],
-      "snapshot": "DSK Legal advises Foundry on seed fundraise"
+      "snapshot": "DSK Legal advises Foundry on seed fundraise",
+      "education": {
+        "school": "ILS Pune",
+        "degree": "BSL, Indian Law Society, Pune",
+        "further": "LLB, Cardiff Law School, UK",
+        "source_url": "https://dsklegal.com/wp-content/uploads/2025/06/KiratSingh_Nagra.pdf"
+      }
     },
     {
       "id": 3098,
@@ -134366,7 +134868,13 @@
           "value": null
         }
       ],
-      "snapshot": "Advent International set to invest ~₹2,750 crore in Aditya Birla Housing Finance; CAM, AZB advise"
+      "snapshot": "Advent International set to invest ~₹2,750 crore in Aditya Birla Housing Finance; CAM, AZB advise",
+      "education": {
+        "school": "ILS Pune",
+        "degree": "ILS Law College, Pune (degree not stated)",
+        "year": "2013",
+        "source_url": "https://www.barandbench.com/news/corporate/cam-lawyer-kirthi-srinivas-joins-azb-partners-in-competition-practice"
+      }
     },
     {
       "id": 1752,
@@ -134611,7 +135119,13 @@
           }
         }
       ],
-      "snapshot": "JSA, Trilegal act on Apax Partners investing ₹1,500 crore in iD Fresh Food - Bar and Bench"
+      "snapshot": "JSA, Trilegal act on Apax Partners investing ₹1,500 crore in iD Fresh Food - Bar and Bench",
+      "education": {
+        "school": "ILS Pune",
+        "degree": "L.L.B., ILS Law College, Pune",
+        "year": "2012",
+        "source_url": "https://trilegal.com/people/kirti-balasubramanian/"
+      }
     },
     {
       "id": 3289,
@@ -134783,7 +135297,13 @@
           "value": null
         }
       ],
-      "snapshot": "SAM, CAM, Hogan Lovells act on Billdesk's acquisition of Worldline"
+      "snapshot": "SAM, CAM, Hogan Lovells act on Billdesk's acquisition of Worldline",
+      "education": {
+        "school": "NALSAR Hyderabad",
+        "degree": "B.A. LL.B. (Hons.), NALSAR University of Law, Hyderabad",
+        "further": "Bachelor of Civil Law (BCL), University of Oxford",
+        "source_url": "https://www.amsshardul.com/wp-content/uploads/2025/05/GC_Kirti-Mahapatra.pdf"
+      }
     },
     {
       "id": 1426,
@@ -135170,7 +135690,12 @@
           "value": null
         }
       ],
-      "snapshot": "CAM advises QBE Holdings on acquiring Raheja QBE General Insurance Company"
+      "snapshot": "CAM advises QBE Holdings on acquiring Raheja QBE General Insurance Company",
+      "education": {
+        "school": "KC Law College Mumbai",
+        "degree": "Bachelor of law, KC Law College, Mumbai University",
+        "source_url": "https://trilegal.com/people/komal-dani/"
+      }
     },
     {
       "id": 4416,
@@ -135641,7 +136166,12 @@
           }
         }
       ],
-      "snapshot": "Trilegal assists Zetwerk on DRHP filing - Bar and Bench"
+      "snapshot": "Trilegal assists Zetwerk on DRHP filing - Bar and Bench",
+      "education": {
+        "school": "ILS Pune",
+        "degree": "B.S.L., LL.B., ILS Law College, University of Pune",
+        "source_url": "https://trilegal.com/people/kosturi-ghosh/"
+      }
     },
     {
       "id": 949,
@@ -135705,7 +136235,13 @@
           }
         }
       ],
-      "snapshot": "CAM, Latham, Trilegal, JSA, Khaitan act on Manipal Hospitals ₹8,000 crore proposed IPO"
+      "snapshot": "CAM, Latham, Trilegal, JSA, Khaitan act on Manipal Hospitals ₹8,000 crore proposed IPO",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "B.A. LL.B. (Hons), National Law School, Bengaluru",
+        "year": "2009",
+        "source_url": "https://www.cyrilshroff.com/people/kota-chandan/"
+      }
     },
     {
       "id": 885,
@@ -136616,7 +137152,13 @@
           }
         }
       ],
-      "snapshot": "Trilegal, TT&A, Cyril Amarchand Mangaldas act on Sarvam AI $300 million Series B fundraise"
+      "snapshot": "Trilegal, TT&A, Cyril Amarchand Mangaldas act on Sarvam AI $300 million Series B fundraise",
+      "education": {
+        "school": "NLIU Bhopal",
+        "degree": "B.A. LL.B. (Hons), NLIU Bhopal",
+        "year": "2014",
+        "source_url": "https://www.cyrilshroff.com/?p=29732"
+      }
     },
     {
       "id": 4180,
@@ -136793,7 +137335,13 @@
           "value": null
         }
       ],
-      "snapshot": "Cyril Amarchand Mangaldas advises True North on sale of majority stake in Shree Digvijay Cement"
+      "snapshot": "Cyril Amarchand Mangaldas advises True North on sale of majority stake in Shree Digvijay Cement",
+      "education": {
+        "school": "GNLU Gandhinagar",
+        "degree": "Gujarat National Law University, Gandhinagar (degree not named)",
+        "year": "2017",
+        "source_url": "https://www.cyrilshroff.com/wp-content/uploads/2020/09/CAM-Announcement-Partner-Promotions-2026.pdf"
+      }
     },
     {
       "id": 569,
@@ -137504,7 +138052,13 @@
           }
         }
       ],
-      "snapshot": "AZB & Partners Advised VAT Group On USD 135 Million Acquisition Of Atonarp"
+      "snapshot": "AZB & Partners Advised VAT Group On USD 135 Million Acquisition Of Atonarp",
+      "education": {
+        "school": "NLU Jodhpur",
+        "degree": "Bachelor of Law, National Law University Jodhpur",
+        "year": "2012",
+        "source_url": "https://www.azbpartners.com/wp-content/uploads/2022/12/Kritika-Agarwal-2.pdf"
+      }
     },
     {
       "id": 3635,
@@ -137872,7 +138426,12 @@
           }
         }
       ],
-      "snapshot": "CAM, Khaitan, SAM act on Clean Max Enviro Energy IPO"
+      "snapshot": "CAM, Khaitan, SAM act on Clean Max Enviro Energy IPO",
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "BLS LL.B., Government Law College, Mumbai",
+        "source_url": "https://www.amsshardul.com/wp-content/uploads/2026/11/CM_Krupa-Brahmbhatt.pdf"
+      }
     },
     {
       "id": 4521,
@@ -138077,7 +138636,13 @@
           "value": null
         }
       ],
-      "snapshot": "CMS INDUSLAW advises Prestige Group on securing residential project in Sector 109, Gurgaon"
+      "snapshot": "CMS INDUSLAW advises Prestige Group on securing residential project in Sector 109, Gurgaon",
+      "education": {
+        "school": "GGSIPU Delhi",
+        "degree": "LL.B. (Hons.), Guru Gobind Singh Indraprastha University, Delhi",
+        "year": "2010",
+        "source_url": "https://cms-induslaw.com/en/ind/people/kshitij-bishnoi"
+      }
     },
     {
       "id": 3301,
@@ -138538,15 +139103,33 @@
       "role_bucket": "Partner",
       "transaction_types": [
         "Series A",
+        "acquisition",
         "fundraise"
       ],
       "practice_areas": [
+        "Mergers & Acquisitions",
         "Private Equity & Venture Capital"
       ],
       "clients": [
+        "Algonomy",
         "BizzNextgenFinance"
       ],
       "deals": [
+        {
+          "headline": "Khaitan & Co advises Algonomy on acquisition by Malaysia-based ADA",
+          "client": "Algonomy",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/khaitan-co-advises-algonomy-on-acquisition-by-malaysia-based-ada",
+          "source": "Bar & Bench",
+          "published_at": "2026-08-06",
+          "types": [
+            "acquisition"
+          ],
+          "practice_areas": [
+            "Mergers & Acquisitions"
+          ],
+          "value": null
+        },
         {
           "headline": "Shardul Amarchand Mangaldas, Khaitan, Touchstone Partners act on BizzNextgenFinance ₹215 crore Series A fundraise",
           "client": "BizzNextgenFinance",
@@ -138569,7 +139152,13 @@
           }
         }
       ],
-      "snapshot": "Shardul Amarchand Mangaldas, Khaitan, Touchstone Partners act on BizzNextgenFinance ₹215 crore Series A..."
+      "snapshot": "Khaitan & Co advises Algonomy on acquisition by Malaysia-based ADA",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "B.B.A. LL.B., Symbiosis Law School, Pune",
+        "year": "2011",
+        "source_url": "https://khaitanco.com/people/kumar-kartikeya-prakash"
+      }
     },
     {
       "id": 783,
@@ -138989,7 +139578,12 @@
           "value": null
         }
       ],
-      "snapshot": "JSA, Cyril Amarchand Mangaldas act on Allianz - Jio General Insurance JV"
+      "snapshot": "JSA, Cyril Amarchand Mangaldas act on Allianz - Jio General Insurance JV",
+      "education": {
+        "school": "CCS University Meerut",
+        "degree": "LLB, CCS University",
+        "source_url": "https://www.jsalaw.com/wp-content/uploads/2024/12/Kumarmanglam-Vijay_Dec2024.pdf"
+      }
     },
     {
       "id": 1806,
@@ -139047,7 +139641,12 @@
           }
         }
       ],
-      "snapshot": "Capitaland sells ITPC Chennai to Mindspace, 360 One for ₹3000 crore - Bar and Bench"
+      "snapshot": "Capitaland sells ITPC Chennai to Mindspace, 360 One for ₹3000 crore - Bar and Bench",
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "Government Law College, Mumbai (degree not named)",
+        "source_url": "https://trilegal.com/people/kunaal-shah/"
+      }
     },
     {
       "id": 3815,
@@ -139117,7 +139716,12 @@
           "value": null
         }
       ],
-      "snapshot": "Khaitan, Baker McKenzie, AZB, LKS, DMD act on Yonex acquiring 50% stake in distributor Sunrise Sports"
+      "snapshot": "Khaitan, Baker McKenzie, AZB, LKS, DMD act on Yonex acquiring 50% stake in distributor Sunrise Sports",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "B.B.A. LL.B., Symbiosis Law School, Symbiosis International University, Pune",
+        "source_url": "https://www.lkslaw.com/people/kunal-arora"
+      }
     },
     {
       "id": 4368,
@@ -139306,7 +139910,12 @@
           "value": null
         }
       ],
-      "snapshot": "TPG-led consortium to acquire Aseem Infra Finance; CAM, Linklaters, Trilegal, SAM advise"
+      "snapshot": "TPG-led consortium to acquire Aseem Infra Finance; CAM, Linklaters, Trilegal, SAM advise",
+      "education": {
+        "school": "Pune University (college not named)",
+        "degree": "University of Pune (degree not named)",
+        "source_url": "https://trilegal.com/people/kunal-chandra/"
+      }
     },
     {
       "id": 3550,
@@ -139626,7 +140235,14 @@
           }
         }
       ],
-      "snapshot": "Cyril Amarchand Mangaldas, JSA, AZB act as Adani Airports set to raise ₹9,825 crore"
+      "snapshot": "Cyril Amarchand Mangaldas, JSA, AZB act as Adani Airports set to raise ₹9,825 crore",
+      "education": {
+        "school": "NLU Jodhpur",
+        "degree": "NLU Jodhpur (degree not stated)",
+        "year": "2006",
+        "further": "LL.M., London School of Economics, 2007",
+        "source_url": "https://www.legallyindia.com/lawfirms/azb-mumbai-promotes-ex-trilegal-a-o-counsel-kunal-kumbhat-to-partner-20190102-9794"
+      }
     },
     {
       "id": 3503,
@@ -182180,8 +182796,8 @@
       "id": 1895,
       "name": "Pavithra Thammaiah",
       "firm": "Khaitan & Co",
-      "role": "Partner",
-      "role_bucket": "Partner",
+      "role": "Counsel",
+      "role_bucket": "Counsel",
       "transaction_types": [
         "investment"
       ],
@@ -190363,8 +190979,8 @@
       "id": 1985,
       "name": "Prathiksha Panduranga",
       "firm": "Khaitan & Co",
-      "role": "Principal Associate",
-      "role_bucket": "Principal Associate",
+      "role": "Counsel",
+      "role_bucket": "Counsel",
       "transaction_types": [
         "IPO"
       ],
@@ -220403,6 +221019,44 @@
         }
       ],
       "snapshot": "Power Finance Corp to absorb REC Limited; Cyril Amarchand Mangaldas acts on merger"
+    },
+    {
+      "id": 2846,
+      "name": "S. Harish",
+      "firm": "Cyril Amarchand Mangaldas",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [
+        "Sattva Group and Colive"
+      ],
+      "deals": [
+        {
+          "headline": "Trilegal, CAM set up Bain Capital - Sattva Group $100 million co-living platform under 'Colive' brand",
+          "client": "Sattva Group and Colive",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/trilegal-cam-set-up-bain-capital-sattva-group-100-million-co-living-platform-under-colive-brand",
+          "source": "Bar & Bench",
+          "published_at": "2025-09-18",
+          "types": [],
+          "practice_areas": [],
+          "value": {
+            "raw": "$100 million",
+            "currency": "USD",
+            "amount": 100000000,
+            "amount_inr": 8800000000,
+            "approx": false
+          }
+        }
+      ],
+      "snapshot": "Trilegal, CAM set up Bain Capital - Sattva Group $100 million co-living platform under 'Colive' brand",
+      "education": {
+        "school": "GNLU Gandhinagar",
+        "degree": "B.A. LL.B., Gujarat National Law University (GNLU), Gandhinagar",
+        "year": "2011",
+        "source_url": "https://www.cyrilshroff.com/people/s-harish/"
+      }
     },
     {
       "id": 1539,
@@ -273681,16 +274335,43 @@
       "role": "Partner",
       "role_bucket": "Partner",
       "transaction_types": [
-        "acquisition"
+        "Series E",
+        "acquisition",
+        "fundraise"
       ],
       "practice_areas": [
-        "Mergers & Acquisitions"
+        "Mergers & Acquisitions",
+        "Private Equity & Venture Capital"
       ],
       "clients": [
+        "Advent International",
         "Selling Shareholder",
         "SKKY Desserts (Go Zero)"
       ],
       "deals": [
+        {
+          "headline": "KreditBee becomes Unicorn with $280 million Series E fundraise; Touchstone, Trilegal ...",
+          "client": "Advent International",
+          "client_confirmed": true,
+          "at_firm": "Bharucha & Partners",
+          "url": "https://www.barandbench.com/dealstreet/kreditbee-becomes-unicorn-with-280-million-series-e-fundraise-touchstone-advises-investors",
+          "source": "Bar & Bench",
+          "published_at": "2026-04-15",
+          "types": [
+            "fundraise",
+            "Series E"
+          ],
+          "practice_areas": [
+            "Private Equity & Venture Capital"
+          ],
+          "value": {
+            "raw": "$280 million",
+            "currency": "USD",
+            "amount": 280000000,
+            "amount_inr": 24640000000,
+            "approx": false
+          }
+        },
         {
           "headline": "S&R Associates Advised Selling Shareholder On INR 1.13 Billion Sale Of 20% Stake In Cosmix Wellness To...",
           "client": "Selling Shareholder",
@@ -273728,78 +274409,12 @@
           }
         }
       ],
-      "snapshot": "S&R Associates Advised Selling Shareholder On INR 1.13 Billion Sale Of 20% Stake In Cosmix Wellness To...",
+      "snapshot": "KreditBee becomes Unicorn with $280 million Series E fundraise; Touchstone, Trilegal ...",
       "education": {
         "school": "Bangalore University",
         "degree": "B.A. LL.B., University Law College, Bangalore University",
         "further": "LL.M., LSE",
         "source_url": "https://www.legal500.com/firms/33844-bharucha-partners/c-india/lawyers/1395309-swathi-girimaji"
-      },
-      "same_name_elsewhere": [
-        {
-          "id": 2077,
-          "firm": "Bharucha & Partners",
-          "role": "Partner",
-          "deal_count": 1
-        }
-      ],
-      "firm_verification": {
-        "verdict": "UNVERIFIED",
-        "evidence": "Not yet researched."
-      }
-    },
-    {
-      "id": 2077,
-      "name": "Swathi Girimaji",
-      "firm": "Bharucha & Partners",
-      "role": "Partner",
-      "role_bucket": "Partner",
-      "transaction_types": [
-        "Series E",
-        "fundraise"
-      ],
-      "practice_areas": [
-        "Private Equity & Venture Capital"
-      ],
-      "clients": [
-        "Advent International"
-      ],
-      "deals": [
-        {
-          "headline": "KreditBee becomes Unicorn with $280 million Series E fundraise; Touchstone, Trilegal ...",
-          "client": "Advent International",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/kreditbee-becomes-unicorn-with-280-million-series-e-fundraise-touchstone-advises-investors",
-          "source": "Bar & Bench",
-          "published_at": "2026-04-15",
-          "types": [
-            "fundraise",
-            "Series E"
-          ],
-          "practice_areas": [
-            "Private Equity & Venture Capital"
-          ],
-          "value": {
-            "raw": "$280 million",
-            "currency": "USD",
-            "amount": 280000000,
-            "amount_inr": 24640000000,
-            "approx": false
-          }
-        }
-      ],
-      "snapshot": "KreditBee becomes Unicorn with $280 million Series E fundraise; Touchstone, Trilegal ...",
-      "same_name_elsewhere": [
-        {
-          "id": 4760,
-          "firm": "S&R Associates",
-          "role": "Partner",
-          "deal_count": 2
-        }
-      ],
-      "firm_verification": {
-        "verdict": "UNVERIFIED",
-        "evidence": "Not yet researched."
       }
     },
     {

@@ -1407,7 +1407,7 @@ function renderDetail(){
       ${v && v.raw ? `<div class="deal-size"${v.amount_inr && v.currency !== 'INR'
         ? ` title="≈ ${escAttr(fmtInr(v.amount_inr))} at a fixed reference rate — shown for ranking only"` : ''}>${
         v.approx ? '~' : ''}${esc(v.raw)}</div>` : ''}
-      <div class="meta">${d.client? esc(d.client)+' · ' : ''}${esc(d.source||'')}${
+      <div class="meta">${d.at_firm ? `<span class="at-firm">While at ${esc(d.at_firm)}</span> · ` : ''}${d.client? esc(d.client)+' · ' : ''}${esc(d.source||'')}${
         dealDate(d) ? ` · <span class="deal-date" title="Earliest publication date among the outlets that carried this deal">Reported ${esc(fmtDate(dealDate(d)))}</span>` : ''}${
         d.also_reported_by && d.also_reported_by.length
           ? ' · also: ' + d.also_reported_by.map(o=>`<a class="also" href="${escAttr(o.url||'#')}" target="_blank" rel="noopener">${esc(o.source||'link')}</a>`).join(', ')
@@ -1694,6 +1694,8 @@ function renderActiveTags(){
 
 // ---- shared deal index ------------------------------------------------------------
 const dealKey = d => d.url || d.headline;
+// the firm a person was at for a deal (differs from today's only after a move)
+const firmAt = (p, d) => d.at_firm || p.firm;
 const DEAL_PEOPLE = new Map();   // deal -> people named on it
 PEOPLE.forEach(p=>p.deals.forEach(d=>{
   const k = dealKey(d);
@@ -1711,8 +1713,9 @@ function workedWithHtml(p){
     const firms = new Set();
     DEAL_PEOPLE.get(dealKey(d)).people.forEach(o=>{
       if(o.id === p.id) return;
-      if(o.firm && o.firm === p.firm) bump(team, o.id);
-      else if(o.firm) firms.add(o.firm);
+      const theirs = firmAt(o, o.deals.find(x=>dealKey(x) === dealKey(d)));
+      if(theirs && theirs === firmAt(p, d)) bump(team, o.id);
+      else if(theirs) firms.add(theirs);
     });
     firms.forEach(f=>bump(others, f));
   });
@@ -1734,7 +1737,7 @@ const FIRMS_BY_SIZE = Object.keys(FIRM_TOTAL_COUNTS).sort((a,b)=>FIRM_TOTAL_COUN
 function firmProfile(f){
   const people = PEOPLE.filter(p=>p.firm === f);
   const deals = new Map();
-  people.forEach(p=>p.deals.forEach(d=>deals.set(dealKey(d), d)));
+  PEOPLE.forEach(p=>p.deals.forEach(d=>{ if(firmAt(p, d) === f) deals.set(dealKey(d), d); }));
   const list = [...deals.values()];
   const areas = new Map(), clients = new Map(), schools = new Map();
   list.forEach(d=>(d.practice_areas||[]).forEach(a=>bump(areas, a)));
@@ -1798,7 +1801,8 @@ const CLIENTS = (()=>{
     e.deals.add(k);
     // "confirmed": the article's own sentence says this person's firm acted for them
     const into = d.client_confirmed ? e.firms : e.others;
-    if(p.firm){ if(!into.has(p.firm)) into.set(p.firm, new Set()); into.get(p.firm).add(k); }
+    const firm = firmAt(p, d);
+    if(firm){ if(!into.has(firm)) into.set(firm, new Set()); into.get(firm).add(k); }
     if(!e.people.has(p.id)) e.people.set(p.id, {n:new Set(), confirmed:false});
     const who = e.people.get(p.id);
     who.n.add(k); who.confirmed = who.confirmed || !!d.client_confirmed;

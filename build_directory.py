@@ -422,30 +422,52 @@ def apply_profile_corrections(cur, corrections):
             "SELECT p.id, p.role FROM people p JOIN firms f ON f.id = p.firm_id "
             "WHERE p.name = ? AND f.name = ?", (name, firm)).fetchone()
 
-    for m in corrections.get("merge", []):
-        keep = rows(m["name"], m["into_firm"])
-        drop = rows(m["name"], m["from_firm"])
-        if not (keep and drop):
-            continue
-        cur.execute("UPDATE OR IGNORE person_deals SET person_id = ? WHERE person_id = ?",
-                    (keep[0], drop[0]))
-        cur.execute("DELETE FROM person_deals WHERE person_id = ?", (drop[0],))
-        cur.execute("DELETE FROM people WHERE id = ?", (drop[0],))
+    def firm_id(name):
+        cur.execute("INSERT OR IGNORE INTO firms(name) VALUES (?)", (name,))
+        return cur.execute("SELECT id FROM firms WHERE name = ?", (name,)).fetchone()[0]
+
+    for entry in corrections.get("same_person", []):
+        keep = entry["keep"]
+        for other in entry["also"]:
+            found = rows(other["name"], other["firm"])
+            if not found:
+                continue
+            old_id = found[0]
+            if other["firm"] != keep["firm"]:
+                # work done at a former firm stays that firm's work
+                cur.execute("UPDATE person_deals SET at_firm = ? WHERE person_id = ?",
+                            (other["firm"], old_id))
+            target = rows(keep["name"], keep["firm"])
+            if target is None:
+                cur.execute("UPDATE people SET name = ?, firm_id = ? WHERE id = ?",
+                            (keep["name"], firm_id(keep["firm"]), old_id))
+                continue
+            cur.execute("UPDATE OR IGNORE person_deals SET person_id = ? WHERE person_id = ?",
+                        (target[0], old_id))
+            cur.execute("DELETE FROM person_deals WHERE person_id = ?", (old_id,))
+            cur.execute("UPDATE people SET role = ? WHERE id = ?",
+                        (best_role(target[1], found[1]), target[0]))
+            cur.execute("DELETE FROM people WHERE id = ?", (old_id,))
     for r in corrections.get("role", []):
         row = rows(r["name"], r["firm"])
         if row:
             cur.execute("UPDATE people SET role = ? WHERE id = ?", (r["role"], row[0]))
 
 
-def attach_education(people):
+def attach_education(people, corrections=None):
     """Law school from education.json, matched on name AND firm so that one
     lawyer's degree never lands on a namesake elsewhere."""
     if not EDUCATION_PATH.exists():
         return
     by_key = {(e["name"].lower(), canonical_firm(e["firm"])): e
               for e in json.loads(EDUCATION_PATH.read_text())["people"]}
+    # research may be filed under a former firm or another spelling
+    aliases = {(c["keep"]["name"], c["keep"]["firm"]): c["also"]
+               for c in (corrections or {}).get("same_person", [])}
     for p in people:
-        e = by_key.get((p["name"].lower(), p["firm"]))
+        keys = [(p["name"], p["firm"])] + [
+            (o["name"], o["firm"]) for o in aliases.get((p["name"], p["firm"]), [])]
+        e = next((by_key[(n.lower(), f)] for n, f in keys if (n.lower(), f) in by_key), None)
         if e:
             p["education"] = {k: v for k, v in e.items() if k not in ("name", "firm") and v}
 
@@ -619,6 +641,7 @@ def main():
             person_id INTEGER REFERENCES people(id),
             deal_id INTEGER REFERENCES deals(id),
             client_override TEXT,
+            at_firm TEXT,
             PRIMARY KEY (person_id, deal_id)
         );
         """
@@ -799,7 +822,7 @@ def main():
             """
             SELECT d.id, d.headline, d.client, d.url, d.source, pd.client_override,
                    d.value_raw, d.value_currency, d.value_amount, d.value_inr, d.value_approx,
-                   d.published_at
+                   d.published_at, pd.at_firm
             FROM deals d
             JOIN person_deals pd ON pd.deal_id = d.id
             WHERE pd.person_id = ?
@@ -812,7 +835,7 @@ def main():
         txn_types = set()
         practice_areas = set()
         for (did, headline, client, url, source, client_override,
-             v_raw, v_cur, v_amt, v_inr, v_approx, published_at) in deal_rows:
+             v_raw, v_cur, v_amt, v_inr, v_approx, published_at, at_firm) in deal_rows:
             effective_client = client_override or client
             if effective_client and effective_client not in clients:
                 clients.append(effective_client)
@@ -849,6 +872,7 @@ def main():
                     # the article's own sentence names this person's client, as
                     # opposed to the one client taken from the headline
                     **({"client_confirmed": True} if client_override else {}),
+                    **({"at_firm": at_firm} if at_firm else {}),
                     "url": url,
                     "source": source,
                     **({"published_at": published_at[:10]} if published_at else {}),
@@ -886,7 +910,8 @@ def main():
             }
         )
 
-    attach_education(people_out)
+    corrections = json.loads(CORRECTIONS_PATH.read_text()) if CORRECTIONS_PATH.exists() else {}
+    attach_education(people_out, corrections)
 
     # ---- Same-name-elsewhere cross-reference ----
     # We have no reliable date signal (the mbox "Date" header is the Google

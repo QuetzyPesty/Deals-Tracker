@@ -55,4 +55,16 @@ for text, want in [
 education = json.loads((ROOT / "education.json").read_text())["people"]
 assert len([p for p in people if p.get("education")]) >= 0.9 * len(education)
 assert not [p for p in people if p["firm"] == "Hogan Lovells"]
+# hand-confirmed corrections: folded entries are gone, and after a move the old
+# deals stay credited to the former firm
+corrections = json.loads((ROOT / "profile_corrections.json").read_text())
+for entry in corrections["same_person"]:
+    keys = {(p["name"], p["firm"]) for p in people}
+    keep = (entry["keep"]["name"], entry["keep"]["firm"])
+    assert keep in keys, keep
+    assert not [o for o in entry["also"] if (o["name"], o["firm"]) in keys], entry
+for r in corrections["role"]:
+    assert [p["role"] for p in people if (p["name"], p["firm"]) == (r["name"], r["firm"])] == [r["role"]], r
+ankita = next(p for p in people if p["name"] == "Ankita Kumar")
+assert [d.get("at_firm") for d in ankita["deals"]] == ["Shardul Amarchand Mangaldas & Co"], ankita
 print("ok")
