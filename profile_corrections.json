@@ -1,11 +1,317 @@
 {
-  "_readme": "Hand-confirmed profile fixes applied by build_directory.py on every rebuild. 'merge': one lawyer listed at two firms (from_firm is folded into into_firm). 'role': the source article printed the wrong title.",
-  "merge": [
-    {"name": "Kashish Gupta", "from_firm": "Veritas Legal", "into_firm": "Khaitan & Co",
-     "evidence": "Confirmed as the same person by the repo owner, 2026-12-20. Khaitan & Co holds the later-dated deals."}
+  "_readme": "Hand-confirmed fixes applied by build_directory.py on every rebuild. 'same_person': every 'also' entry (a former firm or another spelling) is folded into 'keep'; deals keep the firm they were done at. 'role': the title to show.",
+  "same_person": [
+    {
+      "keep": {
+        "name": "Kashish Gupta",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "Kashish Gupta",
+          "firm": "Veritas Legal"
+        }
+      ],
+      "evidence": "Confirmed by the repo owner, 2026-12-20."
+    },
+    {
+      "keep": {
+        "name": "Ankita Kumar",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Ankita Kumar",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "https://www.barandbench.com/news/corporate/sams-ankita-kumar-joins-cyril-amarchand-mangaldas-as-partner-focusing-on-aviation-aerospace-and-defence-sectors"
+    },
+    {
+      "keep": {
+        "name": "Anshuman Bharadwaj",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Anshuman Bharadwaj",
+          "firm": "AZB & Partners"
+        }
+      ],
+      "evidence": "https://www.barandbench.com/law-firms/corporate/cyril-amarchand-mangaldas-onboards-anshuman-bharadwaj-as-partner-in-corporate-practice"
+    },
+    {
+      "keep": {
+        "name": "Anchal Dhir",
+        "firm": "Anagram Partners"
+      },
+      "also": [
+        {
+          "name": "Anchal Dhir",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Owner's review (news), 2026-12-20; deal dates agree."
+    },
+    {
+      "keep": {
+        "name": "Apoorva Murali",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Apoorva Murali",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "https://www.barandbench.com/law-firms/corporate/exclusive-sam-ipr-partners-mukul-baveja-apoorva-murali-move-to-trilegal"
+    },
+    {
+      "keep": {
+        "name": "Keith Hallam",
+        "firm": "Freshfields"
+      },
+      "also": [
+        {
+          "name": "Keith Hallam",
+          "firm": "White & Case"
+        }
+      ],
+      "evidence": "https://www.freshfields.com/en/our-thinking/news/news-search/2026/07/ma-star-keith-hallam-joins-freshfields-in-new-york"
+    },
+    {
+      "keep": {
+        "name": "Aayush Kumar",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Aayush Kumar",
+          "firm": "Argus Partners"
+        }
+      ],
+      "evidence": "https://trilegal.com/people/aayush-kumar/"
+    },
+    {
+      "keep": {
+        "name": "Swathi Girimaji",
+        "firm": "S&R Associates"
+      },
+      "also": [
+        {
+          "name": "Swathi Girimaji",
+          "firm": "Bharucha & Partners"
+        }
+      ],
+      "evidence": "S&R firm page (owner's review); deal dates agree."
+    },
+    {
+      "keep": {
+        "name": "Abhilash Pillai",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Abhilash Pillai",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "https://trilegal.com/news-insights/trilegal-ropes-in-abhilash-pillai-as-partner-to-deepen-real-estate-practice/"
+    },
+    {
+      "keep": {
+        "name": "Ajay Sawhney",
+        "firm": "AZB & Partners"
+      },
+      "also": [
+        {
+          "name": "Ajay Sawhney",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "https://www.barandbench.com/news/corporate/cam-partner-and-northern-region-head-ajay-sawhney-moves-to-azb-partners"
+    },
+    {
+      "keep": {
+        "name": "Bharat Budholia",
+        "firm": "AZB & Partners"
+      },
+      "also": [
+        {
+          "name": "Bharat V Budholia",
+          "firm": "AZB & Partners"
+        }
+      ],
+      "evidence": "Same person entered twice."
+    },
+    {
+      "keep": {
+        "name": "Gauri Chhabra",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Gauri Chabbra",
+          "firm": "Trilegal"
+        },
+        {
+          "name": "Gauri Chabbria",
+          "firm": "Trilegal"
+        }
+      ],
+      "evidence": "Same person, three spellings."
+    },
+    {
+      "keep": {
+        "name": "KS Bhargava",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "K. S. Bhargava",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        },
+        {
+          "name": "Bhargava KS",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "Same person, three spellings."
+    },
+    {
+      "keep": {
+        "name": "Kumar Kartikeya Prakash",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "Kartikeya Prakash",
+          "firm": "Khaitan & Co"
+        }
+      ],
+      "evidence": "https://www.khaitanco.com/people/kumar-kartikeya-prakash"
+    },
+    {
+      "keep": {
+        "name": "Bhoumick Vaidya",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "Bhoumik Vaidya",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "Same person, two spellings."
+    },
+    {
+      "keep": {
+        "name": "Dnyanraj Desai",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "Dyanraj Desai",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "Same person, two spellings."
+    },
+    {
+      "keep": {
+        "name": "Anirud Sudarsan",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Anirud Sudarsan R",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "https://www.cyrilshroff.com/people/anirud-sudarsan-r/"
+    },
+    {
+      "keep": {
+        "name": "Anneka Randhawa",
+        "firm": "White & Case"
+      },
+      "also": [
+        {
+          "name": "Annika Randhawa",
+          "firm": "White & Case"
+        }
+      ],
+      "evidence": "Firm page spelling."
+    },
+    {
+      "keep": {
+        "name": "Himani Singh Sood",
+        "firm": "HSA Advocates"
+      },
+      "also": [
+        {
+          "name": "Himani Singh",
+          "firm": "HSA Advocates"
+        }
+      ],
+      "evidence": "Firm page."
+    },
+    {
+      "keep": {
+        "name": "S. Harish",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Harish S",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Firm page."
+    }
   ],
   "role": [
-    {"name": "Erin Malone-Shkurkin", "firm": "Wilson Sonsini Goodrich & Rosati", "role": "Associate",
-     "evidence": "https://www.wsgr.com/en/people/erin-malone-shkurkin.html (search-indexed copy, checked 2026-12-20); the Bar & Bench article says Partner."}
+    {
+      "name": "Erin Malone-Shkurkin",
+      "firm": "Wilson Sonsini Goodrich & Rosati",
+      "role": "Associate",
+      "evidence": "https://www.wsgr.com/en/people/erin-malone-shkurkin.html (search-indexed copy, checked 2026-12-20); the Bar & Bench article says Partner."
+    },
+    {
+      "name": "Adoksh Shastry",
+      "firm": "AZB & Partners",
+      "role": "Counsel",
+      "evidence": "AZB bio"
+    },
+    {
+      "name": "Aman Jain",
+      "firm": "AZB & Partners",
+      "role": "Counsel",
+      "evidence": "AZB resume"
+    },
+    {
+      "name": "Pavithra Thammaiah",
+      "firm": "Khaitan & Co",
+      "role": "Counsel",
+      "evidence": "Firm bio"
+    },
+    {
+      "name": "Anirud Sudarsan",
+      "firm": "Cyril Amarchand Mangaldas",
+      "role": "Partner",
+      "evidence": "Firm bio"
+    },
+    {
+      "name": "Khusboo Agarwal",
+      "firm": "Khaitan & Co",
+      "role": "Counsel",
+      "evidence": "Firm bio"
+    },
+    {
+      "name": "Prathiksha Panduranga",
+      "firm": "Khaitan & Co",
+      "role": "Counsel",
+      "evidence": "Firm bio"
+    }
   ]
 }
