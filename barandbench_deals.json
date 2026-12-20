@@ -16325,15 +16325,6 @@
       "Desai & Diwanji"
     ],
     "transaction_types": [],
-    "deal_value": {
-      "raw": "₹ 10",
-      "currency": "INR",
-      "amount": 10,
-      "amount_inr": 10,
-      "approx": false,
-      "fx_asof": null,
-      "source": "body"
-    },
     "people": [
       {
         "name": "Tushar Dey",
@@ -17948,15 +17939,6 @@
     "transaction_types": [
       "IPO"
     ],
-    "deal_value": {
-      "raw": "INR 5",
-      "currency": "INR",
-      "amount": 5,
-      "amount_inr": 5,
-      "approx": false,
-      "fx_asof": null,
-      "source": "body"
-    },
     "people": [
       {
         "name": "Albin Thomas",
@@ -30814,15 +30796,6 @@
     "transaction_types": [
       "QIP"
     ],
-    "deal_value": {
-      "raw": "₹ 2",
-      "currency": "INR",
-      "amount": 2,
-      "amount_inr": 2,
-      "approx": false,
-      "fx_asof": null,
-      "source": "body"
-    },
     "people": [
       {
         "name": "Madhurima Mukherjee Saha",

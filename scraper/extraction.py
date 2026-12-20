@@ -1118,6 +1118,28 @@ def parse_money(text):
     }
 
 
+# Money that sits in a deal sentence but is not the deal: a share's face value, a
+# party's assets under management or market capitalisation.
+_NOT_DEAL_BEFORE = re.compile(
+    r"(?:face value(?:\s+of)?|(?:assets under management|\bAUM\)?|market cap(?:itali[sz]ation)?)"
+    r"\s+(?:of\s+)?(?:(?:more than|over|about|approximately|around)\s+)?)\s*$", re.I)
+_NOT_DEAL_AFTER = re.compile(
+    r"^\s*(?:(?:in|of)\s+)?(?:assets under management|AUM\b)|^\s*(?:/-)?\s*each\b", re.I)
+
+
+def _deal_money(text):
+    """parse_money, skipping figures that describe something other than the deal."""
+    while True:
+        hit = parse_money(text)
+        if not hit:
+            return None
+        at = text.find(hit["raw"])
+        end = at + len(hit["raw"])
+        if not (_NOT_DEAL_BEFORE.search(text[:at]) or _NOT_DEAL_AFTER.search(text[end:])):
+            return hit
+        text = text[:at] + "[x]" + text[end:]
+
+
 def extract_deal_value(headline, paragraphs):
     """Deal size, preferring the headline.
 
@@ -1135,7 +1157,7 @@ def extract_deal_value(headline, paragraphs):
     for para in paragraphs[:4]:
         if not DEAL_SENTENCE.search(para):
             continue
-        hit = parse_money(para)
+        hit = _deal_money(para)
         if hit:
             hit["source"] = "body"
             return hit

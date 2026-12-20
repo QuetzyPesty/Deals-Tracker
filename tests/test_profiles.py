@@ -41,4 +41,18 @@ assert not [p["name"] for p in people if is_non_person_name(p["name"])]
 kashish = [p for p in people if p["name"] == "Kashish Gupta"]
 assert [p["firm"] for p in kashish] == ["Khaitan & Co"] and len(kashish[0]["deals"]) == 3, kashish
 assert [p["role"] for p in people if p["name"] == "Erin Malone-Shkurkin"] == ["Associate"]
+# money that is not the deal size
+from extraction import extract_deal_value  # noqa: E402
+for text, want in [
+        ("A trust bank with assets under management (AUM) of more than USD 800 billion, on its investment.", None),
+        ("The deal gives access to a business with approximately Rs 280 crore in assets under management.", None),
+        ("IPO of equity shares of face value of INR 2 each, aggregating up to INR 5,000 million.", "up to INR 5,000 million"),
+        ("The acquisition was for ₹280 crore.", "₹280 crore")]:
+    got = extract_deal_value("A advises B", [text])
+    assert (got and got["raw"]) == want, (text, got)
+
+# education attaches on name and firm, and Hogan Lovells is one firm
+education = json.loads((ROOT / "education.json").read_text())["people"]
+assert len([p for p in people if p.get("education")]) >= 0.9 * len(education)
+assert not [p for p in people if p["firm"] == "Hogan Lovells"]
 print("ok")

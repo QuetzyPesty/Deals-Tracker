@@ -1854,11 +1854,11 @@
       "Siddharth Melepurath"
     ],
     "deal_value": {
-      "raw": "INR 2",
+      "raw": "up to INR 5,000.00 million",
       "currency": "INR",
-      "amount": 2,
-      "amount_inr": 2,
-      "approx": false,
+      "amount": 5000000000,
+      "amount_inr": 5000000000,
+      "approx": true,
       "fx_asof": null,
       "source": "body"
     }
@@ -3801,16 +3801,7 @@
       "Anand Kumar",
       "Mohak Agarwal",
       "Rishab Taori"
-    ],
-    "deal_value": {
-      "raw": "INR 5",
-      "currency": "INR",
-      "amount": 5,
-      "amount_inr": 5,
-      "approx": false,
-      "fx_asof": null,
-      "source": "body"
-    }
+    ]
   },
   {
     "headline": "Cyril Amarchand Mangaldas Advised PVR INOX On 2.11% Equity Share Buyback",
@@ -10550,16 +10541,7 @@
       "Abhishek Kalra",
       "Ayushi Toshniwal",
       "Vivaik Sharma"
-    ],
-    "deal_value": {
-      "raw": "more than USD 800 billion",
-      "currency": "USD",
-      "amount": 800000000000,
-      "amount_inr": 70400000000000,
-      "approx": true,
-      "fx_asof": "2026-09-01",
-      "source": "body"
-    }
+    ]
   },
   {
     "headline": "Trilegal Advised Meganet Technologies Global On Proposed INR 7,400 Million IPO",

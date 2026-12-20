@@ -989,16 +989,7 @@
       "Khaitan & Co",
       "Corporate Transaction",
       "Deal News India"
-    ],
-    "deal_value": {
-      "raw": "approximately Rs 280 crore",
-      "currency": "INR",
-      "amount": 2800000000,
-      "amount_inr": 2800000000,
-      "approx": true,
-      "fx_asof": null,
-      "source": "body"
-    }
+    ]
   },
   {
     "headline": "Dua Associates advises Odyssey Energy Solutions Procure VI Pvt. Ltd. on EUR 7 million ECB from BIO",
