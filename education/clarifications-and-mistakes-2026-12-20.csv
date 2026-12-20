@@ -1,0 +1,48 @@
+type,name,tracker_firm,what_we_found,source_basis
+Possibly moved firm,Akshay Bhargav,JSA Advocates & Solicitors,An Akshay Bhargav moved from Khaitan to CAM in 2021; no JSA profile found,News of move
+Moved firm,Ankita Kumar,Shardul Amarchand Mangaldas & Co,Now at Cyril Amarchand Mangaldas,See education-lookup-100-list-2026-12-20.csv
+Moved firm,Anshuman Bharadwaj,AZB & Partners,Now at Cyril Amarchand Mangaldas,See education-lookup-100-list-2026-12-20.csv
+Moved firm,Anchal Dhir,Cyril Amarchand Mangaldas and Anagram Partners,Listed at both firms in the tracker; she moved,News
+Moved firm,Apoorva Murali,Shardul Amarchand Mangaldas & Co,Reportedly moved to Trilegal,News
+Moved firm,Bhupendra Verma,Cyril Amarchand Mangaldas,Moved to AZB & Partners,News
+Moved firm,Keith Hallam,White & Case,Now at Freshfields,Legal Business
+Moved firm,Aayush Kumar,Argus Partners,Current firm Trilegal,Profile matched in partner_reconciliation.csv
+Moved firm,Swathi Girimaji,Bharucha & Partners,Current firm S&R Associates,Firm page
+Moved firm,Abhilash Pillai,Cyril Amarchand Mangaldas,Current firm Trilegal,Profile matched in partner_reconciliation.csv
+Moved firm,Ajay Sawhney,Cyril Amarchand Mangaldas,Current firm AZB & Partners,Profile matched in partner_reconciliation.csv
+Moved firm,Radhika Iyer,S&R Associates,Current firm Khaitan & Co,Profile matched in partner_reconciliation.csv
+Probably wrong firm,Chris Gorman,JSA Advocates & Solicitors,No link to JSA found,Searches
+Probably wrong firm,Doug Cogen,JSA Advocates & Solicitors,No link to JSA found,Searches
+Probably wrong firm,Dominik Rompza,AZB & Partners,Only person by this name is at Noerr,Searches
+Probably wrong firm,David Mkhitarian,Phoenix Legal,No link to Phoenix Legal found,Searches
+Role differs,Adoksh Shastry,AZB & Partners,Bio says Counsel; tracker has partner level,AZB bio
+Role differs,Aman Jain,AZB & Partners,Resume says Counsel; tracker has partner level,AZB resume
+Role differs,Erin Malone-Shkurkin,Wilson Sonsini,Bio says associate; tracker has partner,Firm bio
+Role differs,Pavithra Thammaiah,Khaitan & Co,Bio says Counsel; tracker says Partner,Firm bio
+Role differs,Anirud Sudarsan,Cyril Amarchand Mangaldas,Bio says Partner; tracker says Principal Associate,Firm bio
+Role differs,Khusboo Agarwal,Khaitan & Co,Bio says Counsel; tracker says Principal Associate,Firm bio
+Role differs,Prathiksha Panduranga,Khaitan & Co,Bio says Counsel; tracker says Principal Associate,Firm bio
+Role unclear,Ishita Mathur,S&R Associates,Listed under Partners & Counsel with no designation; tracker says Counsel,Firm page
+Role unclear,Mohnish Mathew,S&R Associates,Listed under Partners & Counsel with no designation; tracker says Counsel,Firm page
+Duplicate entry,Bharat Budholia / Bharat V Budholia,,Same person entered twice,Tracker
+Duplicate entry,Gauri Chabbra / Gauri Chabbria / Gauri Chhabra,Trilegal,Same person entered three times,Tracker + firm page
+Duplicate entry,K. S. Bhargava / KS Bhargava,Shardul Amarchand Mangaldas & Co,Same person entered twice,Tracker + firm page
+Duplicate entry,Kartikeya Prakash / Kumar Kartikeya Prakash,Khaitan & Co,Same person entered twice,Tracker + firm page
+Duplicate entry,Bhoumick Vaidya / Bhoumik Vaidya,Shardul Amarchand Mangaldas & Co,Same person entered twice,Tracker
+Duplicate entry,Dnyanraj Desai / Dyanraj Desai,Shardul Amarchand Mangaldas & Co,Same person entered twice,Tracker
+Duplicate entry,Ajay Sawhney,,Two tracker entries,Tracker
+Name differs,Annika Randhawa,White & Case,Firm spells it Anneka Randhawa,Firm page
+Name differs,Himani Singh,HSA Advocates,Firm lists Himani Singh Sood,Firm page
+Name differs,Harish S,Cyril Amarchand Mangaldas,Firm lists S. Harish,Firm page
+Name differs,Aravind Karunakaran,DSK Legal,Matched to DSK profile "K Aravind" via that page's own link,Firm page
+Source conflict,Aarthi Sivanandh,(not in tracker),Degree years 2000/2001 on AZB bio vs 2001/2002 on Bar & Bench,Two sources
+Source conflict,Farhana Merchant Malik,Dentons Link Legal,GLC year 1998 on Bar & Bench vs 1999 on old JSA profile,Two sources
+Less certain,Ganesh Rao,Trilegal,2007 graduation year from a profile matched through his AZB history,Conventus Law
+Less certain,Jeroen Smits,Linklaters,Education from his former Stibbe page linked through Chambers,Stibbe page
+Less certain,Keshav Pareek,Saraf and Partners,Degree reads B.A./B.Sc. LL.B.; unclear which,Firm PDF
+Less certain,Harman Singh Sandhu,Shardul Amarchand Mangaldas & Co,Same PDF names his KCL LL.M. two different ways,Firm PDF
+Less certain,Amandeep Singh Virk,JSA Advocates & Solicitors,Only bio found is from 2020,Firm bio
+Not applied,Aditya Singh,Dentons Link Legal,HNLU per Legally India and Bar & Bench but firm page did not load,News
+Note,Alok Sonkar,,His NLSIU degree is an LL.M.; first degree is Lucknow University,Firm bio
+Unconfirmed,Legally India mail address,,contact@legallyindia.com rebuilt from a partly hidden address on the contact page,Contact page
+Not applied,61 low-confidence matches,,Same name at a different firm; likely different people,partner_reconciliation.csv
