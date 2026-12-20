@@ -27,6 +27,8 @@ vanilla-JS HTML template, Playwright for browser tests. No JS build step.
 - `local_tools/` — gitignored local NER experiments; never commit.
 - `STATE.md` — task ledger.
 
+See `SPEC.md` for what the page must do.
+
 ## Commands
 - Rebuild: `python3 build_directory.py && python3 render_html.py`
 - Browser tests: `npx playwright test` (serves the repo on port 4174)

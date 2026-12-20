@@ -846,6 +846,9 @@ def main():
                 {
                     "headline": headline,
                     "client": effective_client,
+                    # the article's own sentence names this person's client, as
+                    # opposed to the one client taken from the headline
+                    **({"client_confirmed": True} if client_override else {}),
                     "url": url,
                     "source": source,
                     **({"published_at": published_at[:10]} if published_at else {}),

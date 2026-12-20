@@ -1,0 +1,22 @@
+# Brag-Brag: what it must do
+
+A public directory of lawyers and firms on Indian deals, built from legal news.
+Readers find people, see what they worked on, and compare firms. A missed name
+is acceptable; a wrong attribution is not.
+
+## Flows and acceptance criteria
+1. Search by name, firm or client.
+2. Typing filter words (school, role, practice, deal type, firm, period) offers
+   to turn them into filters; Enter applies them. Other words stay a text search.
+3. Ready-made views apply a set of filters in one click.
+4. Only practice area, role and firms show by default; the rest sit under
+   "More filters", which opens itself when one of them is on.
+5. Active filters show above the list and can each be removed.
+6. A profile shows frequent teammates and other firms on the same deals.
+7. Two firms can be compared side by side; partial data shows its coverage.
+8. A client map lists clients, and for each the firms and partners on its deals,
+   separating firms known to have acted for it from others on the deal.
+9. Filters, view and choices survive a reload.
+
+## Out of scope for now
+Leaderboard. Ranking anyone's ability.

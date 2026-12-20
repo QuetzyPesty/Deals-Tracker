@@ -178,6 +178,7 @@ test('a malformed size hash is ignored rather than breaking the page', async ({ 
 
 test('both thumbs can be grabbed with a real mouse drag', async ({ page }) => {
   await page.goto('/index.html');
+  await page.locator('#moreFiltersBtn').click();
   await page.locator('.size-track').scrollIntoViewIfNeeded();
   const box = await page.locator('.size-track').boundingBox();
   const y = box.y + box.height / 2;
@@ -276,6 +277,7 @@ test('"reported within" filter keeps only people with a deal in the window, pers
   await page.goto('/index.html');
   await page.evaluate(() => { state.recencyDays = 0; });
   const total = await page.evaluate(() => PEOPLE.length);
+  await page.locator('#moreFiltersBtn').click();
   await page.locator('[data-recency="365"]').click();
   const r = await page.evaluate(() => ({
     shown: [...document.querySelectorAll('.person-row')].map(e => +e.getAttribute('data-id')),
@@ -408,4 +410,76 @@ test('law school filter and sort use recorded education; both survive reload', a
 
   await page.evaluate(() => document.querySelector('.person-row').click());
   await expect(page.locator('.education')).toContainText(school);
+});
+
+test('typed filter words become filters, removable, and survive reload', async ({ page }) => { // SPEC 2, 5, 9
+  await page.goto('/index.html');
+  await page.locator('#search').fill('NLSIU partner private equity');
+  await expect(page.locator('#searchSuggest')).toContainText('Law school: NLSIU Bangalore');
+  await page.locator('#search').press('Enter');
+  await expect(page.locator('#search')).toHaveValue('');
+  await expect(page.locator('.active-tags')).toContainText('Private Equity & Venture Capital');
+  await page.reload();
+  expect(await page.evaluate(() => PEOPLE.filter(matchesFilters).every(p =>
+    p.education.school === 'NLSIU Bangalore' && /Partner/.test(p.role_bucket)))).toBe(true);
+  await expect(page.locator('#moreFilters')).toBeVisible();
+  const before = await page.locator('.active-tags .chip').count();
+  await page.evaluate(() => document.querySelector('.active-tags .chip').click());
+  await expect(page.locator('.active-tags .chip')).toHaveCount(before - 1);
+});
+
+test('ready-made views and the folded More filters group', async ({ page }) => { // SPEC 3, 4
+  await page.goto('/index.html');
+  await expect(page.locator('#moreFilters')).toBeHidden();
+  await page.locator('[data-preset="ipo"]').click();
+  await expect(page.locator('.active-tags')).toContainText('IPO');
+  expect(await page.evaluate(() => PEOPLE.filter(matchesFilters).every(p => p.transaction_types.includes('IPO')))).toBe(true);
+  await page.locator('[data-preset="busy"]').click();
+  const counts = await page.locator('.person-row .deal-count b').allInnerTexts();
+  expect(counts.map(Number)).toEqual(counts.map(Number).sort((a, b) => b - a));
+  await expect(page.locator('.active-tags .chip')).toHaveCount(1);
+});
+
+test('profile lists teammates; compare and clients views work and survive reload', async ({ page }) => { // SPEC 6-9
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  page.on('console', m => m.type() === 'error' && errors.push(m.text()));
+  await page.goto('/index.html');
+  await page.evaluate(() => document.querySelector('.person-row').click());
+  await expect(page.locator('#teammates [data-person]').first()).toBeVisible();
+  const mate = await page.locator('#teammates [data-person] span').first().innerText();
+  await page.evaluate(() => document.querySelector('#teammates [data-person]').click());
+  await expect(page.locator('aside.detail .name')).toHaveText(mate);
+
+  await page.locator('#view-compare').click();
+  await page.selectOption('#cmpA', 'Trilegal');
+  await page.selectOption('#cmpB', 'AZB & Partners');
+  await page.reload();
+  await expect(page.locator('#cmpA')).toHaveValue('Trilegal');
+  await expect(page.locator('#cmpB')).toHaveValue('AZB & Partners');
+  await expect(page.locator('table.compare tbody tr')).toHaveCount(9);
+
+  await page.locator('#view-clients').click();
+  await expect(page.locator('[data-client]').first()).toBeVisible();
+  expect(await page.evaluate(() => CLIENTS.some(c => /lead managers|selling shareholders/i.test(c.name)))).toBe(false);
+  await page.evaluate(() => document.querySelector('[data-client]').click());
+  const name = await page.locator('#clientDetail h3').innerText();
+  await page.reload();
+  await expect(page.locator('#clientDetail h3')).toHaveText(name);
+  expect(errors).toEqual([]);
+});
+
+test('names are not read as firm filters, and the header fits narrow screens', async ({ page }) => {
+  await page.goto('/index.html');
+  const kinds = q => page.evaluate(q => parseSearch(q).tokens.map(t => t.kind), q);
+  expect(await kinds('Cyril Shroff')).toEqual([]);
+  expect(await kinds('Sam Mathew')).toEqual([]);
+  expect(await kinds('SAM partners')).toEqual(['firm', 'role']);
+  for (const width of [1280, 390]) {
+    await page.setViewportSize({ width, height: 800 });
+    for (const view of ['person', 'compare', 'clients']) {
+      await page.evaluate(v => setView(v), view);
+      await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+    }
+  }
 });
