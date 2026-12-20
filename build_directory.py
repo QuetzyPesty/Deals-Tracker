@@ -246,7 +246,8 @@ def normalize_name(name):
     name = re.sub(r"\s+", " ", name).strip()
     # strip stray leading/trailing punctuation artifacts from truncated snippets
     name = name.strip(" .,;:-")
-    return name
+    # "and Rajdeep Mukherjee", "Trainees Roshan Bali": list words, not names
+    return re.sub(r"^(?:and|trainees)\s+", "", name, flags=re.I)
 
 
 ROLE_RANK = {
@@ -845,6 +846,9 @@ def main():
                 {
                     "headline": headline,
                     "client": effective_client,
+                    # the article's own sentence names this person's client, as
+                    # opposed to the one client taken from the headline
+                    **({"client_confirmed": True} if client_override else {}),
                     "url": url,
                     "source": source,
                     **({"published_at": published_at[:10]} if published_at else {}),

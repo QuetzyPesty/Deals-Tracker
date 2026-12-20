@@ -10,8 +10,8 @@ from extraction import extract_people, is_non_person_name  # noqa: E402
 
 NOT_PEOPLE = ["Advised Broker", "Advised ICICI Securities", "Advised IHH Healthcare Berhad",
               "Advised Kotak", "Advised SKKY Desserts", "Advised Selling Shareholder",
-              "Advised Selling Shareholders", "IIFL Capital", "Axis Capital", "JM Financial"]
-PEOPLE = ["Kashish Gupta", "Bhanusri S.", "Erin Malone-Shkurkin", "Chris Dias"]
+              "Advised Selling Shareholders", "IIFL Capital", "Axis Capital", "JM Financial", "Assessment Trainee Lavanya"]
+PEOPLE = ["Kashish Gupta", "Bhanusri S.", "Erin Malone-Shkurkin", "Chris Dias", "Lavanya Jha"]
 for n in NOT_PEOPLE:
     assert is_non_person_name(n), n
 for n in PEOPLE:

@@ -58,12 +58,12 @@
     font-family: "Segoe UI", Roboto, system-ui, -apple-system, sans-serif;
     overflow:hidden;
   }
-  #app{ display:grid; grid-template-columns: 280px 1fr; grid-template-rows: auto 1fr; height:100vh; }
+  #app{ display:grid; grid-template-columns: 280px minmax(0,1fr); grid-template-rows: auto 1fr; height:100vh; }
   #app.detail-open{ grid-template-columns: 280px 1fr minmax(320px,420px); }
 
   header.top{
     grid-column: 1 / -1;
-    display:flex; align-items:center; gap:16px;
+    display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px; min-width:0;
     padding:14px 24px;
     background:var(--surface-1);
     box-shadow: var(--elev-2);
@@ -77,10 +77,10 @@
   header.top .wordmark .dot{ color:var(--accent); }
   header.top .stats{
     font-size:12.5px; color:var(--on-surface-var);
-    white-space:nowrap;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis; min-width:0; flex:1 1 200px;
   }
   header.top .search-wrap{
-    flex:1; max-width:520px; position:relative;
+    flex:1 1 220px; max-width:520px; position:relative;
   }
   header.top input[type=search]{
     width:100%; padding:10px 40px 10px 40px;
@@ -140,9 +140,10 @@
   }
   header.top .view-toggle{
     display:flex; background:var(--surface-2); border-radius:20px; padding:3px;
+    max-width:100%; overflow-x:auto;
   }
   header.top .view-toggle button{
-    border:none; background:transparent; padding:7px 14px; border-radius:16px;
+    border:none; background:transparent; padding:7px 14px; border-radius:16px; white-space:nowrap;
     font-size:12.5px; font-weight:600; cursor:pointer; color:var(--on-surface-var);
     transition: background .2s var(--md-easing), color .2s var(--md-easing);
   }
@@ -425,6 +426,26 @@
     .verdict-badge.verdict-same{ background:#1e5c1e; color:#c8ecc8; }
     .verdict-badge.verdict-diff{ background:#7a1f1f; color:#f6d6d6; }
   }
+  .search-suggest{ position:absolute; top:calc(100% + 4px); left:0; right:0; z-index:15; }
+  .search-suggest button{ width:100%; text-align:left; padding:8px 14px; border-radius:12px; border:1px solid var(--outline);
+    background:var(--surface-2); color:var(--on-surface); font-size:12px; cursor:pointer; box-shadow:var(--elev-4); }
+  .search-suggest b{ margin-right:6px; }
+  .active-tags{ display:flex; flex-wrap:wrap; gap:6px; padding:8px 4px; }
+  #app.analytics-view{ grid-template-columns:1fr; }
+  #app.analytics-view.detail-open{ grid-template-columns:1fr minmax(320px,420px); }
+  #app.analytics-view nav.rail, #app.analytics-view .mobile-filters-btn{ display:none; }
+  .analytics{ max-width:860px; margin:0 auto; padding:12px 8px 40px; }
+  .analytics input[type=search], .analytics select{ width:100%; padding:8px 10px; border-radius:10px; border:1px solid var(--outline);
+    background:var(--surface-2); color:var(--on-surface); font:inherit; font-size:13px; }
+  table.compare{ width:100%; border-collapse:collapse; table-layout:fixed; font-size:13px; }
+  table.compare th, table.compare td{ text-align:left; vertical-align:top; padding:8px; border-bottom:1px solid var(--outline); overflow-wrap:anywhere; }
+  table.compare th{ width:26%; font-weight:600; font-size:12px; }
+  .analytics i, .note{ font-style:normal; font-size:11.5px; color:var(--on-surface-var); }
+  .link-row{ display:flex; justify-content:space-between; gap:10px; width:100%; padding:7px 4px; border:0; border-bottom:1px solid var(--outline);
+    background:none; color:var(--on-surface); font:inherit; font-size:12.5px; text-align:left; cursor:pointer; }
+  .link-row.plain{ cursor:default; }
+  .link-row span:last-child{ color:var(--on-surface-var); white-space:nowrap; }
+  .link-btn{ border:0; background:none; color:var(--accent); cursor:pointer; padding:0; }
   .school{ font-size:11.5px; color:var(--on-surface-var); }
   .education{ font-size:12.5px; line-height:1.5; margin-bottom:14px; }
   .education h4{ margin:0 0 4px; }
@@ -443,7 +464,7 @@
   ::-webkit-scrollbar-track{ background:transparent; }
 
   @media (max-width: 860px){
-    #app, #app.detail-open{ grid-template-columns: 1fr; }
+    #app, #app.detail-open, #app.analytics-view, #app.analytics-view.detail-open{ grid-template-columns: minmax(0,1fr); }
     .mobile-filters-btn{ display:flex; }
     header.top .stats{ display:none; }
     nav.rail{
@@ -492,13 +513,16 @@
     </button>
     <div class="search-wrap">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-      <input id="search" type="search" placeholder="Search by name, firm, or client…">
+      <input id="search" type="search" placeholder="Search, or try “NLSIU partner private equity”">
       <button class="search-clear-btn" id="searchClearBtn" title="Clear search">✕</button>
+      <div class="search-suggest" id="searchSuggest" hidden></div>
     </div>
     <div class="view-toggle">
       <button id="view-person" class="active">By person</button>
       <button id="view-firm">By firm</button>
       <button id="view-hier">Firm hierarchy</button>
+      <button id="view-compare">Compare firms</button>
+      <button id="view-clients">Clients</button>
     </div>
     <div class="stats" id="stats"></div>
   </header>
@@ -532,7 +556,10 @@ function initials(name){
 }
 
 let state = {
-  view: 'person', // 'person' | 'firm'
+  view: 'person', // 'person' | 'firm' | 'hier' | 'compare' | 'clients'
+  showMore: false,         // the "More filters" group in the rail
+  cmpA: null, cmpB: null,  // firms being compared
+  client: null, clientQuery: '',
   query: '',
   firmFilter: null,
   practiceFilterSet: null, // single practice area when drilling into a firm's rail subitem (kept exclusive with practiceFilters below)
@@ -773,6 +800,9 @@ function sortPeople(list){
   // Most recent deal: by the newest date any of the person's deals was
   // reported. People with no dated deal keep their relative order after
   // everyone who has one.
+  if(state.sortBy === 'active90'){
+    return list.slice().sort((a,b)=> recentDealCount(b)-recentDealCount(a) || b.deals.length-a.deals.length);
+  }
   // Law school A-Z; people with none recorded come last.
   if(state.sortBy === 'school'){
     return list.slice().sort((a,b)=>{
@@ -824,6 +854,41 @@ function renderRail(){
     Clear filters${activeCount ? `<span class="badge">${activeCount}</span>` : ''}
   </button></div>`;
 
+  html += `<div class="rail-section-head"><h3>Views</h3></div><div class="chip-row">${PRESETS.map(([k,label])=>
+    `<button class="chip" data-preset="${k}">${esc(label)}</button>`).join('')}</div>`;
+
+  const filterSections = [
+    {key:'practice', title:'Practice area', items:ALL_PRACTICE, selected:state.practiceFilters, attr:'data-practice-chip', excludeKey:'practice'},
+    {key:'role', title:'Role', items:ALL_ROLES, selected:state.roleFilters, attr:'data-role', excludeKey:'role'},
+    {key:'school', title:'Law school', items:ALL_SCHOOLS, selected:state.schoolFilters, attr:'data-school', excludeKey:'school'},
+    {key:'txn', title:'Transaction type', items:ALL_TXN, selected:state.txnFilters, attr:'data-txn', excludeKey:'txn'},
+  ];
+  const section = sec=>{
+    const collapsed = state.collapsedSections.has(sec.key);
+    html += `<div class="rail-section-head"><h3>${esc(sec.title)}</h3>
+      <button class="expand-all-btn ${collapsed?'collapsed':''}" data-toggle-section="${sec.key}" title="${collapsed?'Expand':'Collapse'}">
+        <span class="arrow">▾</span>
+      </button></div>`;
+    if(!collapsed){
+      const pool = PEOPLE.filter(countsExcluding(sec.excludeKey));
+      const liveCounts = {};
+      pool.forEach(p=>{
+        const values = sec.key==='role' ? [p.role_bucket] : sec.key==='school' ? [schoolOf(p)] : sec.key==='txn' ? p.transaction_types : p.practice_areas;
+        (values||[]).forEach(v=>{ if(v) liveCounts[v] = (liveCounts[v]||0)+1; });
+      });
+      html += `<div class="chip-row">${sec.items.map(v=>{
+        const live = liveCounts[v] || 0;
+        return `<button class="chip ${sec.selected.has(v)?'active':''}" ${sec.attr}="${escAttr(v)}" style="${live||sec.selected.has(v)?'':'opacity:.45'}">${esc(v)} <span style="opacity:.65;font-size:10px;">${live}</span></button>`;
+      }).join('')}</div>`;
+    }
+  };
+  filterSections.filter(x=>x.key === 'practice' || x.key === 'role').forEach(section);
+
+  // everything else stays folded away unless asked for, or in use
+  const inUse = state.schoolFilters.size + state.txnFilters.size + (sizeFilterActive()?1:0) + (recencyFilterActive()?1:0);
+  const showMore = state.showMore || inUse > 0;
+  html += `<div class="rail-section-head"><button class="chip ${showMore?'active':''}" id="moreFiltersBtn" aria-expanded="${showMore}">
+    ${showMore?'▾':'▸'} More filters${inUse ? ` (${inUse} on)` : ''}</button></div><div id="moreFilters" ${showMore?'':'hidden'}>`;
   {
     const collapsed = state.collapsedSections.has('size');
     html += `<div class="rail-section-head"><h3>Deal size</h3>
@@ -864,6 +929,9 @@ function renderRail(){
     }
   }
 
+  filterSections.filter(x=>x.key === 'school' || x.key === 'txn').forEach(section);
+  html += `</div>`;
+
   html += `<div class="rail-section-head"><h3>Firms</h3>
     <button class="expand-all-btn ${allExpanded?'':'collapsed'}" id="expandAllFirms" title="${allExpanded?'Collapse all':'Expand all'}">
       <span class="arrow">▾</span>${allExpanded?'Collapse all':'Expand all'}
@@ -885,32 +953,6 @@ function renderRail(){
         html += `<div class="rail-subitem ${active?'active':''}" data-firm="${escAttr(f)}" data-practice="${escAttr(g.area)}">
           <span class="dash">–</span>${esc(g.area)}<span class="count">${g.person_ids.length}</span></div>`;
       });
-    }
-  });
-
-  const filterSections = [
-    {key:'practice', title:'Practice area', items:ALL_PRACTICE, selected:state.practiceFilters, attr:'data-practice-chip', excludeKey:'practice'},
-    {key:'role', title:'Role', items:ALL_ROLES, selected:state.roleFilters, attr:'data-role', excludeKey:'role'},
-    {key:'school', title:'Law school', items:ALL_SCHOOLS, selected:state.schoolFilters, attr:'data-school', excludeKey:'school'},
-    {key:'txn', title:'Transaction type', items:ALL_TXN, selected:state.txnFilters, attr:'data-txn', excludeKey:'txn'},
-  ];
-  filterSections.forEach(sec=>{
-    const collapsed = state.collapsedSections.has(sec.key);
-    html += `<div class="rail-section-head"><h3>${esc(sec.title)}</h3>
-      <button class="expand-all-btn ${collapsed?'collapsed':''}" data-toggle-section="${sec.key}" title="${collapsed?'Expand':'Collapse'}">
-        <span class="arrow">▾</span>
-      </button></div>`;
-    if(!collapsed){
-      const pool = PEOPLE.filter(countsExcluding(sec.excludeKey));
-      const liveCounts = {};
-      pool.forEach(p=>{
-        const values = sec.key==='role' ? [p.role_bucket] : sec.key==='school' ? [schoolOf(p)] : sec.key==='txn' ? p.transaction_types : p.practice_areas;
-        (values||[]).forEach(v=>{ if(v) liveCounts[v] = (liveCounts[v]||0)+1; });
-      });
-      html += `<div class="chip-row">${sec.items.map(v=>{
-        const live = liveCounts[v] || 0;
-        return `<button class="chip ${sec.selected.has(v)?'active':''}" ${sec.attr}="${escAttr(v)}" style="${live||sec.selected.has(v)?'':'opacity:.45'}">${esc(v)} <span style="opacity:.65;font-size:10px;">${live}</span></button>`;
-      }).join('')}</div>`;
     }
   });
 
@@ -945,6 +987,15 @@ function renderRail(){
       renderAll();
       persistStateToHash();
     });
+  });
+
+  rail.querySelectorAll('[data-preset]').forEach(el=>el.addEventListener('click', ()=>{
+    applyPreset(el.dataset.preset);
+    closeMobileFilters();
+  }));
+  document.getElementById('moreFiltersBtn').addEventListener('click', ()=>{
+    state.showMore = document.getElementById('moreFilters').hidden;
+    renderRail();
   });
 
   const clearBtn = document.getElementById('clearFiltersBtn');
@@ -1051,6 +1102,10 @@ function personRowHtml(p){
         const t = lastDealDate(p);
         return t ? `<b>${esc(fmtDate(t))}</b>last deal` : `<b class="unreported">—</b>no date`;
       }
+      if(state.sortBy === 'active90'){
+        const n = recentDealCount(p);
+        return `<b>${n}</b>in 90 days`;
+      }
       if(state.sortBy !== 'largest' && state.sortBy !== 'total') {
         return `<b>${p.deals.length}</b>deal${p.deals.length===1?'':'s'}`;
       }
@@ -1070,6 +1125,7 @@ function sortControlHtml(){
     <select id="sortSelect">
       <option value="deals" ${state.sortBy==='deals'?'selected':''}>Most deals</option>
       <option value="recent" ${state.sortBy==='recent'?'selected':''}>Most recent deal</option>
+      <option value="active90" ${state.sortBy==='active90'?'selected':''}>Most deals, last 90 days</option>
       <option value="name" ${state.sortBy==='name'?'selected':''}>Name (A–Z)</option>
       <option value="firm" ${state.sortBy==='firm'?'selected':''}>Firm size</option>
       <option value="school" ${state.sortBy==='school'?'selected':''}>Law school (A–Z)</option>
@@ -1129,6 +1185,15 @@ function hierFirmHtml(f, members, open){
 }
 
 function renderList(){
+  const analytics = state.view === 'compare' || state.view === 'clients';
+  document.getElementById('app').classList.toggle('analytics-view', analytics);
+  if(state.view === 'compare') return renderCompare();
+  if(state.view === 'clients') return renderClients();
+  renderPeople();
+  renderActiveTags();
+}
+
+function renderPeople(){
   const list = document.getElementById('list');
   const filtered = PEOPLE.filter(matchesFilters);
 
@@ -1325,6 +1390,8 @@ function renderDetail(){
     html += `<h4>Clients</h4><div>${p.clients.map(c=>`<span class="client-pill">${esc(c)}</span>`).join('')}</div>`;
   }
 
+  html += workedWithHtml(p);
+
   html += `<h4>Deal history</h4>`;
   // Biggest reported first; the unreported keep their own order at the end.
   p.deals.slice().sort((a,b)=>{
@@ -1352,6 +1419,7 @@ function renderDetail(){
 
   html += `</div>`;
   aside.innerHTML = html;
+  wirePersonLinks(aside);
   document.getElementById('closeDetail').addEventListener('click', ()=>{
     state.selectedId = null;
     renderList();
@@ -1405,8 +1473,11 @@ const searchClearBtn = document.getElementById('searchClearBtn');
 function updateSearchClearBtn(){
   searchClearBtn.classList.toggle('visible', !!state.query);
 }
+searchInput.addEventListener('keydown', (e)=>{ if(e.key === 'Enter'){ e.preventDefault(); applySearch(); } });
 searchInput.addEventListener('input', (e)=>{
+  if(state.view === 'compare' || state.view === 'clients') setView('person');
   state.query = e.target.value;
+  renderSuggestion();
   updateSearchClearBtn();
   renderRail(); // counts depend on the query too
   renderList();
@@ -1414,6 +1485,7 @@ searchInput.addEventListener('input', (e)=>{
   persistStateToHash();
 });
 searchClearBtn.addEventListener('click', ()=>{
+  document.getElementById('searchSuggest').hidden = true;
   state.query = '';
   searchInput.value = '';
   updateSearchClearBtn();
@@ -1424,16 +1496,21 @@ searchClearBtn.addEventListener('click', ()=>{
   persistStateToHash();
 });
 
+function markView(){
+  ['person','firm','hier','compare','clients'].forEach(k=>
+    document.getElementById('view-' + k).classList.toggle('active', k===state.view));
+}
 function setView(v){
   state.view = v;
-  [['person','view-person'],['firm','view-firm'],['hier','view-hier']].forEach(([k,id])=>
-    document.getElementById(id).classList.toggle('active', k===v));
+  markView();
   renderList();
   persistStateToHash();
 }
 document.getElementById('view-person').addEventListener('click', ()=>setView('person'));
 document.getElementById('view-firm').addEventListener('click', ()=>setView('firm'));
 document.getElementById('view-hier').addEventListener('click', ()=>setView('hier'));
+document.getElementById('view-compare').addEventListener('click', ()=>setView('compare'));
+document.getElementById('view-clients').addEventListener('click', ()=>setView('clients'));
 
 // ---- Shareable/bookmarkable filter state via the URL hash ----
 // Kept deliberately simple (a flat query-string-like format), and uses
@@ -1452,6 +1529,8 @@ function persistStateToHash(){
   if(recencyFilterActive()) parts.push('recent=' + state.recencyDays);
   if(state.view !== 'person') parts.push('view=' + state.view);
   if(state.sortBy !== 'deals') parts.push('sort=' + state.sortBy);
+  if(state.view === 'compare') parts.push('a=' + encodeURIComponent(state.cmpA||''), 'b=' + encodeURIComponent(state.cmpB||''));
+  if(state.view === 'clients' && state.client) parts.push('client=' + encodeURIComponent(state.client));
   const hash = parts.length ? '#' + parts.join('&') : ' ';
   history.replaceState(null, '', hash.trim() === '' ? location.pathname + location.search : hash);
 }
@@ -1472,13 +1551,298 @@ function restoreStateFromHash(){
     if(m && +m[1] <= +m[2] && +m[2] <= SIZE_MAX_IDX){ state.sizeLo = +m[1]; state.sizeHi = +m[2]; }
   }
   if(params.has('recent') && RECENCY_OPTIONS.some(o=>o[0] === +params.get('recent'))) state.recencyDays = +params.get('recent');
-  if(params.has('view') && ['firm','hier'].includes(params.get('view'))) state.view = params.get('view');
+  if(params.has('view') && ['firm','hier','compare','clients'].includes(params.get('view'))) state.view = params.get('view');
   if(params.has('sort')) state.sortBy = params.get('sort');
   searchInput.value = state.query;
-  if(state.view !== 'person'){
-    document.getElementById('view-' + (state.view === 'hier' ? 'hier' : 'firm')).classList.add('active');
-    document.getElementById('view-person').classList.remove('active');
+  state.cmpA = params.get('a'); state.cmpB = params.get('b'); state.client = params.get('client');
+  markView();
+}
+
+// ---- ready-made views --------------------------------------------------------
+// One click sets several filters. Each replaces the current filters.
+const PRESETS = [
+  ['busy', 'Most active, last 90 days', ()=>{ state.recencyDays = 90; state.sortBy = 'active90'; }],
+  ['rising', 'Busy associates', ()=>{ state.recencyDays = 90; state.sortBy = 'active90';
+    state.roleFilters = new Set(ALL_ROLES.filter(r=>r.includes('Associate') && r !== 'Associate Partner')); }],
+  ['ipo', 'IPO lawyers', ()=>{ state.txnFilters = new Set(ALL_TXN.filter(t=>t === 'IPO')); }],
+  ['mapartners', 'M&A partners', ()=>{ state.roleFilters = new Set(ALL_ROLES.filter(r=>/Partner/.test(r) && r !== 'Associate Partner'));
+    state.practiceFilters = new Set(['Mergers & Acquisitions']); }],
+  ['nlsiu', 'NLSIU alumni', ()=>{ state.schoolFilters = new Set(ALL_SCHOOLS.filter(s=>s.startsWith('NLSIU'))); }],
+];
+function recentDealCount(p){
+  return p.deals.filter(d=>{ const n = daysSince(dealDate(d)); return n !== null && n <= 90; }).length;
+}
+function resetFilterState(){
+  Object.assign(state, {firmFilter:null, practiceFilterSet:null, roleFilters:new Set(), schoolFilters:new Set(),
+    txnFilters:new Set(), practiceFilters:new Set(), sizeLo:0, sizeHi:SIZE_MAX_IDX, recencyDays:0, query:'', sortBy:'deals'});
+  searchInput.value = '';
+  updateSearchClearBtn();
+}
+function applyPreset(key){
+  const preset = PRESETS.find(x=>x[0] === key);
+  resetFilterState();
+  preset[2]();
+  if(state.view === 'compare' || state.view === 'clients') setView('person');
+  renderAll();
+}
+
+// ---- search box that understands filters --------------------------------------
+// "NLSIU partner private equity" -> three filters. Words it does not recognise
+// stay as an ordinary text search.
+const VOCAB = (()=>{
+  const v = new Map();
+  const add = (phrase, kind, value)=>{
+    phrase = phrase.toLowerCase().trim();
+    if(!phrase) return;
+    const hit = v.get(phrase);
+    if(!hit) v.set(phrase, {kind, values:[value]});
+    else if(hit.kind === kind && !hit.values.includes(value)) hit.values.push(value);
+  };
+  const partners = ALL_ROLES.filter(r=>/Partner/.test(r) && r !== 'Associate Partner');
+  ALL_ROLES.filter(r=>r !== 'Other').forEach(r=>{ add(r,'role',r); add(r+'s','role',r); });
+  partners.forEach(r=>{ add('partner','role',r); add('partners','role',r); });
+  ALL_PRACTICE.forEach(a=>add(a,'practice',a));
+  [['m&a','Mergers & Acquisitions'],['mergers','Mergers & Acquisitions'],['private equity','Private Equity & Venture Capital'],
+   ['pe','Private Equity & Venture Capital'],['venture capital','Private Equity & Venture Capital'],['vc','Private Equity & Venture Capital'],
+   ['capital markets','Capital Markets'],['banking','Banking & Finance'],['restructuring','Restructuring & Insolvency'],
+   ['insolvency','Restructuring & Insolvency']].forEach(([k,a])=>{ if(ALL_PRACTICE.includes(a)) add(k,'practice',a); });
+  ALL_TXN.forEach(t=>{ add(t,'txn',t); add(t+'s','txn',t); });
+  ALL_SCHOOLS.forEach(s=>{
+    const bare = s.replace(/\s*\(.*\)$/,'');
+    add(s,'school',s); add(bare,'school',s);
+    const first = bare.split(' ')[0];
+    if(/^(NLSIU|NALSAR|NUJS|NLIU|GNLU|HNLU|NUALS|RMLNLU|ILS|GLC|Symbiosis|UPES|Amity|Nirma)$/.test(first)) add(first,'school',s);
+  });
+  Object.keys(FIRM_TOTAL_COUNTS).forEach(f=>add(f,'firm',f));
+  [['khaitan','Khaitan & Co'],['cam','Cyril Amarchand Mangaldas'],
+   ['sam','Shardul Amarchand Mangaldas & Co'],['azb','AZB & Partners'],
+   ['jsa','JSA Advocates & Solicitors'],['induslaw','CMS INDUSLAW']].forEach(([k,f])=>{ if(FIRM_TOTAL_COUNTS[f]) add(k,'firm',f); });
+  [['last 30 days',30],['last 90 days',90],['this quarter',90],['recent',90],['last year',365]].forEach(([k,d])=>add(k,'recency',d));
+  return v;
+})();
+// short firm names that are also first names count only when typed in capitals
+const CAPS_ONLY = new Set(['sam','cam']);
+const PERSON_NAMES = new Set(PEOPLE.map(p=>p.name.toLowerCase()));
+function parseSearch(text){
+  if(PERSON_NAMES.has(text.trim().toLowerCase())) return {tokens:[], rest:text.trim()};
+  const words = text.trim().split(/\s+/).filter(Boolean);
+  const tokens = [], rest = [];
+  for(let i=0; i<words.length; ){
+    let n = Math.min(6, words.length - i), hit = null;
+    for(; n>0; n--){
+      const phrase = words.slice(i, i+n).join(' ');
+      if(CAPS_ONLY.has(phrase.toLowerCase()) && phrase !== phrase.toUpperCase()) continue;
+      hit = VOCAB.get(phrase.toLowerCase()); if(hit) break;
+    }
+    if(hit){ tokens.push(hit); i += n; } else rest.push(words[i++]);
   }
+  return {tokens, rest: rest.join(' ')};
+}
+const KIND_LABEL = {role:'Role', practice:'Practice', txn:'Deal type', school:'Law school', firm:'Firm', recency:'Reported'};
+function tokenLabel(t){
+  const shown = t.kind === 'recency' ? `last ${t.values[0]} days`
+    : t.kind === 'role' && t.values.length > 1 ? 'Partner (all)' : t.values.join(', ');
+  return `${KIND_LABEL[t.kind]}: ${shown}`;
+}
+function renderSuggestion(){
+  const box = document.getElementById('searchSuggest');
+  const {tokens, rest} = parseSearch(searchInput.value);
+  box.hidden = !tokens.length;
+  box.innerHTML = tokens.length
+    ? `<button id="applySearch">Press Enter to filter by ${tokens.map(t=>`<b>${esc(tokenLabel(t))}</b>`).join(' ')}${rest ? ` + text “${esc(rest)}”` : ''}</button>` : '';
+  if(tokens.length) document.getElementById('applySearch').addEventListener('click', applySearch);
+}
+function applySearch(){
+  const {tokens, rest} = parseSearch(searchInput.value);
+  if(!tokens.length) return;
+  tokens.forEach(t=>{
+    if(t.kind === 'firm'){ state.firmFilter = t.values[0]; state.practiceFilterSet = null; }
+    else if(t.kind === 'recency') state.recencyDays = t.values[0];
+    else {
+      const set = {role:state.roleFilters, practice:state.practiceFilters, txn:state.txnFilters, school:state.schoolFilters}[t.kind];
+      t.values.forEach(x=>set.add(x));
+    }
+  });
+  state.query = rest;
+  searchInput.value = rest;
+  updateSearchClearBtn();
+  document.getElementById('searchSuggest').hidden = true;
+  if(state.view === 'compare' || state.view === 'clients') setView('person');
+  renderAll();
+}
+
+// ---- active filters as removable tags -------------------------------------------
+function activeTags(){
+  const tags = [];
+  if(state.firmFilter) tags.push([state.firmFilter + (state.practiceFilterSet ? ' · ' + state.practiceFilterSet : ''),
+    ()=>{ state.firmFilter = null; state.practiceFilterSet = null; }]);
+  [state.roleFilters, state.schoolFilters, state.practiceFilters, state.txnFilters]
+    .forEach(set=>set.forEach(v=>tags.push([v, ()=>set.delete(v)])));
+  if(sizeFilterActive()) tags.push([sizeReadout(), ()=>{ state.sizeLo = 0; state.sizeHi = SIZE_MAX_IDX; }]);
+  if(recencyFilterActive()) tags.push([`Last ${state.recencyDays} days`, ()=>{ state.recencyDays = 0; }]);
+  return tags;
+}
+function renderActiveTags(){
+  const tags = activeTags();
+  if(!tags.length) return;
+  const bar = document.createElement('div');
+  bar.className = 'active-tags';
+  bar.innerHTML = tags.map(([label],i)=>`<button class="chip active" data-tag="${i}" title="Remove">${esc(label)} ✕</button>`).join('');
+  document.getElementById('list').prepend(bar);
+  bar.querySelectorAll('[data-tag]').forEach(el=>el.addEventListener('click', ()=>{ tags[+el.dataset.tag][1](); renderAll(); }));
+}
+
+// ---- shared deal index ------------------------------------------------------------
+const dealKey = d => d.url || d.headline;
+const DEAL_PEOPLE = new Map();   // deal -> people named on it
+PEOPLE.forEach(p=>p.deals.forEach(d=>{
+  const k = dealKey(d);
+  if(!DEAL_PEOPLE.has(k)) DEAL_PEOPLE.set(k, {deal:d, people:[]});
+  DEAL_PEOPLE.get(k).people.push(p);
+}));
+function topEntries(map, n){ return [...map].sort((a,b)=> b[1]-a[1]).slice(0,n); }
+function bump(map, key){ map.set(key, (map.get(key)||0) + 1); }
+const personLink = (p, n) => `<button class="link-row" data-person="${p.id}"><span>${esc(p.name)}</span><span>${n} deal${n===1?'':'s'}</span></button>`;
+
+// ---- who works with whom ------------------------------------------------------------
+function workedWithHtml(p){
+  const team = new Map(), others = new Map();
+  p.deals.forEach(d=>{
+    const firms = new Set();
+    DEAL_PEOPLE.get(dealKey(d)).people.forEach(o=>{
+      if(o.id === p.id) return;
+      if(o.firm && o.firm === p.firm) bump(team, o.id);
+      else if(o.firm) firms.add(o.firm);
+    });
+    firms.forEach(f=>bump(others, f));
+  });
+  let html = '';
+  if(team.size) html += `<div id="teammates"><h4>Works most with</h4>${topEntries(team,6).map(([id,n])=>personLink(PEOPLE_BY_ID[id], n)).join('')}</div>`;
+  if(others.size) html += `<div id="otherFirms"><h4>Other firms on the same deals</h4>${topEntries(others,6).map(([f,n])=>
+    `<div class="link-row plain"><span>${esc(f)}</span><span>${n} deal${n===1?'':'s'}</span></div>`).join('')}</div>`;
+  return html;
+}
+function wirePersonLinks(root){
+  root.querySelectorAll('[data-person]').forEach(el=>el.addEventListener('click', ()=>{
+    state.selectedId = Number(el.dataset.person);
+    renderDetail();
+  }));
+}
+
+// ---- firm comparison ----------------------------------------------------------------
+const FIRMS_BY_SIZE = Object.keys(FIRM_TOTAL_COUNTS).sort((a,b)=>FIRM_TOTAL_COUNTS[b]-FIRM_TOTAL_COUNTS[a]);
+function firmProfile(f){
+  const people = PEOPLE.filter(p=>p.firm === f);
+  const deals = new Map();
+  people.forEach(p=>p.deals.forEach(d=>deals.set(dealKey(d), d)));
+  const list = [...deals.values()];
+  const areas = new Map(), clients = new Map(), schools = new Map();
+  list.forEach(d=>(d.practice_areas||[]).forEach(a=>bump(areas, a)));
+  people.forEach(p=>{ if(schoolOf(p)) bump(schools, schoolOf(p)); });
+  CLIENTS.forEach(c=>{ const n = c.firms.get(f); if(n) clients.set(c.name, n.size); });
+  const sizes = list.map(dealValue).filter(v=>v !== null).sort((a,b)=>a-b);
+  const mid = sizes.length >> 1;
+  const partners = people.filter(p=>/Partner/.test(p.role_bucket||'') && p.role_bucket !== 'Associate Partner').length;
+  const associates = people.filter(p=>/Associate$/.test(p.role_bucket||'')).length;
+  return {people, keys:new Set(deals.keys()), partners, associates, areas, clients, schools,
+    deals:list.length, recent:list.filter(d=>{ const n = daysSince(dealDate(d)); return n !== null && n <= 90; }).length,
+    median: sizes.length ? (sizes.length % 2 ? sizes[mid] : (sizes[mid-1]+sizes[mid])/2) : null, sized:sizes.length,
+    withSchool: people.filter(schoolOf).length};
+}
+function renderCompare(){
+  const list = document.getElementById('list');
+  state.cmpA = FIRM_TOTAL_COUNTS[state.cmpA] ? state.cmpA : FIRMS_BY_SIZE[0];
+  state.cmpB = FIRM_TOTAL_COUNTS[state.cmpB] ? state.cmpB : FIRMS_BY_SIZE[1];
+  const A = firmProfile(state.cmpA), B = firmProfile(state.cmpB);
+  const pick = (id, sel)=>`<select id="${id}" aria-label="Firm">${FIRMS_BY_SIZE.map(f=>
+    `<option value="${escAttr(f)}" ${f===sel?'selected':''}>${esc(f)}</option>`).join('')}</select>`;
+  const tops = m => topEntries(m,4).map(([k,n])=>`<div>${esc(k)} <i>${n}</i></div>`).join('') || '—';
+  const row = (label, fn)=>`<tr><th>${label}</th><td>${fn(A)}</td><td>${fn(B)}</td></tr>`;
+  const together = [...A.keys].filter(k=>B.keys.has(k)).length;
+  list.innerHTML = `<div class="analytics"><h2>Compare firms</h2>
+    <table class="compare"><thead><tr><th></th><td>${pick('cmpA', state.cmpA)}</td><td>${pick('cmpB', state.cmpB)}</td></tr></thead><tbody>
+    ${row('Lawyers named', x=>x.people.length)}
+    ${row('Partners', x=>x.partners)}
+    ${row('Associates per partner', x=>x.partners ? (x.associates/x.partners).toFixed(1) : '—')}
+    ${row('Deals', x=>x.deals)}
+    ${row('Deals, last 90 days', x=>x.recent)}
+    ${row('Median reported size', x=>x.median === null ? '—' : `${esc(fmtInr(x.median))} <i>from ${x.sized} deals</i>`)}
+    ${row('Practice areas (deals)', x=>tops(x.areas))}
+    ${row('Most frequent clients', x=>tops(x.clients))}
+    ${row('Law schools', x=>`${tops(x.schools)}<i>recorded for ${x.withSchool} of ${x.people.length}</i>`)}
+    </tbody></table>
+    <p class="note">${together} deal${together===1?'':'s'} name lawyers from both. Figures count only deals where the article names a lawyer from the firm.</p></div>`;
+  ['cmpA','cmpB'].forEach(id=>document.getElementById(id).addEventListener('change', e=>{
+    state[id] = e.target.value; renderCompare(); persistStateToHash();
+  }));
+}
+
+// ---- client map -----------------------------------------------------------------------
+// Client strings come from headlines, so drop the ones that are a role or a deal
+// description rather than a company, and fold legal suffixes together.
+const GENERIC_CLIENT = /^(the )?((book[- ]?running )?lead managers?|brlms|(promoter )?selling shareholders?|investors?|legal (counsel|advisors?)s?|placement agents?|(consortium of )?lenders?( syndicate)?|company|promoters?|arrangers?|underwriters?)$/i;
+const ROLE_PHRASE = /lead managers?|\bbrlms\b|selling shareholders?|placement agents?|\blenders?\b|\binvestors\b|legal (counsel|advis)/i;
+const NOT_A_CLIENT = /acqui|\bIPO\b|investment (in|from)|\brais|[₹$€£]|\bleg of\b|[’']s .+(stake|deal|business)/i;
+function clientKey(raw){
+  const name = String(raw||'').replace(/\s*\([^)]*\)/g,'').replace(/[.,]+$/,'').trim();
+  if(!name || name.length > 60 || GENERIC_CLIENT.test(name) || ROLE_PHRASE.test(name) || NOT_A_CLIENT.test(name)) return null;
+  return {name, key: name.toLowerCase().replace(/(\s+(private|pvt\.?|limited|ltd\.?|llp|inc\.?))+$/,'')};
+}
+const CLIENTS = (()=>{
+  const map = new Map();
+  PEOPLE.forEach(p=>p.deals.forEach(d=>{
+    const c = clientKey(d.client);
+    if(!c) return;
+    if(!map.has(c.key)) map.set(c.key, {key:c.key, name:c.name, deals:new Set(), firms:new Map(), others:new Map(), people:new Map()});
+    const e = map.get(c.key), k = dealKey(d);
+    e.deals.add(k);
+    // "confirmed": the article's own sentence says this person's firm acted for them
+    const into = d.client_confirmed ? e.firms : e.others;
+    if(p.firm){ if(!into.has(p.firm)) into.set(p.firm, new Set()); into.get(p.firm).add(k); }
+    if(!e.people.has(p.id)) e.people.set(p.id, {n:new Set(), confirmed:false});
+    const who = e.people.get(p.id);
+    who.n.add(k); who.confirmed = who.confirmed || !!d.client_confirmed;
+  }));
+  return [...map.values()].sort((a,b)=> b.deals.size-a.deals.size || a.name.localeCompare(b.name));
+})();
+function clientDetailHtml(c){
+  const firmRows = m => topEntries(new Map([...m].map(([f,s])=>[f,s.size])), 12).map(([f,n])=>
+    `<div class="link-row plain"><span>${esc(f)}</span><span>${n} deal${n===1?'':'s'}</span></div>`).join('');
+  const also = new Map([...c.others].filter(([f])=>!c.firms.has(f)));
+  const partners = [...c.people].map(([id,v])=>[PEOPLE_BY_ID[id], v]).filter(([p])=>/Partner/.test(p.role_bucket||''))
+    .sort((a,b)=> b[1].n.size-a[1].n.size || b[1].confirmed-a[1].confirmed).slice(0,12);
+  return `<div id="clientDetail"><button class="link-btn" id="clientBack">← All clients</button>
+    <h3>${esc(c.name)}</h3><p class="note">${c.deals.size} deal${c.deals.size===1?'':'s'}</p>
+    ${c.firms.size ? `<h4>Acted for them</h4>${firmRows(c.firms)}` : ''}
+    ${also.size ? `<h4>Also on these deals (may have acted for another party)</h4>${firmRows(also)}` : ''}
+    ${partners.length ? `<h4>Partners on these deals</h4>${partners.map(([p,v])=>personLink(p, v.n.size)).join('')}` : ''}
+    <h4>Deals</h4>${[...c.deals].map(k=>{ const d = DEAL_PEOPLE.get(k).deal;
+      return `<div class="deal-card"><a href="${escAttr(d.url||'#')}" target="_blank" rel="noopener">${esc(d.headline)}</a></div>`; }).join('')}</div>`;
+}
+function renderClients(){
+  const list = document.getElementById('list');
+  const chosen = CLIENTS.find(c=>c.key === state.client);
+  if(chosen){
+    list.innerHTML = `<div class="analytics">${clientDetailHtml(chosen)}</div>`;
+    document.getElementById('clientBack').addEventListener('click', ()=>{ state.client = null; renderClients(); persistStateToHash(); });
+    wirePersonLinks(list);
+    return;
+  }
+  list.innerHTML = `<div class="analytics"><h2>Client map</h2>
+    <input id="clientSearch" type="search" placeholder="Find a client…" aria-label="Find a client" value="${escAttr(state.clientQuery||'')}">
+    <div id="clientRows"></div></div>`;
+  const rows = ()=>{
+    const q = (state.clientQuery||'').toLowerCase();
+    const hits = CLIENTS.filter(c=> q ? c.name.toLowerCase().includes(q) : c.deals.size > 1);
+    document.getElementById('clientRows').innerHTML =
+      `<p class="note">${q ? `${hits.length} match${hits.length===1?'':'es'}` : `${hits.length} clients with more than one deal. Search to find any client.`}</p>` +
+      hits.slice(0,100).map(c=>`<button class="link-row" data-client="${escAttr(c.key)}"><span>${esc(c.name)}</span><span>${c.deals.size} deal${c.deals.size===1?'':'s'}</span></button>`).join('');
+    document.querySelectorAll('[data-client]').forEach(el=>el.addEventListener('click', ()=>{
+      state.client = el.dataset.client; renderClients(); persistStateToHash();
+    }));
+  };
+  document.getElementById('clientSearch').addEventListener('input', e=>{ state.clientQuery = e.target.value; rows(); });
+  rows();
 }
 
 restoreStateFromHash();
