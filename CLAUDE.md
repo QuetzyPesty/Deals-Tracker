@@ -14,6 +14,9 @@ vanilla-JS HTML template, Playwright for browser tests. No JS build step.
   `seen_*.json` are the already-scraped checkpoints.
 - `build_directory.py` — merges `structured_deals.json` + `barandbench_deals.json`
   into `legal_directory.db` / `legal_directory.json`; firm aliases, role buckets.
+- `profile_corrections.json` — hand-confirmed profile merges and title fixes,
+  applied on every build. Non-person names are rejected by `is_non_person_name`
+  in `scraper/extraction.py`.
 - `legal_directory_template.html` — the whole UI (state, filters, views).
 - `render_html.py` — inlines the JSON into the template -> `index.html` (generated).
 - `.github/workflows/scrape.yml` — scheduled scrape, rebuild, commit.
