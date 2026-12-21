@@ -34049,5 +34049,350 @@
         "source": "ner"
       }
     ]
+  },
+  {
+    "headline": "Luthra advises HUDCO on sanctioning ₹5,000 crore to Adani Urban Developers for Dharavi Redevelopment Project",
+    "client": "HUDCO",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-21T04:10:43Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/luthra-advises-hudco-on-sanctioning-5000-crore-to-adani-urban-developers-for-dharavi-redevelopment-project",
+    "snippet": "Housing and Urban Development Corporation Limited has sanctioned a rupee term loan of ₹5,000 crore to Adani Urban Developers Private Limited to support Phase 1 of the Dharavi Redevelopment Project in Mumbai. Luthra and Luthra Law Offices India acted as lender's legal counsel to HUDCO on this loan transaction. The financing required careful structuring of the security and cash flow arrangements to suit a long-gestation, multi-phase redevelopment project. The Firm provided end-to-end legal support",
+    "law_firms": [
+      "Luthra and Luthra"
+    ],
+    "transaction_types": [],
+    "deal_value": {
+      "raw": "₹5,000 crore",
+      "currency": "INR",
+      "amount": 50000000000,
+      "amount_inr": 50000000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Girish Rawat",
+        "role": "Senior Partner",
+        "firm": "Luthra and Luthra"
+      },
+      {
+        "name": "Varun Chauhan",
+        "role": "Partner",
+        "firm": "Luthra and Luthra"
+      },
+      {
+        "name": "Aditya Chib",
+        "role": "Associate",
+        "firm": "Luthra and Luthra"
+      },
+      {
+        "name": "Lucy Lalremtluangi",
+        "role": "Associate",
+        "firm": "Luthra and Luthra"
+      }
+    ]
+  },
+  {
+    "headline": "CAM, Trilegal, JSA, Sidley Austin act on Veritas Finance ₹1,183 crore IPO",
+    "client": "Veritas Finance",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-21T04:08:43Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/cam-trilegal-jsa-sidley-austin-act-on-veritas-finance-1183-crore-ipo",
+    "snippet": "Veritas Finance Limited has raised ₹1,183.572 crore from an initial public offering of equity shares comprising a fresh issue and an offer for sale by selling shareholders. Cyril Amarchand Mangaldas advised Veritas Finance on this IPO. The transaction was led by Yash J. Ashar (Senior Partner), Gayathri Ramachandran (Partner), Surya Rajkumar (Senior Associate), Associates Zubin Ronnie, Akhil Sreenadhu, Maria Palamattom and Naman Kulshrestha. Trilegal advised institutional investors Lok Capital Gr",
+    "law_firms": [
+      "Cyril Amarchand Mangaldas",
+      "Trilegal",
+      "JSA Advocates & Solicitors",
+      "Sidley Austin"
+    ],
+    "transaction_types": [
+      "IPO"
+    ],
+    "deal_value": {
+      "raw": "₹1,183 crore",
+      "currency": "INR",
+      "amount": 11830000000,
+      "amount_inr": 11830000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Gayathri Ramachandran",
+        "role": "Partner",
+        "firm": "Cyril Amarchand Mangaldas",
+        "client": "Veritas Finance"
+      },
+      {
+        "name": "Surya Rajkumar",
+        "role": "Senior Associate",
+        "firm": "Cyril Amarchand Mangaldas",
+        "client": "Veritas Finance"
+      },
+      {
+        "name": "Zubin Ronnie",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas",
+        "client": "Veritas Finance"
+      },
+      {
+        "name": "Akhil Sreenadhu",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas",
+        "client": "Veritas Finance"
+      },
+      {
+        "name": "Maria Palamattom",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas",
+        "client": "Veritas Finance"
+      },
+      {
+        "name": "Naman Kulshrestha",
+        "role": "Associate",
+        "firm": "Cyril Amarchand Mangaldas",
+        "client": "Veritas Finance"
+      },
+      {
+        "name": "Albin Thomas",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Sowmya Khandelwal",
+        "role": "Counsel",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Tushar Chitlangia",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Arka Mookerjee",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "ICICI Securities Limited"
+      },
+      {
+        "name": "Pracheta Bhattacharya",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "ICICI Securities Limited"
+      },
+      {
+        "name": "Anshu Bansal",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "ICICI Securities Limited"
+      },
+      {
+        "name": "Sourav Modi",
+        "role": "Partner",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "ICICI Securities Limited"
+      },
+      {
+        "name": "Vatsla Varandani",
+        "role": "Senior Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "ICICI Securities Limited"
+      },
+      {
+        "name": "Aditya Shendye",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "ICICI Securities Limited"
+      },
+      {
+        "name": "Palak Karundia",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "ICICI Securities Limited"
+      },
+      {
+        "name": "Bhuvnesh Kumar",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "ICICI Securities Limited"
+      },
+      {
+        "name": "Johann Duckworth",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "ICICI Securities Limited"
+      },
+      {
+        "name": "Yana Nazareth",
+        "role": "Associate",
+        "firm": "JSA Advocates & Solicitors",
+        "client": "ICICI Securities Limited"
+      },
+      {
+        "name": "Yash J. Ashar",
+        "role": "Senior Partner",
+        "firm": "Cyril Amarchand Mangaldas",
+        "source": "ner"
+      }
+    ]
+  },
+  {
+    "headline": "Khaitan & Co, Trilegal, Linklaters act on InCred Holding ₹1,494 crore IPO",
+    "client": "InCred Holding",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-20T06:02:37Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-trilegal-linklaters-act-on-incred-holding-1494-crore-ipo",
+    "snippet": "InCred Holdings has raised ₹1,494 crore from an initial public offering of equity shares comprising a fresh issue and an offer for sale by selling shareholders. Khaitan & Co advised InCred Holdings on this IPO. The transaction team consisted of Sudhir Bassi (Executive Director), Soumya Mohapatra (Partner), Chirag Gohil (Senior Associate), Mishi Malhotra (Senior Associate) and Nandini Arya (Associate). Trilegal advised the Book Running Lead Managers IIFL Capital Services Limited, Kotak Mahindra C",
+    "law_firms": [
+      "Khaitan & Co",
+      "Trilegal",
+      "Linklaters"
+    ],
+    "transaction_types": [
+      "IPO"
+    ],
+    "deal_value": {
+      "raw": "₹1,494 crore",
+      "currency": "INR",
+      "amount": 14940000000,
+      "amount_inr": 14940000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Soumya Mohapatra",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "InCred Holdings"
+      },
+      {
+        "name": "Chirag Gohil",
+        "role": "Senior Associate",
+        "firm": "Khaitan & Co",
+        "client": "InCred Holdings"
+      },
+      {
+        "name": "Mishi Malhotra",
+        "role": "Senior Associate",
+        "firm": "Khaitan & Co",
+        "client": "InCred Holdings"
+      },
+      {
+        "name": "Nandini Arya",
+        "role": "Associate",
+        "firm": "Khaitan & Co",
+        "client": "InCred Holdings"
+      },
+      {
+        "name": "Bhakta Patnaik",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Albin Thomas",
+        "role": "Partner",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Sowmya Khandelwal",
+        "role": "Counsel",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Anand Kumar",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Aishwarya Agarwal",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Adhish Mohanty",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Gaurav Dhingra",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Rishab Taori",
+        "role": "Associate",
+        "firm": "Trilegal"
+      },
+      {
+        "name": "Amit Singh",
+        "role": "Partner",
+        "firm": "Linklaters"
+      }
+    ]
+  },
+  {
+    "headline": "Khaitan & Co acts on Constl ₹550 crore fundraise",
+    "client": "Constl",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-20T06:02:15Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-acts-on-constl-550-crore-fundraise",
+    "snippet": "Space World Digital Solutions Private Limited, dba Constl, a subsidiary of Space World Group LLP, has raised up to ₹550 crore from affiliates of 360 ONE Alternates Asset Management Limited through primary issuance of securities. Khaitan & Co advised Constl on this fundraise. The Firm’s role comprised drafting, negotiating and finalising the transaction documents (share subscription agreement, shareholders’ agreement and disclosure letter) and assisting with signing and the ongoing closing of the",
+    "law_firms": [
+      "Khaitan & Co"
+    ],
+    "transaction_types": [
+      "fundraise"
+    ],
+    "deal_value": {
+      "raw": "₹550 crore",
+      "currency": "INR",
+      "amount": 5500000000,
+      "amount_inr": 5500000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Prasenjit Chakravarti",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "Constl"
+      },
+      {
+        "name": "Nitish Goel",
+        "role": "Partner",
+        "firm": "Khaitan & Co",
+        "client": "Constl"
+      },
+      {
+        "name": "Sanjana Bhatnagar",
+        "role": "Counsel",
+        "firm": "Khaitan & Co",
+        "client": "Constl"
+      },
+      {
+        "name": "Divya Kumar",
+        "role": "Senior Associate",
+        "firm": "Khaitan & Co",
+        "client": "Constl"
+      },
+      {
+        "name": "Anushka Sharma",
+        "role": "Senior Associate",
+        "firm": "Khaitan & Co",
+        "client": "Constl"
+      },
+      {
+        "name": "Tisha Jain",
+        "role": "Associate",
+        "firm": "Khaitan & Co",
+        "client": "Constl"
+      }
+    ]
   }
 ]

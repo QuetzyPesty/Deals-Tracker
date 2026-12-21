@@ -2695,5 +2695,26 @@
       "fx_asof": null,
       "source": "headline"
     }
+  },
+  {
+    "headline": "Kochhar & Co. Advises S.R. Foundation On Its Proposed Investment In Rio Innobev Private Limited",
+    "client": "S.R. Foundation",
+    "source": "LiveLaw",
+    "source_id": "livelaw",
+    "url": "https://www.livelaw.in/law-firms/deals/kochhar-co-advises-sr-foundation-on-its-proposed-investment-in-rio-innobev-private-limited-563570",
+    "snippet": "Kochhar & Co. advised S.R. Foundation, a trust with investments in businesses across multiple sectors, in connection with its proposed investment in Rio Innobev Private Limited, a Pune-based beverage company engaged in the manufacture, marketing and distribution of sparkling fruit and energy drinks. The proposed transaction is structured as a phased investment involving both a subscription to newly issued shares and the acquisition of shares from existing shareholders, with implementation across",
+    "law_firms": [
+      "Kochhar & Co"
+    ],
+    "transaction_types": [
+      "investment"
+    ],
+    "people": [],
+    "published_at": "2026-12-21T22:32:58+05:30",
+    "keywords": [
+      "Kochhar & Co",
+      "S.R. Foundation",
+      "Rio Innobev Private Limited"
+    ]
   }
 ]

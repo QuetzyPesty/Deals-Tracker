@@ -1,17 +1,17 @@
 {
-  "input_records": 1110,
-  "output_records": 989,
-  "removed_duplicates": 121,
+  "input_records": 1122,
+  "output_records": 998,
+  "removed_duplicates": 124,
   "merges_by_rule": {
     "same-url": 1,
     "headline-entities": 14,
     "same-slug": 4,
     "nested-same-type": 13,
-    "same-core-headline": 11,
+    "same-core-headline": 12,
     "ipo-draft-then-final": 2,
     "same-team-near-identical": 6,
     "same-team-and-entities": 9,
-    "same-team-same-issuer": 58,
+    "same-team-same-issuer": 60,
     "same-headline": 2,
     "copied-text": 4,
     "nested-entities": 1
@@ -818,6 +818,23 @@
     {
       "kept": {
         "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-acts-on-constl-550-crore-fundraise",
+        "headline": "Khaitan & Co acts on Constl ₹550 crore fundraise"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/khaitan-space-world-550-crore-fundraise-992931",
+          "headline": "Khaitan & Co Advised Space World Digital Solutions On INR 550 Crore Fundraise From 360 ONE Alternates",
+          "rules": [
+            "same-team-same-issuer"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
         "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-acts-on-natco-pharma-1279-crore-rights-issue",
         "headline": "Khaitan & Co acts on NATCO Pharma ₹1,279 crore rights issue"
       },
@@ -1280,6 +1297,23 @@
     {
       "kept": {
         "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-trilegal-linklaters-act-on-incred-holding-1494-crore-ipo",
+        "headline": "Khaitan & Co, Trilegal, Linklaters act on InCred Holding ₹1,494 crore IPO"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/trilegal-incred-holdings-ipo-992988",
+          "headline": "Trilegal Advised Book Running Lead Managers On InCred Holdings’ INR 14,940.45 Million IPO",
+          "rules": [
+            "same-team-same-issuer"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
         "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-latham-sam-linklaters-act-on-persistent-systems-4264-crore-qip",
         "headline": "Khaitan, Latham, SAM, Linklaters act on Persistent Systems ₹4,264 crore QIP"
       },
@@ -1375,6 +1409,23 @@
           "headline": "Kochhar & Co. Advises Sarda Mines On Slump Sale Of Its Dairy Business To Kalkaji Food Processing",
           "rules": [
             "nested-same-type"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/kochhar-co-assists-sr-foundation-on-proposed-investment-in-rio-innobev",
+        "headline": "Kochhar & Co assists S.R. Foundation on proposed investment in Rio Innobev"
+      },
+      "duplicates": [
+        {
+          "source": "LiveLaw",
+          "url": "https://www.livelaw.in/law-firms/deals/kochhar-co-advises-sr-foundation-on-its-proposed-investment-in-rio-innobev-private-limited-563570",
+          "headline": "Kochhar & Co. Advises S.R. Foundation On Its Proposed Investment In Rio Innobev Private Limited",
+          "rules": [
+            "same-core-headline"
           ]
         }
       ]
@@ -2560,6 +2611,33 @@
       ],
       "shared_people": 3,
       "people_jaccard": 1.0,
+      "veto": "entity-clash"
+    },
+    {
+      "a": "Trilegal Advised Akasa Air On Fresh Capital Raise Through Primary Share Issuance To Amansa Capital, MIT...",
+      "a_url": "https://www.legaleraonline.com/deal-street/trilegal-advised-akasa-air-fresh-capital-raise-992958",
+      "b": "Trilegal Advised Akasa Air On Fresh Capital Raise Through Primary Share Issuance To Jhunjhunwala Family,...",
+      "b_url": "https://www.legaleraonline.com/deal-street/trilegal-advised-akasa-air-capital-raise-993059",
+      "date_gap_days": 4,
+      "head_sim": 0.82,
+      "lede_sim": 0.48,
+      "shared_rare": [
+        "air",
+        "akasa",
+        "fresh",
+        "primary",
+        "through"
+      ],
+      "a_only": [
+        "amansa",
+        "mit"
+      ],
+      "b_only": [
+        "family",
+        "jhunjhunwala"
+      ],
+      "shared_people": 4,
+      "people_jaccard": 0.57,
       "veto": "entity-clash"
     },
     {
