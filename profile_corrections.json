@@ -268,6 +268,231 @@
         }
       ],
       "evidence": "Firm page."
+    },
+    {
+      "keep": {
+        "name": "L. Viswanathan",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "L Viswanathan",
+          "firm": "Cyril Amarchand Mangaldas"
+        },
+        {
+          "name": "L Vishwanathan",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Same person, three spellings."
+    },
+    {
+      "keep": {
+        "name": "Nagashayana Srinivasaiah",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "Nagashayana S",
+          "firm": "Khaitan & Co"
+        }
+      ],
+      "evidence": "Same person; firm page."
+    },
+    {
+      "keep": {
+        "name": "Natashaa Shroff",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "Natashaa S Shroff",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "Same person; firm page."
+    },
+    {
+      "keep": {
+        "name": "Nand Gopal Anand",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      "also": [
+        {
+          "name": "Nand Goyal Anand",
+          "firm": "JSA Advocates & Solicitors"
+        }
+      ],
+      "evidence": "Same person; firm page."
+    },
+    {
+      "keep": {
+        "name": "Minhaz Lokhandwala",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      "also": [
+        {
+          "name": "Minhaz Lokhanwala",
+          "firm": "JSA Advocates & Solicitors"
+        }
+      ],
+      "evidence": "Same person, two spellings."
+    },
+    {
+      "keep": {
+        "name": "Nidhi Khadria",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      "also": [
+        {
+          "name": "Nidhi Khadria",
+          "firm": "Lex Consult"
+        }
+      ],
+      "evidence": "Bar & Bench move article (owner's review, 2026-12-21); deal dates agree."
+    },
+    {
+      "keep": {
+        "name": "Prashant Sirohi",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "Prashant Sirohi",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "Khaitan page: previously a SAM partner; see firm_history_verification.json."
+    },
+    {
+      "keep": {
+        "name": "Prashaant Vikram Rajput",
+        "firm": "Fox Mandal & Associates"
+      },
+      "also": [
+        {
+          "name": "Prashaant Rajput",
+          "firm": "Fox Mandal & Associates"
+        }
+      ],
+      "evidence": "Same person; Bar & Bench."
+    },
+    {
+      "keep": {
+        "name": "Poonam Verma Sengupta",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      "also": [
+        {
+          "name": "Poonam Verma",
+          "firm": "JSA Advocates & Solicitors"
+        }
+      ],
+      "evidence": "Same person; firm page."
+    },
+    {
+      "keep": {
+        "name": "Prasenjit Chakravarti",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "Prasenjit K Chakravarti",
+          "firm": "Khaitan & Co"
+        }
+      ],
+      "evidence": "Same person; firm page."
+    },
+    {
+      "keep": {
+        "name": "Mukul Baveja",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Mukul Baveja",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "https://www.barandbench.com/law-firms/corporate/exclusive-sam-ipr-partners-mukul-baveja-apoorva-murali-move-to-trilegal"
+    },
+    {
+      "keep": {
+        "name": "Reuben Chacko",
+        "firm": "S&R Associates"
+      },
+      "also": [
+        {
+          "name": "Reuben Chacko",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "https://law.asia/sr-associates-reuben-chacko-india/"
+    },
+    {
+      "keep": {
+        "name": "Ravindra Bandhakavi",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "Ravindra Bandhakavi",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "https://www.barandbench.com/law-firms/corporate/exclusive-cyril-amarchand-mangaldas-senior-partner-ravindra-bandhakavi-resigns-with-3-other-partners"
+    },
+    {
+      "keep": {
+        "name": "Poornima Hatti",
+        "firm": "Chambers of Poornima Hatti"
+      },
+      "also": [
+        {
+          "name": "Poornima Hatti",
+          "firm": "Samvād: Partners"
+        }
+      ],
+      "evidence": "Has left Samvad to practise on her own (Bar & Bench / law.asia, owner's review)."
+    },
+    {
+      "keep": {
+        "name": "Rohan Ghosh Roy",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Rohan Roy",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Bar & Bench full name."
+    },
+    {
+      "keep": {
+        "name": "Rishiraj Prasad Bhatt",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Rishiraaj Bhatt",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Firm page full name."
+    },
+    {
+      "keep": {
+        "name": "Raghav Kumar Bajaj",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "Raghav Bajaj",
+          "firm": "Khaitan & Co"
+        }
+      ],
+      "evidence": "Firm page full name."
     }
   ],
   "role": [
@@ -312,6 +537,36 @@
       "firm": "Khaitan & Co",
       "role": "Counsel",
       "evidence": "Firm bio"
+    },
+    {
+      "name": "Mohammed Abid Hussain",
+      "firm": "JSA Advocates & Solicitors",
+      "role": "Of Counsel",
+      "evidence": "JSA deal page"
+    },
+    {
+      "name": "Rathin Somnath",
+      "firm": "DSK Legal",
+      "role": "Counsel",
+      "evidence": "Legal Era: counsel at DSK Legal UAE"
+    },
+    {
+      "name": "Poornima Hatti",
+      "firm": "Chambers of Poornima Hatti",
+      "role": "Advocate",
+      "evidence": "Independent practice"
+    },
+    {
+      "name": "Reuben Chacko",
+      "firm": "S&R Associates",
+      "role": "Partner",
+      "evidence": "Joined S&R as a partner (law.asia); the CAM regional title no longer applies."
+    },
+    {
+      "name": "Ravindra Bandhakavi",
+      "firm": "Shardul Amarchand Mangaldas & Co",
+      "role": "Partner",
+      "evidence": "Joined SAM's General Corporate practice as a partner (Bar & Bench)."
     }
   ]
 }

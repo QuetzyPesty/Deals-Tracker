@@ -155,6 +155,8 @@ FIRM_ALIASES = {
     "legacy law offices": "Legacy Law Offices",
     "dhir & dhir associates": "Dhir & Dhir Associates",
     "troutman pepper locke": "Troutman Pepper Locke",
+    "pioneer legal": "Pioneer Legal",
+    "sheppard mullin": "Sheppard",
     "noerr": "Noerr",
     "fenwick": "Fenwick",
     "fenwick & west": "Fenwick",
@@ -459,7 +461,8 @@ def attach_education(people, corrections=None):
     lawyer's degree never lands on a namesake elsewhere."""
     if not EDUCATION_PATH.exists():
         return
-    by_key = {(e["name"].lower(), canonical_firm(e["firm"])): e
+    plain = lambda n: re.sub(r"[’'`]", "", n).lower()   # O'Brien == OBrien
+    by_key = {(plain(e["name"]), canonical_firm(e["firm"])): e
               for e in json.loads(EDUCATION_PATH.read_text())["people"]}
     # research may be filed under a former firm or another spelling
     aliases = {(c["keep"]["name"], c["keep"]["firm"]): c["also"]
@@ -467,7 +470,7 @@ def attach_education(people, corrections=None):
     for p in people:
         keys = [(p["name"], p["firm"])] + [
             (o["name"], o["firm"]) for o in aliases.get((p["name"], p["firm"]), [])]
-        e = next((by_key[(n.lower(), f)] for n, f in keys if (n.lower(), f) in by_key), None)
+        e = next((by_key[(plain(n), f)] for n, f in keys if (plain(n), f) in by_key), None)
         if e:
             p["education"] = {k: v for k, v in e.items() if k not in ("name", "firm") and v}
 
