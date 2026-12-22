@@ -1269,7 +1269,7 @@
     },
     {
       "firm": "Cyril Amarchand Mangaldas",
-      "people_count": 723,
+      "people_count": 720,
       "practice_groups": [
         {
           "area": "Mergers & Acquisitions",
@@ -1667,7 +1667,6 @@
             588,
             946,
             1089,
-            2413,
             855,
             460,
             1043,
@@ -1720,7 +1719,6 @@
             777,
             3254,
             624,
-            676,
             182,
             1111,
             1237,
@@ -1777,7 +1775,6 @@
             590,
             4664,
             3359,
-            1126,
             4604,
             1910,
             3361,
@@ -5976,7 +5973,7 @@
     },
     {
       "firm": "Shardul Amarchand Mangaldas & Co",
-      "people_count": 482,
+      "people_count": 485,
       "practice_groups": [
         {
           "area": "Mergers & Acquisitions",
@@ -6290,6 +6287,7 @@
             2228,
             987,
             2382,
+            2413,
             2109,
             173,
             146,
@@ -6340,6 +6338,7 @@
             2305,
             4195,
             2250,
+            676,
             1048,
             2400,
             4141,
@@ -6445,6 +6444,7 @@
             1370,
             416,
             455,
+            1126,
             2471,
             2208,
             2473,
@@ -35999,7 +35999,7 @@
     {
       "id": 1126,
       "name": "Amarta Roy",
-      "firm": "Cyril Amarchand Mangaldas",
+      "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
       "role_bucket": "Partner",
       "transaction_types": [
@@ -36017,6 +36017,7 @@
           "headline": "CAM, Trilegal, SAM act on Bharti Airtel, Carlyle, Alpha Wave investing $1 billion in Airtel's Nxtra Data",
           "client": "Bharti Airtel",
           "client_confirmed": true,
+          "at_firm": "Cyril Amarchand Mangaldas",
           "url": "https://www.barandbench.com/dealstreet/cam-trilegal-sam-act-on-bharti-airtel-carlyle-alpha-wave-investing-1-billion-in-nxtra-data",
           "source": "Bar & Bench",
           "published_at": "2026-03-31",
@@ -36034,6 +36035,7 @@
           "headline": "Cyril Amarchand Mangaldas, TT&A, Khaitan & Co act on Hygenco $105 million fundraise",
           "client": "Hygenco",
           "client_confirmed": true,
+          "at_firm": "Cyril Amarchand Mangaldas",
           "url": "https://www.barandbench.com/dealstreet/cyril-amarchand-mangaldas-tta-khaitan-co-act-on-hygenco-105-million-fundraise",
           "source": "Bar & Bench",
           "published_at": "2026-06-10",
@@ -186570,7 +186572,7 @@
     {
       "id": 2413,
       "name": "Poornima Singh",
-      "firm": "Cyril Amarchand Mangaldas",
+      "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
       "role_bucket": "Partner",
       "transaction_types": [
@@ -186587,6 +186589,7 @@
           "headline": "SAM, Khaitan, CAM, Trilegal, Hogan Lovells act on NephroPlus ~₹871 crore IPO",
           "client": "International Finance Corporation",
           "client_confirmed": true,
+          "at_firm": "Cyril Amarchand Mangaldas",
           "url": "https://www.barandbench.com/dealstreet/sam-khaitan-cam-trilegal-act-on-nephroplus-871-crore-ipo",
           "source": "Bar & Bench",
           "published_at": "2025-12-22",
@@ -268235,7 +268238,7 @@
     {
       "id": 676,
       "name": "Srabanee Ghosh",
-      "firm": "Cyril Amarchand Mangaldas",
+      "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
       "role_bucket": "Partner",
       "transaction_types": [
@@ -268253,6 +268256,7 @@
           "headline": "CAM advises Cerberus and IFC on ₹1,600 crore NCD subscription - Bar and Bench",
           "client": "International Finance Corporation",
           "client_confirmed": true,
+          "at_firm": "Cyril Amarchand Mangaldas",
           "url": "https://www.barandbench.com/dealstreet/cam-advises-cerberus-and-ifc-on-1600-crore-ncd-subscription",
           "source": "Bar & Bench",
           "published_at": "2025-10-17",
@@ -268270,6 +268274,7 @@
           "headline": "CAM, SAM, JSA, Linklaters act on Shadowfax ₹1,907 crore IPO - Bar and Bench",
           "client": "IFC",
           "client_confirmed": true,
+          "at_firm": "Cyril Amarchand Mangaldas",
           "url": "https://www.barandbench.com/dealstreet/cam-sam-jsa-linklaters-act-on-shadowfax-1907-crore-ipo",
           "source": "Bar & Bench",
           "published_at": "2026-02-03",
