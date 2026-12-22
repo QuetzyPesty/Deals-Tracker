@@ -493,6 +493,45 @@
         }
       ],
       "evidence": "Firm page full name."
+    },
+    {
+      "keep": {
+        "name": "Amarta Roy",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "Amarta Roy",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "https://www.barandbench.com/law-firms/corporate/exclusive-cyril-amarchand-mangaldas-senior-partner-ravindra-bandhakavi-resigns-with-3-other-partners (owner's request, 2026-12-22; SAM announced the four partners in its General Corporate practice)"
+    },
+    {
+      "keep": {
+        "name": "Poornima Singh",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "Poornima Singh",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "https://www.barandbench.com/law-firms/corporate/exclusive-cyril-amarchand-mangaldas-senior-partner-ravindra-bandhakavi-resigns-with-3-other-partners (owner's request, 2026-12-22; SAM announced the four partners in its General Corporate practice)"
+    },
+    {
+      "keep": {
+        "name": "Srabanee Ghosh",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "Srabanee Ghosh",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "https://www.barandbench.com/law-firms/corporate/exclusive-cyril-amarchand-mangaldas-senior-partner-ravindra-bandhakavi-resigns-with-3-other-partners (owner's request, 2026-12-22; SAM announced the four partners in its General Corporate practice)"
     }
   ],
   "role": [
