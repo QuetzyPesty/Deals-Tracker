@@ -119,55 +119,56 @@
  {
   "headline": "Khaitan, SAM act on Reliance's ₹156 crore acquisition of Manna Foods -",
   "law_firms": [
+   "Khaitan & Co",
    "Shardul Amarchand Mangaldas & Co",
-   "Khaitan"
+   "IC RegFin Legal Partners"
   ],
   "people": [
    {
     "name": "Nivedita Tiwari",
-    "firm": "Khaitan & Co",
+    "firm": "Shardul Amarchand Mangaldas & Co",
     "role": "Partner",
-    "client": "Reliance Consumer Products Limited (buyer)"
+    "client": "NHPEA Summer Holding B.V. (Morgan Stanley) (exiting shareholder)"
    },
    {
     "name": "Tweisha Mishra",
-    "firm": "Khaitan & Co",
+    "firm": "Shardul Amarchand Mangaldas & Co",
     "role": "Senior Associate",
-    "client": "Reliance Consumer Products Limited (buyer)"
+    "client": "NHPEA Summer Holding B.V. (Morgan Stanley) (exiting shareholder)"
    },
    {
     "name": "Anushka Ganguli",
-    "firm": "Khaitan & Co",
+    "firm": "Shardul Amarchand Mangaldas & Co",
     "role": "Associate",
-    "client": "Reliance Consumer Products Limited (buyer)"
+    "client": "NHPEA Summer Holding B.V. (Morgan Stanley) (exiting shareholder)"
    },
    {
     "name": "Rajat Bose",
-    "firm": "Khaitan & Co",
+    "firm": "Shardul Amarchand Mangaldas & Co",
     "role": "Partner (tax)",
-    "client": "Reliance Consumer Products Limited (buyer)"
+    "client": "NHPEA Summer Holding B.V. (Morgan Stanley) (exiting shareholder)"
    },
    {
     "name": "Neeladri Chakrabarti",
-    "firm": "Khaitan & Co",
+    "firm": "Shardul Amarchand Mangaldas & Co",
     "role": "Consultant (tax)",
-    "client": "Reliance Consumer Products Limited (buyer)"
+    "client": "NHPEA Summer Holding B.V. (Morgan Stanley) (exiting shareholder)"
    },
    {
     "name": "Puneet Shah",
-    "firm": "IC RegFin Legal",
+    "firm": "IC RegFin Legal Partners",
     "role": "Partner",
     "client": "Fulcrum (exiting shareholder)"
    },
    {
     "name": "Sidharth Dhody",
-    "firm": "IC RegFin Legal",
+    "firm": "IC RegFin Legal Partners",
     "role": "Principal Associate",
     "client": "Fulcrum (exiting shareholder)"
    },
    {
     "name": "Kaumudi Sharma",
-    "firm": "IC RegFin Legal",
+    "firm": "IC RegFin Legal Partners",
     "role": "Associate",
     "client": "Fulcrum (exiting shareholder)"
    }

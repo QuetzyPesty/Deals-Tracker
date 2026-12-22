@@ -35,6 +35,13 @@ for opener, firm in [("Noerr was the lead counsel for TCS.", "Noerr"),
     assert got["Dominik Rompza"] == firm, (opener, got)
     assert got["Prerak Ved"] == "AZB & Partners", got
 
+# a firm name written with non-breaking spaces still hands the team over
+paras = ["MV Kini advised Smart Roof on this IPO.",
+         "Legacy\xa0Law\xa0Offices advised the Book Running Lead Manager on this IPO.",
+         "The transaction team comprised of Surbhi Narang (Partner) and Priya Kataria (Associate Partner)."]
+got = {p["name"]: p["firm"] for p in extract_people(paras, "MV Kini", ["MV Kini", "Legacy Law Offices"])}
+assert got == {"Surbhi Narang": "Legacy Law Offices", "Priya Kataria": "Legacy Law Offices"}, got
+
 # the built directory holds no non-person and reflects the hand-confirmed corrections
 people = json.loads((ROOT / "legal_directory.json").read_text())["people"]
 assert not [p["name"] for p in people if is_non_person_name(p["name"])]
@@ -53,7 +60,7 @@ for text, want in [
 
 # education attaches on name and firm, and Hogan Lovells is one firm
 education = json.loads((ROOT / "education.json").read_text())["people"]
-assert len([p for p in people if p.get("education")]) >= 0.9 * len(education)
+assert len([p for p in people if p.get("education")]) >= 0.95 * len(education)
 assert not [p for p in people if p["firm"] == "Hogan Lovells"]
 # hand-confirmed corrections: folded entries are gone, and after a move the old
 # deals stay credited to the former firm

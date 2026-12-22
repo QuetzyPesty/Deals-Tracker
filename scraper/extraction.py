@@ -778,7 +778,9 @@ def extract_people(paragraphs, fallback_firm, known_firms=()):
     current_firm = fallback_firm
     current_client = None
     for raw_para in paragraphs:
-        para = _strip_nickname_parens(raw_para)
+        # pages use non-breaking spaces inside names ("Legacy\xa0Law\xa0Offices"),
+        # which hid the firm hand-over
+        para = _strip_nickname_parens(" ".join(raw_para.split()))
         lead_firm = leading_known_firm(para)
         context_firm = lead_firm or extract_firm_context(para, known_firms)
         if context_firm:
