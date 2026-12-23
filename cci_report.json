@@ -1,6 +1,6 @@
 {
-  "filings": 1487,
-  "deals": 998,
+  "filings": 1489,
+  "deals": 1025,
   "matched": [
     {
       "headline": "CAM advises Jindal Power on acquisition of 1320 MW thermal power plant in Haryana",
@@ -121,24 +121,6 @@
         "go digit general insurance"
       ],
       "gap_days": -81
-    },
-    {
-      "headline": "Cyril Amarchand Mangaldas, Khaitan & Co act on merger of Happiest Minds into ITC Infotech",
-      "url": "https://www.barandbench.com/law-firms/dealstreet/cyril-amarchand-mangaldas-khaitan-co-act-on-merger-of-happiest-minds-into-itc-infotech",
-      "reported": "2026-09-06",
-      "combination_no": "C-2026/09/1472",
-      "status": "Approved",
-      "notified": "2026-09-24",
-      "decided": "2026-12-02",
-      "summary_url": "https://www.cci.gov.in/combination/order/details/summary/1813/0/orders-section31",
-      "order_url": null,
-      "parties": "ITC Infotech India Limited and Happiest Minds Technologies Limited",
-      "confidence": "high",
-      "entities": [
-        "itc infotech",
-        "happiest minds technologies"
-      ],
-      "gap_days": 18
     },
     {
       "headline": "Imarticus Learning acquires Singapore's BELLS Institute of Higher Learning for ₹800 crore; IC RegFin Legal, Pioneer Legal advise",
@@ -263,15 +245,19 @@
   ],
   "ambiguous": [],
   "reasons": {
-    "no-name-evidence": 305,
-    "type-gate": 593,
-    "evidence-below-threshold": 81,
-    "matched": 19
+    "no-name-evidence": 317,
+    "type-gate": 603,
+    "evidence-below-threshold": 85,
+    "matched": 20
   },
   "filing_claimed_by_several_deals": {
     "C-2025/06/1294": [
       "JSA, TT&A, Ashurst act on SMBC sale of shares in Kotak Mahindra Bank for Rs 6,256 crore",
       "SMBC acquires further stake in YES Bank from Carlyle, JSA, SAM advise - Bar and Bench"
+    ],
+    "C-2026/09/1472": [
+      "Cyril Amarchand Mangaldas, Khaitan & Co act on merger of Happiest Minds into ITC Infotech",
+      "Khaitan & Co Advised On The Sale of 11% Stake In Happiest Minds Technologies Limited To ITC Infotech..."
     ],
     "C-2026/08/1449": [
       "TT&A, Trilegal act on Impact Fund Denmark investing $35 million in GreenCell Mobility",
