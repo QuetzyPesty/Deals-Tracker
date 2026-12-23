@@ -532,6 +532,148 @@
         }
       ],
       "evidence": "https://www.barandbench.com/law-firms/corporate/exclusive-cyril-amarchand-mangaldas-senior-partner-ravindra-bandhakavi-resigns-with-3-other-partners (owner's request, 2026-12-22; SAM announced the four partners in its General Corporate practice)"
+    },
+    {
+      "keep": {
+        "name": "Rohit Tiwari",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Rohit Tiwari",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "https://www.barandbench.com/news/corporate/shardul-amarchand-mangaldas-capital-markets-partner-rohit-tiwari-moves-to-trilegal"
+    },
+    {
+      "keep": {
+        "name": "V.R. Neelakantan",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "VR Neelakantan",
+          "firm": "Khaitan & Co"
+        },
+        {
+          "name": "V.R. Neelakantan",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "https://www.barandbench.com/news/corporate/shardul-amarchand-mangaldas-capital-markets-partner-rohit-tiwari-moves-to-trilegal (lists him at Khaitan & Co, formerly SAM)"
+    },
+    {
+      "keep": {
+        "name": "Shubham Rastogi",
+        "firm": "Anagram Partners"
+      },
+      "also": [
+        {
+          "name": "Shubham Rastogi",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "law.asia report of his move from CAM to Anagram Partners"
+    },
+    {
+      "keep": {
+        "name": "Shishir Jose Vayttaden",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "Shishir Vayttaden",
+          "firm": "Khaitan & Co"
+        }
+      ],
+      "evidence": "Khaitan CV + Chambers"
+    },
+    {
+      "keep": {
+        "name": "Thomas J. Vallianeth",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Thomas Vallianeth",
+          "firm": "Trilegal"
+        },
+        {
+          "name": "Thomas J Vallieneth",
+          "firm": "Trilegal"
+        }
+      ],
+      "evidence": "Trilegal firm page"
+    },
+    {
+      "keep": {
+        "name": "Vivek K. Chandy",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      "also": [
+        {
+          "name": "Vivek Chandy",
+          "firm": "JSA Advocates & Solicitors"
+        },
+        {
+          "name": "Vivek K Chandy",
+          "firm": "JSA Advocates & Solicitors"
+        }
+      ],
+      "evidence": "JSA firm PDF"
+    },
+    {
+      "keep": {
+        "name": "Vaidhyanathan Iyer",
+        "firm": "AZB & Partners"
+      },
+      "also": [
+        {
+          "name": "Vaidhyanadhan Iyer",
+          "firm": "AZB & Partners"
+        }
+      ],
+      "evidence": "AZB firm PDF"
+    },
+    {
+      "keep": {
+        "name": "Toyesh Tewari",
+        "firm": "Dua Associates"
+      },
+      "also": [
+        {
+          "name": "Toyesh Tiwari",
+          "firm": "Dua Associates"
+        }
+      ],
+      "evidence": "Same firm, same title; spelling variant (tracker)"
+    },
+    {
+      "keep": {
+        "name": "ST Prashantha Kumar",
+        "firm": "Fox Mandal & Associates"
+      },
+      "also": [
+        {
+          "name": "Prashantha Kumar",
+          "firm": "Fox Mandal & Associates"
+        }
+      ],
+      "evidence": "Same SDM Law College profile on Legal 500"
+    },
+    {
+      "keep": {
+        "name": "Santosh Janakiram",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Santosh Jankiram",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "CAM firm page spells it Janakiram (Senior Partner)"
     }
   ],
   "role": [
