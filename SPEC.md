@@ -17,6 +17,11 @@ is acceptable; a wrong attribution is not.
 8. A client map lists clients, and for each the firms and partners on its deals,
    separating firms known to have acted for it from others on the deal.
 9. Filters, view and choices survive a reload.
+10. A Market intel view shows, for a chosen period: deal flow by type and size,
+    each larger firm's work mix and share of large deals, firms most often on
+    the same deals, team shape, law schools by firm and confirmed moves.
+11. Market intel says it reflects reported deals, not market share, and shows
+    no percentage resting on fewer than 5 deals.
 
 ## Out of scope for now
 Leaderboard. Ranking anyone's ability.

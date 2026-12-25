@@ -477,9 +477,37 @@ test('names are not read as firm filters, and the header fits narrow screens', a
   expect(await kinds('SAM partners')).toEqual(['firm', 'role']);
   for (const width of [1280, 390]) {
     await page.setViewportSize({ width, height: 800 });
-    for (const view of ['person', 'compare', 'clients']) {
+    for (const view of ['person', 'compare', 'clients', 'market']) {
       await page.evaluate(v => setView(v), view);
       await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
     }
   }
+});
+
+test('market intel shows its sections, honours the period and links onward', async ({ page }) => { // SPEC 10-11
+  const errors = [];
+  page.on('pageerror', e => errors.push(String(e)));
+  await page.goto('/index.html');
+  await page.locator('#view-market').click();
+  await expect(page.locator('#market')).toContainText('not market share');
+  for (const id of ['positioning', 'headToHead', 'teamShape', 'firmSchools', 'moves'])
+    await expect(page.locator(`#${id} tbody tr`).first()).toBeVisible();
+  const total = async () => Number((await page.locator('#marketCount').innerText()).match(/^\d+/)[0]);
+  const all = await total();
+  // no percentage rests on fewer than 5 deals
+  const samples = await page.locator('table.market td i').allInnerTexts();
+  const sizes = samples.map(t => t.match(/^\d+ of (\d+)$/)).filter(Boolean).map(m => Number(m[1]));
+  expect(Math.min(...sizes)).toBeGreaterThanOrEqual(5);
+  await page.selectOption('#marketPeriod', '30');
+  expect(await total()).toBeLessThan(all);
+  await page.reload();
+  await expect(page.locator('#marketPeriod')).toHaveValue('30');
+  await page.selectOption('#marketPeriod', '0');
+  await page.locator('#moves [data-person]').first().click();
+  await expect(page.locator('#detail')).toBeVisible();
+  const pair = await page.locator('#headToHead [data-pair]').first().getAttribute('data-pair');
+  await page.locator('#headToHead [data-pair]').first().click();
+  await expect(page.locator('#cmpA')).toHaveValue(pair.split('|')[0]);
+  await expect(page.locator('#cmpB')).toHaveValue(pair.split('|')[1]);
+  expect(errors).toEqual([]);
 });

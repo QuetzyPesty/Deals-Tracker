@@ -440,6 +440,15 @@
   table.compare{ width:100%; border-collapse:collapse; table-layout:fixed; font-size:13px; }
   table.compare th, table.compare td{ text-align:left; vertical-align:top; padding:8px; border-bottom:1px solid var(--outline); overflow-wrap:anywhere; }
   table.compare th{ width:26%; font-weight:600; font-size:12px; }
+  .analytics h3.market-head{ margin:26px 0 4px; }
+  .scroll-x{ overflow-x:auto; }
+  table.market{ width:100%; border-collapse:collapse; font-size:12.5px; }
+  table.market th, table.market td{ text-align:left; padding:7px 8px; border-bottom:1px solid var(--outline); white-space:nowrap; }
+  table.market th{ font-size:11.5px; color:var(--on-surface-var); font-weight:600; }
+  table.market td:first-child{ white-space:normal; min-width:140px; }
+  .bar-row{ display:grid; grid-template-columns:150px 1fr 90px; gap:8px; align-items:center; font-size:12.5px; padding:3px 0; }
+  .bar-row b{ display:block; height:8px; border-radius:4px; background:var(--accent); font-weight:400; }
+  .bar-row span:last-child{ text-align:right; color:var(--on-surface-var); }
   .analytics i, .note{ font-style:normal; font-size:11.5px; color:var(--on-surface-var); }
   .link-row{ display:flex; justify-content:space-between; gap:10px; width:100%; padding:7px 4px; border:0; border-bottom:1px solid var(--outline);
     background:none; color:var(--on-surface); font:inherit; font-size:12.5px; text-align:left; cursor:pointer; }
@@ -523,6 +532,7 @@
       <button id="view-hier">Firm hierarchy</button>
       <button id="view-compare">Compare firms</button>
       <button id="view-clients">Clients</button>
+      <button id="view-market">Market intel</button>
     </div>
     <div class="stats" id="stats"></div>
   </header>
@@ -558,6 +568,7 @@ function initials(name){
 let state = {
   view: 'person', // 'person' | 'firm' | 'hier' | 'compare' | 'clients'
   showMore: false,         // the "More filters" group in the rail
+  marketDays: 0,  // Market intel period, 0 = all time
   cmpA: null, cmpB: null,  // firms being compared
   client: null, clientQuery: '',
   query: '',
@@ -1184,11 +1195,13 @@ function hierFirmHtml(f, members, open){
   return html + `</div>`;
 }
 
+const isAnalytics = () => ['compare','clients','market'].includes(state.view);
 function renderList(){
-  const analytics = state.view === 'compare' || state.view === 'clients';
+  const analytics = isAnalytics();
   document.getElementById('app').classList.toggle('analytics-view', analytics);
   if(state.view === 'compare') return renderCompare();
   if(state.view === 'clients') return renderClients();
+  if(state.view === 'market') return renderMarket();
   renderPeople();
   renderActiveTags();
 }
@@ -1475,7 +1488,7 @@ function updateSearchClearBtn(){
 }
 searchInput.addEventListener('keydown', (e)=>{ if(e.key === 'Enter'){ e.preventDefault(); applySearch(); } });
 searchInput.addEventListener('input', (e)=>{
-  if(state.view === 'compare' || state.view === 'clients') setView('person');
+  if(isAnalytics()) setView('person');
   state.query = e.target.value;
   renderSuggestion();
   updateSearchClearBtn();
@@ -1497,7 +1510,7 @@ searchClearBtn.addEventListener('click', ()=>{
 });
 
 function markView(){
-  ['person','firm','hier','compare','clients'].forEach(k=>
+  ['person','firm','hier','compare','clients','market'].forEach(k=>
     document.getElementById('view-' + k).classList.toggle('active', k===state.view));
 }
 function setView(v){
@@ -1511,6 +1524,7 @@ document.getElementById('view-firm').addEventListener('click', ()=>setView('firm
 document.getElementById('view-hier').addEventListener('click', ()=>setView('hier'));
 document.getElementById('view-compare').addEventListener('click', ()=>setView('compare'));
 document.getElementById('view-clients').addEventListener('click', ()=>setView('clients'));
+document.getElementById('view-market').addEventListener('click', ()=>setView('market'));
 
 // ---- Shareable/bookmarkable filter state via the URL hash ----
 // Kept deliberately simple (a flat query-string-like format), and uses
@@ -1530,6 +1544,7 @@ function persistStateToHash(){
   if(state.view !== 'person') parts.push('view=' + state.view);
   if(state.sortBy !== 'deals') parts.push('sort=' + state.sortBy);
   if(state.view === 'compare') parts.push('a=' + encodeURIComponent(state.cmpA||''), 'b=' + encodeURIComponent(state.cmpB||''));
+  if(state.view === 'market' && state.marketDays) parts.push('md=' + state.marketDays);
   if(state.view === 'clients' && state.client) parts.push('client=' + encodeURIComponent(state.client));
   const hash = parts.length ? '#' + parts.join('&') : ' ';
   history.replaceState(null, '', hash.trim() === '' ? location.pathname + location.search : hash);
@@ -1551,10 +1566,11 @@ function restoreStateFromHash(){
     if(m && +m[1] <= +m[2] && +m[2] <= SIZE_MAX_IDX){ state.sizeLo = +m[1]; state.sizeHi = +m[2]; }
   }
   if(params.has('recent') && RECENCY_OPTIONS.some(o=>o[0] === +params.get('recent'))) state.recencyDays = +params.get('recent');
-  if(params.has('view') && ['firm','hier','compare','clients'].includes(params.get('view'))) state.view = params.get('view');
+  if(params.has('view') && ['firm','hier','compare','clients','market'].includes(params.get('view'))) state.view = params.get('view');
   if(params.has('sort')) state.sortBy = params.get('sort');
   searchInput.value = state.query;
   state.cmpA = params.get('a'); state.cmpB = params.get('b'); state.client = params.get('client');
+  if([30,90,180].includes(+params.get('md'))) state.marketDays = +params.get('md');
   markView();
 }
 
@@ -1582,7 +1598,7 @@ function applyPreset(key){
   const preset = PRESETS.find(x=>x[0] === key);
   resetFilterState();
   preset[2]();
-  if(state.view === 'compare' || state.view === 'clients') setView('person');
+  if(isAnalytics()) setView('person');
   renderAll();
 }
 
@@ -1667,7 +1683,7 @@ function applySearch(){
   searchInput.value = rest;
   updateSearchClearBtn();
   document.getElementById('searchSuggest').hidden = true;
-  if(state.view === 'compare' || state.view === 'clients') setView('person');
+  if(isAnalytics()) setView('person');
   renderAll();
 }
 
@@ -1847,6 +1863,144 @@ function renderClients(){
   };
   document.getElementById('clientSearch').addEventListener('input', e=>{ state.clientQuery = e.target.value; rows(); });
   rows();
+}
+
+// ---- market intelligence --------------------------------------------------------
+// Everything here describes REPORTED deals naming a lawyer from the firm, not
+// market share, and a figure resting on too few deals is not shown.
+const MIN_FIRM_DEALS = 10, MIN_SAMPLE = 5, MIN_SHARED = 3;
+const WORK_GROUPS = [
+  ['IPO / QIP', t => t === 'IPO' || t === 'QIP'],
+  ['M&A', t => /^(acquisition|stake acquisition|merger|demerger|divestment)$/.test(t)],
+  ['Funding', t => /^(fundraise|investment|Series )/.test(t)],
+];
+const SIZE_BANDS = [['Under ₹100 crore', 0, 1e9], ['₹100–500 crore', 1e9, 5e9], ['₹500–2,500 crore', 5e9, 2.5e10], ['₹2,500 crore and up', 2.5e10, Infinity]];
+const LARGE_DEAL_INR = 1e10;   // ₹1,000 crore
+const isPartner = p => /Partner/.test(p.role_bucket||'') && p.role_bucket !== 'Associate Partner';
+const share = (n, of) => of >= MIN_SAMPLE ? `${Math.round(100*n/of)}% <i>${n} of ${of}</i>` : '<i>too few</i>';
+function inPeriod(d, days){
+  if(!days) return true;
+  const n = daysSince(dealDate(d));
+  return n !== null && n <= days;
+}
+function marketData(days){
+  const deals = [], firms = new Map();
+  DEAL_PEOPLE.forEach(({deal, people}, k)=>{
+    if(!inPeriod(deal, days)) return;
+    const on = new Map();   // firm -> people it had on this deal
+    people.forEach(p=>{
+      const f = firmAt(p, p.deals.find(x=>dealKey(x) === k));
+      if(!f) return;
+      if(!on.has(f)) on.set(f, new Set());
+      on.get(f).add(p);
+    });
+    deals.push({deal, firms:[...on.keys()].sort()});
+    on.forEach((who, f)=>{
+      if(!firms.has(f)) firms.set(f, []);
+      firms.get(f).push({deal, who});
+    });
+  });
+  return {deals, firms};
+}
+const barRows = rows => { const max = Math.max(1, ...rows.map(r=>r[1]));
+  return rows.map(([label,n])=>`<div class="bar-row"><span>${esc(label)}</span><span><b style="width:${100*n/max}%"></b></span><span>${n}</span></div>`).join(''); };
+const firmLink = f => `<button class="link-btn" data-firm-link="${escAttr(f)}">${esc(f)}</button>`;
+const marketTable = (id, heads, rows, empty) => rows.length
+  ? `<div class="scroll-x"><table class="market" id="${id}"><thead><tr>${heads.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
+  : `<p class="note" id="${id}">${empty}</p>`;
+function renderMarket(){
+  const list = document.getElementById('list');
+  const {deals, firms} = marketData(state.marketDays);
+  const big = [...firms].filter(([,l])=>l.length >= MIN_FIRM_DEALS).sort((a,b)=> b[1].length-a[1].length);
+  const tooFew = `No firm has ${MIN_FIRM_DEALS} reported deals in this period.`;
+
+  const types = new Map();
+  deals.forEach(({deal})=>(deal.types||[]).forEach(t=>bump(types, t)));
+  const values = deals.map(x=>dealValue(x.deal)).filter(v=>v !== null);
+  const bands = SIZE_BANDS.map(([label, lo, hi])=>[label, values.filter(v=>v >= lo && v < hi).length]);
+
+  const positioning = big.map(([f, l])=>{
+    const typed = l.filter(x=>(x.deal.types||[]).length);
+    const sized = l.map(x=>dealValue(x.deal)).filter(v=>v !== null);
+    return [firmLink(f), l.length,
+      ...WORK_GROUPS.map(([,is])=>share(typed.filter(x=>x.deal.types.some(is)).length, typed.length)),
+      share(sized.filter(v=>v >= LARGE_DEAL_INR).length, sized.length)];
+  });
+
+  const pairs = new Map();
+  deals.forEach(x=>x.firms.forEach((a,i)=>x.firms.slice(i+1).forEach(b=>bump(pairs, a + '|' + b))));
+  const headToHead = topEntries(pairs, 12).filter(([,n])=>n >= MIN_SHARED).map(([k,n])=>{
+    const [a,b] = k.split('|');
+    return [`<button class="link-btn" data-pair="${escAttr(k)}">${esc(a)} × ${esc(b)}</button>`, n];
+  });
+
+  const team = big.map(([f, l])=>{
+    const people = PEOPLE.filter(p=>p.firm === f);
+    const partners = people.filter(isPartner).length;
+    const associates = people.filter(p=>/Associate$/.test(p.role_bucket||'')).length;
+    const count = new Map();
+    const led = l.filter(x=>[...x.who].some(isPartner));   // deals naming any partner
+    led.forEach(x=>x.who.forEach(p=>{ if(isPartner(p)) bump(count, p); }));
+    const top = topEntries(count, 2).map(e=>e[0]);
+    const covered = led.filter(x=>top.some(p=>x.who.has(p))).length;
+    return [firmLink(f), partners, partners ? (associates/partners).toFixed(1) : '—', share(covered, led.length),
+      top.map(p=>`<button class="link-btn" data-person="${p.id}">${esc(p.name)}</button>`).join(', ') || '—'];
+  });
+
+  const schools = big.map(([f])=>{
+    const people = PEOPLE.filter(p=>p.firm === f);
+    const known = people.filter(schoolOf);
+    if(known.length < MIN_FIRM_DEALS) return null;
+    const c = new Map(); known.forEach(p=>bump(c, schoolOf(p)));
+    return [firmLink(f), `${known.length} of ${people.length}`,
+      topEntries(c, 3).map(([k,n])=>`${esc(k)} <i>${Math.round(100*n/known.length)}%</i>`).join(' · ')];
+  }).filter(Boolean);
+
+  const moves = PEOPLE.map(p=>{
+    const from = [...new Set(p.deals.map(d=>d.at_firm).filter(f=>f && f !== p.firm))];
+    return from.length ? [`<button class="link-btn" data-person="${p.id}">${esc(p.name)}</button>`, esc(from.join(', ')), esc(p.firm||'—')] : null;
+  }).filter(Boolean).sort((a,b)=> a[2].localeCompare(b[2]));
+
+  list.innerHTML = `<div class="analytics" id="market"><h2>Market intel</h2>
+    <p class="note">Built from deals reported in legal news that name a lawyer. It is not market share: a firm that publicises more shows more. Coverage is much thinner before August 2026, so compare percentages rather than counts across periods.</p>
+    <select id="marketPeriod" aria-label="Period">${[[0,'All time'],[180,'Last 180 days'],[90,'Last 90 days'],[30,'Last 30 days']].map(([v,l])=>
+      `<option value="${v}" ${v===state.marketDays?'selected':''}>${l}</option>`).join('')}</select>
+
+    <h3 class="market-head">Deal flow</h3>
+    <p class="note" id="marketCount">${deals.length} reported deals; ${values.length} state a size.</p>
+    <h4>By deal type</h4><div id="marketTypes">${barRows(topEntries(types, 8))}</div>
+    <h4>By reported size</h4><div id="marketSizes">${barRows(bands)}</div>
+
+    <h3 class="market-head">Firm positioning</h3>
+    <p class="note">Firms with at least ${MIN_FIRM_DEALS} deals. Work mix is out of deals with a known type; “large” is ₹1,000 crore or more, out of deals with a stated size.</p>
+    ${marketTable('positioning', ['Firm','Deals',...WORK_GROUPS.map(g=>g[0]),'Large deals'], positioning, tooFew)}
+
+    <h3 class="market-head">Head to head</h3>
+    <p class="note">Firms that appear on the same deals most often (${MIN_SHARED} or more). They may be on the same side or opposite sides.</p>
+    ${marketTable('headToHead', ['Firms','Shared deals'], headToHead, 'No two firms share enough deals in this period.')}
+
+    <h3 class="market-head">Team shape</h3>
+    <p class="note">Partner reliance is, of a firm’s deals that name a partner, the share naming one of its two most-named partners. Partner and associate numbers are all-time.</p>
+    ${marketTable('teamShape', ['Firm','Partners named','Associates per partner','Partner reliance','Two most-named partners'], team, tooFew)}
+
+    <h3 class="market-head">Law schools by firm</h3>
+    <p class="note">All lawyers named, any period. Percentages are of those with a recorded school.</p>
+    ${marketTable('firmSchools', ['Firm','School recorded','Most common'], schools, 'Not enough recorded schools.')}
+
+    <h3 class="market-head">Partner and lawyer moves</h3>
+    <p class="note">Hand-confirmed moves where deals at the former firm are on record. Not a complete list, and any period.</p>
+    ${marketTable('moves', ['Name','Earlier deals at','Now at'], moves, 'None recorded.')}
+  </div>`;
+  document.getElementById('marketPeriod').addEventListener('change', e=>{
+    state.marketDays = +e.target.value; renderMarket(); persistStateToHash();
+  });
+  const compare = (a, b)=>{ state.cmpA = a; state.cmpB = b; setView('compare'); };
+  list.querySelectorAll('[data-pair]').forEach(el=>el.addEventListener('click', ()=>compare(...el.dataset.pair.split('|'))));
+  list.querySelectorAll('[data-firm-link]').forEach(el=>el.addEventListener('click', ()=>{
+    const f = el.dataset.firmLink;
+    compare(f, FIRMS_BY_SIZE.find(x=>x !== f));
+  }));
+  wirePersonLinks(list);
 }
 
 restoreStateFromHash();
