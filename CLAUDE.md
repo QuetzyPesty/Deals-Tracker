@@ -21,11 +21,11 @@ vanilla-JS HTML template, Playwright for browser tests. No JS build step.
   every time. Delete an entry to separate two people.
 - `education.json` — law school per (name, firm), attached at build; produced by
   `import_education.py` from the `education/` folder on the `education-data` branch.
-- `scraper/scrape_firm_sites.py` — name, title, school, link from SAM, Khaitan and
-  AZB people pages -> `firm_profiles.json`; the build fills gaps from it and writes
+- `scraper/scrape_firm_sites.py` — name, title, school, link from SAM, Khaitan,
+  AZB and Trilegal people pages -> `firm_profiles.json`; the build fills gaps from it and writes
   `firm_profiles_report.json` (to review). Monthly: `.github/workflows/firm-sites.yml`.
-  Do not add Trilegal (terms forbid scraping) or JSA (bot check).
-- `firm_profiles_manual.json` — profiles added by hand, merged the same way.
+  Trilegal's terms forbid scraping (owner's decision to read it). JSA has a bot
+  check: do not add it. Reviewed look-alikes: `different_people` in profile_corrections.json.
 - `legal_directory_template.html` — the whole UI (state, filters, views).
 - `render_html.py` — inlines the JSON into the template -> `index.html` (generated).
 - `.github/workflows/scrape.yml` — scheduled scrape, rebuild, commit.

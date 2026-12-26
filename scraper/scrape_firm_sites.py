@@ -2,9 +2,9 @@
 
     python3 scraper/scrape_firm_sites.py          # writes firm_profiles.json
 
-Only firms whose sites answer a plain request and whose terms we found no ban
-in. Trilegal's terms forbid scraping and JSA sits behind a bot check: neither
-is fetched. Nothing else from a profile (bio, photo, contacts) is stored.
+Only firms whose sites answer a plain request. Trilegal's terms of use forbid
+scraping; it is read at the owner's decision. JSA sits behind a bot check and is
+not fetched. Nothing else from a profile (bio, photo, contacts) is stored.
 """
 import html
 import json
@@ -24,11 +24,13 @@ FIRMS = {
     "sam": "Shardul Amarchand Mangaldas & Co",
     "khaitan": "Khaitan & Co",
     "azb": "AZB & Partners",
+    "trilegal": "Trilegal",
 }
 ROOTS = {
     "sam": "https://www.amsshardul.com",
     "khaitan": "https://www.khaitanco.com",
     "azb": "https://www.azbpartners.com",
+    "trilegal": "https://trilegal.com",
 }
 TITLE = re.compile(r"Partner|Counsel|Associate|Chairman|Chairperson|Director|Advisor|Head|Leader")
 # the sites also list HR, IT and finance staff: only these titles mark a lawyer
@@ -110,15 +112,26 @@ def parse(key, url, page):
         parts = list(box.stripped_strings)
         if name in parts[:-1]:
             role = parts[parts.index(name) + 1]
+    if key == "trilegal":   # schema.org Person block
+        for block in s.find_all("script", type="application/ld+json"):
+            found = re.search(r'"@type"\s*:\s*"Person"\s*,\s*"name"\s*:\s*"([^"]*)".*?'
+                              r'"jobTitle"\s*:\s*"([^"]*)"', block.string or "", re.S)
+            if found:
+                name, role = found.groups()
     for tag in s(["script", "style", "noscript", "nav", "footer"]):
         tag.decompose()
     text = re.sub(r"\s*\n\s*", "\n", s.get_text("\n", strip=True))
     block = re.search(r"\n(?:Education|Qualifications)\n((?:[^\n]*(?:\n|$)){1,6})", text, re.I)
-    lines = [l.strip() for l in block.group(1).split("\n") if l.strip()] if block else []
-    name = re.sub(r"\s+", " ", html.unescape(name)).strip()
+    lines = []
+    for line in block.group(1).split("\n") if block else []:
+        if re.match(r"(Admissions|Select|Recognition|Location|Expertise)", line.strip()):
+            break   # the next section: client names are not schools
+        if line.strip():
+            lines.append(line.strip())
+    name = re.sub(r"\s+", " ", re.sub("[\u200b-\u200d\ufeff]", "", html.unescape(name))).strip()
     role = html.unescape(role).strip() if role else None
     return {"name": name, "firm": FIRMS[key],
-            "role": role if role and len(role) < 60 and TITLE.search(role) else None,
+            "role": role if role and len(role) < 90 and TITLE.search(role) else None,
             "url": url, **education(lines)}
 
 
@@ -145,10 +158,11 @@ class Site:
         if self.key == "khaitan":   # its sitemap is stale, the listing is not
             page = self.get(root + "/people").text
             return [root + p for p in sorted(set(re.findall(r"/people/[a-z0-9.-]+", page)))]
-        sitemap = {"sam": "/team-sitemap.xml", "azb": "/people-post-sitemap.xml"}[self.key]
+        sitemap = {"sam": "/team-sitemap.xml", "azb": "/people-post-sitemap.xml",
+                   "trilegal": "/people-sitemap.xml"}[self.key]
         found = re.findall(r"<loc>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</loc>",
                            self.get(root + sitemap).text)
-        return sorted({u for u in found if re.search(r"/(team|people-post)/[^/]+/?$", u)})
+        return sorted({u for u in found if re.search(r"/(team|people-post|people)/[^/]+/?$", u)})
 
 
 def keep_old_if_thin(old, new):

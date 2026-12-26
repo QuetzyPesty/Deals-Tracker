@@ -29,6 +29,11 @@ got = parse("azb", "u", page("Meera Iyer", '<div class="people-detail-section"><
                              "<p>Senior Partner</p></div>"))
 assert got["role"] == "Senior Partner", got
 
+got = parse("trilegal", "u", page("x", '<script type="application/ld+json">{"@type": "Person", "name": "Kiran Das", '
+                                 '"jobTitle": "Partner - Real Estate"}</script><h4>Education</h4><p>Some College</p>'
+                                 "<h4>Admissions</h4><p>Amity University</p>"))
+assert (got["name"], got["role"]) == ("Kiran Das", "Partner - Real Estate") and "school" not in got, got
+
 assert keep_old_if_thin([1] * 10, [1] * 3) == [1] * 10 and keep_old_if_thin([1] * 10, [2] * 9) == [2] * 9
 
 K, S = "Khaitan & Co", "Shardul Amarchand Mangaldas & Co"
@@ -58,4 +63,8 @@ assert [r["name"] for r in report["title_differs"]] == ["Asha Rao"]
 assert [r["site_name"] for r in report["possible_duplicate"]] == ["Ankita Verma"]
 assert sorted(r["name"] for r in report["firm_differs"]) == ["Jay Sharma", "Nisha Mehra"]
 assert report["added"] == 1 and by["Zoya Khan"]["deals"] == [] and len(people) == 5
+# a pair reviewed as two people is no longer held back
+report = attach_firm_profiles(people, [site("Ankita Verma")], merges,
+                              [{"firm": K, "name": "Ankita Verma", "not": ["Ankit Verma"]}])
+assert report["added"] == 1 and not report["possible_duplicate"]
 print("ok")

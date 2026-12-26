@@ -27,7 +27,6 @@ CORRECTIONS_PATH = BASE / "profile_corrections.json"
 ALIASES_PATH = BASE / "profile_aliases.json"
 EDUCATION_PATH = BASE / "education.json"
 FIRM_PROFILES_PATH = BASE / "firm_profiles.json"
-FIRM_PROFILES_MANUAL_PATH = BASE / "firm_profiles_manual.json"
 FIRM_PROFILES_REPORT_PATH = BASE / "firm_profiles_report.json"
 
 # Canonicalize firm name variants that refer to the same firm.
@@ -593,7 +592,7 @@ def _close_name(a, b):
             and SequenceMatcher(None, " ".join(x), " ".join(y)).ratio() >= 0.8)
 
 
-def attach_firm_profiles(people, records, merges):
+def attach_firm_profiles(people, records, merges, different=()):
     """Fill gaps from firm websites (firm_profiles.json): title, law school and
     profile link, plus lawyers no article has named yet. A value we already hold
     is never replaced. Returns what needs a human: differing titles, possible
@@ -606,6 +605,8 @@ def attach_firm_profiles(people, records, merges):
     for p in people:
         by_firm.setdefault(p["firm"], []).append(p)
     everyone = list(people)
+    # reviewed by hand: alike names that are two people
+    apart = {(d["firm"], d["name"], other) for d in different for other in d["not"]}
     next_id = max((p["id"] for p in people), default=0) + 1
     added = []
     for r in records:
@@ -628,7 +629,8 @@ def attach_firm_profiles(people, records, merges):
                 report["title_differs"].append({"name": p["name"], "firm": firm, "ours": p["role"],
                                                 "site": r["role"], "url": r["url"]})
         else:
-            close = hits or [p for p in colleagues if _close_name(p["name"], name)]
+            close = hits or [p for p in colleagues if _close_name(p["name"], name)
+                             and (firm, name, p["name"]) not in apart]
             if close:
                 report["possible_duplicate"].append({"site_name": name, "firm": firm, "url": r["url"],
                                                      "ours": sorted(p["name"] for p in close)})
@@ -1106,11 +1108,11 @@ def main():
 
     merges = corrections.get("same_person", []) + variants
     attach_education(people_out, {"same_person": merges})
-    records = [r for path in (FIRM_PROFILES_PATH, FIRM_PROFILES_MANUAL_PATH) if path.exists()
-               for r in json.loads(path.read_text())["people"]]
-    if records:
+    if FIRM_PROFILES_PATH.exists():
+        records = json.loads(FIRM_PROFILES_PATH.read_text())["people"]
         known = len(people_out)
-        report = attach_firm_profiles(people_out, records, merges)
+        report = attach_firm_profiles(people_out, records, merges,
+                                      corrections.get("different_people", []))
         # research filed under a newly listed lawyer's name beats the site's line
         newcomers = people_out[known:]
         site_education = [p.pop("education", None) for p in newcomers]

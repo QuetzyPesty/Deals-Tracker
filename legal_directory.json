@@ -1,6 +1,6 @@
 {
   "stats": {
-    "people": 5043,
+    "people": 5102,
     "firms": 175,
     "deals": 1010,
     "practice_areas": 6
@@ -266,7 +266,7 @@
     },
     {
       "firm": "AZB & Partners",
-      "people_count": 358,
+      "people_count": 362,
       "practice_groups": [
         {
           "area": "Unclassified",
@@ -418,13 +418,16 @@
             5047,
             5048,
             5049,
-            5050
+            5050,
+            5051,
+            5052,
+            5053,
+            5054
           ]
         },
         {
           "area": "Mergers & Acquisitions",
           "person_ids": [
-            2665,
             2127,
             3213,
             2668,
@@ -440,6 +443,7 @@
             819,
             2815,
             2980,
+            2665,
             817,
             2811,
             585,
@@ -3894,7 +3898,7 @@
     },
     {
       "firm": "Khaitan & Co",
-      "people_count": 844,
+      "people_count": 861,
       "practice_groups": [
         {
           "area": "Mergers & Acquisitions",
@@ -4710,10 +4714,6 @@
             2794,
             2792,
             1866,
-            5051,
-            5052,
-            5053,
-            5054,
             5055,
             5056,
             5057,
@@ -4782,7 +4782,28 @@
             5120,
             5121,
             5122,
-            5123
+            5123,
+            5124,
+            5125,
+            5126,
+            5127,
+            5128,
+            5129,
+            5130,
+            5131,
+            5132,
+            5133,
+            5134,
+            5135,
+            5136,
+            5137,
+            5138,
+            5139,
+            5140,
+            5141,
+            5142,
+            5143,
+            5144
           ]
         },
         {
@@ -6183,7 +6204,7 @@
     },
     {
       "firm": "Shardul Amarchand Mangaldas & Co",
-      "people_count": 541,
+      "people_count": 546,
       "practice_groups": [
         {
           "area": "Mergers & Acquisitions",
@@ -6630,27 +6651,6 @@
             2045,
             4259,
             2750,
-            5124,
-            5125,
-            5126,
-            5127,
-            5128,
-            5129,
-            5130,
-            5131,
-            5132,
-            5133,
-            5134,
-            5135,
-            5136,
-            5137,
-            5138,
-            5139,
-            5140,
-            5141,
-            5142,
-            5143,
-            5144,
             5145,
             5146,
             5147,
@@ -6698,7 +6698,33 @@
             5189,
             5190,
             5191,
-            5192
+            5192,
+            5193,
+            5194,
+            5195,
+            5196,
+            5197,
+            5198,
+            5199,
+            5200,
+            5201,
+            5202,
+            5203,
+            5204,
+            5205,
+            5206,
+            5207,
+            5208,
+            5209,
+            5210,
+            5211,
+            5212,
+            5213,
+            5214,
+            5215,
+            5216,
+            5217,
+            5218
           ]
         },
         {
@@ -7434,7 +7460,7 @@
     },
     {
       "firm": "Trilegal",
-      "people_count": 646,
+      "people_count": 679,
       "practice_groups": [
         {
           "area": "Mergers & Acquisitions",
@@ -8293,7 +8319,40 @@
             4435,
             191,
             2640,
-            5193
+            5219,
+            5220,
+            5221,
+            5222,
+            5223,
+            5224,
+            5225,
+            5226,
+            5227,
+            5228,
+            5229,
+            5230,
+            5231,
+            5232,
+            5233,
+            5234,
+            5235,
+            5236,
+            5237,
+            5238,
+            5239,
+            5240,
+            5241,
+            5242,
+            5243,
+            5244,
+            5245,
+            5246,
+            5247,
+            5248,
+            5249,
+            5250,
+            5251,
+            5252
           ]
         },
         {
@@ -8693,48 +8752,6 @@
         }
       ],
       "snapshot": "Khaitan & Co Advised Pricol Limited, Pricol Autotech And Its Promoters On Sale Of Entire Promoter..."
-    },
-    {
-      "id": 2665,
-      "name": "A. Robin Singh",
-      "firm": "AZB & Partners",
-      "role": "Partner",
-      "role_bucket": "Partner",
-      "transaction_types": [
-        "acquisition",
-        "stake acquisition"
-      ],
-      "practice_areas": [
-        "Mergers & Acquisitions"
-      ],
-      "clients": [
-        "Edelweiss Group/Nido Home Finance"
-      ],
-      "deals": [
-        {
-          "headline": "Trilegal advises Carlyle on ₹2,100 crore stake acquisition in Edelweiss's Nido Home Finance",
-          "client": "Edelweiss Group/Nido Home Finance",
-          "client_confirmed": true,
-          "url": "https://www.barandbench.com/dealstreet/trilegal-advises-carlyle-on-2100-crore-stake-acquisition-in-edelweisss-nido-home-finance",
-          "source": "Bar & Bench",
-          "published_at": "2026-02-13",
-          "types": [
-            "acquisition",
-            "stake acquisition"
-          ],
-          "practice_areas": [
-            "Mergers & Acquisitions"
-          ],
-          "value": {
-            "raw": "₹2,100 crore",
-            "currency": "INR",
-            "amount": 21000000000,
-            "amount_inr": 21000000000,
-            "approx": false
-          }
-        }
-      ],
-      "snapshot": "Trilegal advises Carlyle on ₹2,100 crore stake acquisition in Edelweiss's Nido Home Finance"
     },
     {
       "id": 2138,
@@ -10138,7 +10155,7 @@
       "snapshot": "CAM, SAM, Trilegal act on Amagi Media Labs ₹1,788.62 crore IPO - Bar and Bench"
     },
     {
-      "id": 5124,
+      "id": 5145,
       "name": "Aarthi Lakshminarayanan",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -10766,6 +10783,24 @@
         "degree": "B.A., LLB. (Hons.), Army Institute of Law, Mohali",
         "year": "2011",
         "source_url": "https://www.cyrilshroff.com/people/aashima-johur/"
+      }
+    },
+    {
+      "id": 5146,
+      "name": "Aashish Gupta",
+      "firm": "Shardul Amarchand Mangaldas & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.amsshardul.com/team/aashish-gupta/",
+      "education": {
+        "school": "NALSAR Hyderabad",
+        "degree": "B.A. LL.B, (Hons.), NALSAR University of Law, Hyderabad",
+        "source_url": "https://www.amsshardul.com/team/aashish-gupta/"
       }
     },
     {
@@ -12102,7 +12137,26 @@
           "value": null
         }
       ],
-      "snapshot": "Argus Partners, Trilegal act on Surya Hospitals securing investment from Novo Holdings"
+      "snapshot": "Argus Partners, Trilegal act on Surya Hospitals securing investment from Novo Holdings",
+      "profile_url": "https://trilegal.com/people/aayush-kumar/",
+      "education": {
+        "school": "NLU Jodhpur",
+        "degree": "National Law University, Jodhpur",
+        "source_url": "https://trilegal.com/people/aayush-kumar/"
+      }
+    },
+    {
+      "id": 5219,
+      "name": "Aayush Mitruka",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration, White-Collar Crime",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/aayush-mitruka/"
     },
     {
       "id": 903,
@@ -13569,7 +13623,8 @@
           "value": null
         }
       ],
-      "snapshot": "Cyril Amarchand Mangaldas cements Ambuja – ACC merger - Bar and Bench"
+      "snapshot": "Cyril Amarchand Mangaldas cements Ambuja – ACC merger - Bar and Bench",
+      "profile_url": "https://trilegal.com/people/abhilash-pillai/"
     },
     {
       "id": 4882,
@@ -14616,6 +14671,25 @@
       }
     },
     {
+      "id": 5055,
+      "name": "Abhinav Chandan",
+      "firm": "Khaitan & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/abhinav-chandan",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "B.A. LL.B. (Hons.), National University of Juridical Sciences, Kolkata (2009)",
+        "year": "2009",
+        "source_url": "https://www.khaitanco.com/people/abhinav-chandan"
+      }
+    },
+    {
       "id": 1292,
       "name": "Abhinav Kumar",
       "firm": "Talwar Thakore & Associates",
@@ -15361,7 +15435,8 @@
         "degree": "Gujarat National Law University (degree not stated)",
         "further": "LLM, New York University School of Law and National University of Singapore",
         "source_url": "https://trilegal.com/people/abhinav-maker/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/abhinav-maker/"
     },
     {
       "id": 1076,
@@ -17153,7 +17228,13 @@
           }
         }
       ],
-      "snapshot": "Trilegal advises Bluspring Enterprises on acquisition of Steag Energy Services"
+      "snapshot": "Trilegal advises Bluspring Enterprises on acquisition of Steag Energy Services",
+      "profile_url": "https://trilegal.com/people/abhishek-dubey/",
+      "education": {
+        "school": "HNLU Raipur",
+        "degree": "Hidayatullah National Law University, Raipur",
+        "source_url": "https://trilegal.com/people/abhishek-dubey/"
+      }
     },
     {
       "id": 446,
@@ -17461,6 +17542,12 @@
         }
       ],
       "snapshot": "Argus Partners, Trilegal act on Surya Hospitals securing investment from Novo Holdings",
+      "profile_url": "https://trilegal.com/people/abhishek-guha/",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "BA LLB Hons, The National University of Juridical Sciences, Kolkata",
+        "source_url": "https://trilegal.com/people/abhishek-guha/"
+      },
       "same_name_elsewhere": [
         {
           "id": 2264,
@@ -17966,6 +18053,12 @@
         }
       ],
       "snapshot": "Trilegal advised Patel Greentech on tender process for 700 MW solar project in Gujarat",
+      "profile_url": "https://trilegal.com/people/abhishek-kumar/",
+      "education": {
+        "school": "NLU Odisha",
+        "degree": "National Law University, Odisha",
+        "source_url": "https://trilegal.com/people/abhishek-kumar/"
+      },
       "same_name_elsewhere": [
         {
           "id": 1892,
@@ -19302,7 +19395,7 @@
       "snapshot": "JSA acts on Shubham Housing Development Finance $96 million fundraise"
     },
     {
-      "id": 5051,
+      "id": 5056,
       "name": "Achint Kaur",
       "firm": "Khaitan & Co",
       "role": "Legal Advisor",
@@ -20117,7 +20210,13 @@
           }
         }
       ],
-      "snapshot": "Trilegal assists Zetwerk on DRHP filing - Bar and Bench"
+      "snapshot": "Trilegal assists Zetwerk on DRHP filing - Bar and Bench",
+      "profile_url": "https://trilegal.com/people/adhunika-premkumar/",
+      "education": {
+        "school": "Christ University",
+        "degree": "School of Law, Christ University",
+        "source_url": "https://trilegal.com/people/adhunika-premkumar/"
+      }
     },
     {
       "id": 4374,
@@ -20481,7 +20580,13 @@
           "value": null
         }
       ],
-      "snapshot": "JSA, JM+P act on Iscon Balaji Foods $215 million Series A fundraise"
+      "snapshot": "JSA, JM+P act on Iscon Balaji Foods $215 million Series A fundraise",
+      "profile_url": "https://trilegal.com/people/aditi-goyal/",
+      "education": {
+        "school": "Delhi University",
+        "degree": "University of Delhi",
+        "source_url": "https://trilegal.com/people/aditi-goyal/"
+      }
     },
     {
       "id": 4542,
@@ -22130,6 +22235,24 @@
       }
     },
     {
+      "id": 5220,
+      "name": "Aditya Bhargava",
+      "firm": "Trilegal",
+      "role": "Partner - Banking and Finance",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/aditya-bhargava/",
+      "education": {
+        "school": "NLU Jodhpur",
+        "degree": "Education: B.Sc (Hons) LLB (Hons) National Law University, Jodhpur",
+        "source_url": "https://trilegal.com/people/aditya-bhargava/"
+      }
+    },
+    {
       "id": 3878,
       "name": "Aditya Bhatia",
       "firm": "Khaitan & Co",
@@ -22771,6 +22894,25 @@
         }
       ],
       "snapshot": "CAM advises Jindal Power on acquisition of 1320 MW thermal power plant in Haryana"
+    },
+    {
+      "id": 5057,
+      "name": "Aditya Gupta",
+      "firm": "Khaitan & Co",
+      "role": "Counsel",
+      "role_bucket": "Counsel",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/aditya-gupta",
+      "education": {
+        "school": "NLU Jodhpur",
+        "degree": "B.B.A. LL.B. (Hons.), National Law University, Jodhpur (2016)",
+        "year": "2016",
+        "source_url": "https://www.khaitanco.com/people/aditya-gupta"
+      }
     },
     {
       "id": 1868,
@@ -23880,7 +24022,7 @@
       "snapshot": "Trilegal advises Pixxel on ₹1,200 crore+ PPP Project with IN-SPACe to build Indian Earth ..."
     },
     {
-      "id": 5125,
+      "id": 5147,
       "name": "Aditya Mukherjee",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -24172,6 +24314,25 @@
         }
       ],
       "snapshot": "JSA, Cyril Amarchand Mangaldas act on Allianz - Jio General Insurance JV"
+    },
+    {
+      "id": 5058,
+      "name": "Aditya Patni",
+      "firm": "Khaitan & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/aditya-patni",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "B.S.L. LL.B., Symbiosis Law School, Symbiosis International University, Pune, India (2007)",
+        "year": "2007",
+        "source_url": "https://www.khaitanco.com/people/aditya-patni"
+      }
     },
     {
       "id": 4971,
@@ -28624,7 +28785,7 @@
       "profile_url": "https://www.azbpartners.com/people-post/ajay-bahl/"
     },
     {
-      "id": 5052,
+      "id": 5059,
       "name": "Ajay Bhargava",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -29219,6 +29380,19 @@
       "profile_url": "https://www.azbpartners.com/people-post/ajay-singh-solanki/"
     },
     {
+      "id": 4974,
+      "name": "Ajay Upadhyay",
+      "firm": "AZB & Partners",
+      "role": "Senior Partner",
+      "role_bucket": "Senior Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.azbpartners.com/people-post/ajay-upadhyay/"
+    },
+    {
       "id": 3791,
       "name": "Ajeta Anand",
       "firm": "Khaitan & Co",
@@ -29375,7 +29549,7 @@
       "snapshot": "Trilegal, JSA act on Infineon Technologies' acquisition of C2i Semiconductors"
     },
     {
-      "id": 5126,
+      "id": 5148,
       "name": "Ajit Warrier",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -29664,7 +29838,7 @@
       }
     },
     {
-      "id": 5127,
+      "id": 5149,
       "name": "Ajoy Roy",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -32892,7 +33066,7 @@
       "snapshot": "Capitaland sells ITPC Chennai to Mindspace, 360 One for ₹3000 crore - Bar and Bench"
     },
     {
-      "id": 5128,
+      "id": 5150,
       "name": "Akshay Sachthey",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -32978,6 +33152,25 @@
         }
       ],
       "snapshot": "Trilegal advises Caelux Corporation on supplying energy-producing solar glass to Rayzon Solar, Navitas Solar"
+    },
+    {
+      "id": 5151,
+      "name": "Akshay Sharma",
+      "firm": "Shardul Amarchand Mangaldas & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.amsshardul.com/team/akshay-sharma/",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "B.A.LL.B (Hons.), National Law School of India University, Bangalore (2013)",
+        "year": "2013",
+        "source_url": "https://www.amsshardul.com/team/akshay-sharma/"
+      }
     },
     {
       "id": 4329,
@@ -34642,7 +34835,8 @@
         "school": "NLIU Bhopal",
         "degree": "BA.LL.B (Hons), National Law Institute University, Bhopal",
         "source_url": "https://trilegal.com/people/albin-thomas/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/albin-thomas/"
     },
     {
       "id": 3762,
@@ -35540,7 +35734,7 @@
       "snapshot": "JSA, White & Case act on GTCR acquiring Zentiva for ₹36,600 crore"
     },
     {
-      "id": 4974,
+      "id": 4975,
       "name": "Alka Nalavadi",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -37284,7 +37478,8 @@
           }
         }
       ],
-      "snapshot": "Aditya Birla acquires Sprng Energy from Shell for $1.8 billion; Khaitan & Co, Trilegal advise"
+      "snapshot": "Aditya Birla acquires Sprng Energy from Shell for $1.8 billion; Khaitan & Co, Trilegal advise",
+      "profile_url": "https://trilegal.com/people/amar-narula/"
     },
     {
       "id": 2083,
@@ -37692,7 +37887,7 @@
       "snapshot": "Singhania & Co. Acted As Legal Counsel For VAIT"
     },
     {
-      "id": 5053,
+      "id": 5060,
       "name": "Amey Mirajkar",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -37791,7 +37986,7 @@
       }
     },
     {
-      "id": 5129,
+      "id": 5152,
       "name": "Ameya Gokhale",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -37871,7 +38066,8 @@
         "school": "ILS Pune",
         "degree": "ILS Law College, Pune (degree not stated)",
         "source_url": "https://trilegal.com/people/ameya-khandge/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/ameya-khandge/"
     },
     {
       "id": 1428,
@@ -38179,7 +38375,7 @@
       "snapshot": "Trilegal assists Zetwerk on DRHP filing - Bar and Bench"
     },
     {
-      "id": 5054,
+      "id": 5061,
       "name": "Amit Agashe",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -38221,6 +38417,24 @@
         }
       ],
       "snapshot": "Singhania & Co. Acted As Legal Counsel For VAIT"
+    },
+    {
+      "id": 5221,
+      "name": "Amit Jajoo",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration, White-Collar Crime",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/amit-jajoo/",
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "Education: L.L.B, Government Law College, Mumbai",
+        "source_url": "https://trilegal.com/people/amit-jajoo/"
+      }
     },
     {
       "id": 214,
@@ -38486,7 +38700,8 @@
           "value": null
         }
       ],
-      "snapshot": "Trilegal advises JM Financial on ₹150 crore investment in NG Electro - Bar and Bench"
+      "snapshot": "Trilegal advises JM Financial on ₹150 crore investment in NG Electro - Bar and Bench",
+      "profile_url": "https://trilegal.com/people/amit-khansaheb/"
     },
     {
       "id": 1697,
@@ -39066,6 +39281,49 @@
         "year": "2005",
         "source_url": "https://www.cyrilshroff.com/people/amita-katragadda/"
       }
+    },
+    {
+      "id": 2665,
+      "name": "Amitabh Robin Singh",
+      "firm": "AZB & Partners",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [
+        "acquisition",
+        "stake acquisition"
+      ],
+      "practice_areas": [
+        "Mergers & Acquisitions"
+      ],
+      "clients": [
+        "Edelweiss Group/Nido Home Finance"
+      ],
+      "deals": [
+        {
+          "headline": "Trilegal advises Carlyle on ₹2,100 crore stake acquisition in Edelweiss's Nido Home Finance",
+          "client": "Edelweiss Group/Nido Home Finance",
+          "client_confirmed": true,
+          "url": "https://www.barandbench.com/dealstreet/trilegal-advises-carlyle-on-2100-crore-stake-acquisition-in-edelweisss-nido-home-finance",
+          "source": "Bar & Bench",
+          "published_at": "2026-02-13",
+          "types": [
+            "acquisition",
+            "stake acquisition"
+          ],
+          "practice_areas": [
+            "Mergers & Acquisitions"
+          ],
+          "value": {
+            "raw": "₹2,100 crore",
+            "currency": "INR",
+            "amount": 21000000000,
+            "amount_inr": 21000000000,
+            "approx": false
+          }
+        }
+      ],
+      "snapshot": "Trilegal advises Carlyle on ₹2,100 crore stake acquisition in Edelweiss's Nido Home Finance",
+      "profile_url": "https://www.azbpartners.com/people-post/amitabh-robin-singh/"
     },
     {
       "id": 1525,
@@ -39743,7 +40001,7 @@
       }
     },
     {
-      "id": 4975,
+      "id": 4976,
       "name": "Amrita Sinha",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -42336,7 +42594,8 @@
         "school": "Symbiosis Pune",
         "degree": "Symbiosis Law School, Pune (degree not stated)",
         "source_url": "https://trilegal.com/people/ananya-sonthalia/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/ananya-sonthalia/"
     },
     {
       "id": 2471,
@@ -43193,7 +43452,7 @@
       }
     },
     {
-      "id": 5130,
+      "id": 5153,
       "name": "Aneesh Gupte",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -43212,7 +43471,7 @@
       }
     },
     {
-      "id": 5055,
+      "id": 5062,
       "name": "Aneesh Vempati",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -43279,7 +43538,7 @@
       "snapshot": "Slaughter and May, Eversheds Sutherland, Khaitan & Co act on Brahma AI $150 million fundraise"
     },
     {
-      "id": 5131,
+      "id": 5154,
       "name": "Angad Kochhar",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -44210,7 +44469,7 @@
       "snapshot": "Saraf and Partners advises Brookfield Business Corporation on the India carve-out and restructuring of..."
     },
     {
-      "id": 4976,
+      "id": 4977,
       "name": "Anindita Roychowdhury",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -47312,7 +47571,8 @@
         "degree": "NALSAR University of Law, Hyderabad (degree not stated)",
         "year": "2011",
         "source_url": "https://trilegal.com/people/ankit-kejriwal/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/ankit-kejriwal/"
     },
     {
       "id": 4670,
@@ -47627,7 +47887,7 @@
       "snapshot": "Desai & Diwanji acts on Anchor Offshore Services DRHP filing"
     },
     {
-      "id": 4977,
+      "id": 4978,
       "name": "Ankit Tandon",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -48351,7 +48611,7 @@
       }
     },
     {
-      "id": 4978,
+      "id": 4979,
       "name": "Ankul Goyal",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -48673,7 +48933,8 @@
         "degree": "Gujarat National Law University, Gandhinagar (degree not stated)",
         "year": "2011",
         "source_url": "https://trilegal.com/people/ankush-goyal/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/ankush-goyal/"
     },
     {
       "id": 203,
@@ -48931,7 +49192,7 @@
       "snapshot": "S&R Associates Advised ICICI Securities, Axis Capital, Citigroup And IIFL Capital On INR 11.13 Billion..."
     },
     {
-      "id": 4979,
+      "id": 4980,
       "name": "Anmol Anand",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -52732,7 +52993,8 @@
         "degree": "B.A. LL.B., Symbiosis Law School, Pune",
         "further": "M.B.L., National Law School of India University, Bangalore",
         "source_url": "https://trilegal.com/people/anubhav-ghosh/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/anubhav-ghosh/"
     },
     {
       "id": 3999,
@@ -52974,7 +53236,8 @@
         "degree": "B.B.A. LL.B. (Hons.), National University of Juridical Sciences, Kolkata",
         "further": "Bachelor of Civil Law, University of Oxford",
         "source_url": "https://trilegal.com/people/anuj-berry/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/anuj-berry/"
     },
     {
       "id": 4213,
@@ -55101,7 +55364,7 @@
       "snapshot": "S&T Legal advises Fusion CX on acquisition of impacx"
     },
     {
-      "id": 4980,
+      "id": 4981,
       "name": "Anusha Jacob",
       "firm": "AZB & Partners",
       "role": "Counsel",
@@ -55114,7 +55377,7 @@
       "profile_url": "https://www.azbpartners.com/people-post/anusha-jacob/"
     },
     {
-      "id": 4981,
+      "id": 4982,
       "name": "Anusha Jegadeesh",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -55249,6 +55512,25 @@
         }
       ],
       "snapshot": "Cyril Amarchand Mangaldas connects Dixon Technologies - vivo JV - Bar and Bench"
+    },
+    {
+      "id": 5222,
+      "name": "Anusha Ramesh",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration, White-Collar Crime",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/anusha-ramesh/",
+      "education": {
+        "school": "NLU Jodhpur",
+        "degree": "B.A. (Hons) LL.B. (Hons), National Law University Jodhpur",
+        "further": "LL.M., University of Pennsylvania Law School",
+        "source_url": "https://trilegal.com/people/anusha-ramesh/"
+      }
     },
     {
       "id": 2333,
@@ -57420,7 +57702,8 @@
         "degree": "ILS Law College, Pune (degree not stated)",
         "further": "University of Liverpool (degree not stated; page reads \"ILS Law College, Pune and University of Liverpool\")",
         "source_url": "https://trilegal.com/people/aparna-mehra/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/aparna-mehra/"
     },
     {
       "id": 3444,
@@ -57757,7 +58040,8 @@
           }
         }
       ],
-      "snapshot": "Trilegal advises Mahindra Lifespaces on JV with Mitsui Fudosan for Bengaluru housing project"
+      "snapshot": "Trilegal advises Mahindra Lifespaces on JV with Mitsui Fudosan for Bengaluru housing project",
+      "profile_url": "https://trilegal.com/people/apeksha-mattoo/"
     },
     {
       "id": 3209,
@@ -58054,7 +58338,8 @@
           "value": null
         }
       ],
-      "snapshot": "Khaitan, Shardul Amarchand Mangaldas act on Bajaj Electricals' ₹168 crore acquisition of ..."
+      "snapshot": "Khaitan, Shardul Amarchand Mangaldas act on Bajaj Electricals' ₹168 crore acquisition of ...",
+      "profile_url": "https://trilegal.com/people/apoorva-murali/"
     },
     {
       "id": 1131,
@@ -58160,7 +58445,7 @@
       "snapshot": "Shardul Amarchand Mangaldas Advised BofA Securities India And ICICI Securities on 2% Stake Sale By..."
     },
     {
-      "id": 4982,
+      "id": 4983,
       "name": "Aprajita Rana",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -58365,7 +58650,7 @@
       "snapshot": "Trilegal, AZB & Partners act on PMI Electro Mobility securing $310 million investment from KKR"
     },
     {
-      "id": 5132,
+      "id": 5155,
       "name": "Apurva Zutshi",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -58928,7 +59213,7 @@
       "profile_url": "https://www.khaitanco.com/people/aravind-venugopal"
     },
     {
-      "id": 4983,
+      "id": 4984,
       "name": "Archana Iyer",
       "firm": "AZB & Partners",
       "role": "Counsel",
@@ -60045,7 +60330,7 @@
       "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI"
     },
     {
-      "id": 5056,
+      "id": 5063,
       "name": "Arijit Sarkar",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -60748,7 +61033,8 @@
         "school": "NLSIU Bangalore",
         "degree": "NLSIU Bangalore (degree not stated)",
         "source_url": "https://trilegal.com/people/arjun-ghose/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/arjun-ghose/"
     },
     {
       "id": 906,
@@ -62573,10 +62859,11 @@
         "school": "NLU Jodhpur",
         "degree": "National Law University Jodhpur (degree not stated)",
         "source_url": "https://trilegal.com/people/arnav-dayal/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/arnav-dayal/"
     },
     {
-      "id": 4984,
+      "id": 4985,
       "name": "Arnav Hemen Shah",
       "firm": "AZB & Partners",
       "role": "Counsel",
@@ -62728,7 +63015,8 @@
         "school": "ILS Pune",
         "degree": "BSL LLB - ILS Law College Pune",
         "source_url": "https://trilegal.com/people/arnav-nagalia/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/arnav-nagalia/"
     },
     {
       "id": 2738,
@@ -63725,7 +64013,7 @@
       "snapshot": "Trilegal advises Cherry Bekaert on acquisition of Tarsus - Bar and Bench"
     },
     {
-      "id": 4985,
+      "id": 4986,
       "name": "Arun Babu",
       "firm": "AZB & Partners",
       "role": "Counsel",
@@ -64429,7 +64717,26 @@
       "snapshot": "Chandhiok & Mahajan advises Dalmia Cement on acquisition of cement business from Jaiprakash Associates"
     },
     {
-      "id": 5057,
+      "id": 5064,
+      "name": "Arvind Jhunjhunwala",
+      "firm": "Khaitan & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/arvind-jhunjhunwala",
+      "education": {
+        "school": "Calcutta University",
+        "degree": "LL.B., University of Calcutta, Kolkata, (1986)",
+        "year": "1986",
+        "source_url": "https://www.khaitanco.com/people/arvind-jhunjhunwala"
+      }
+    },
+    {
+      "id": 5065,
       "name": "Arvind Kumar Ray",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -64553,7 +64860,7 @@
       }
     },
     {
-      "id": 5133,
+      "id": 5156,
       "name": "Arvind Sharma",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -65638,7 +65945,7 @@
       "snapshot": "Obhan Mason, Shardul Amarchand Mangaldas act on Pine Labs acquiring Shopflo"
     },
     {
-      "id": 4986,
+      "id": 4987,
       "name": "Asadulla Thangal",
       "firm": "AZB & Partners",
       "role": "Counsel",
@@ -65651,7 +65958,7 @@
       "profile_url": "https://www.azbpartners.com/people-post/asadulla-thangal/"
     },
     {
-      "id": 5058,
+      "id": 5066,
       "name": "Aseem Chaturvedi",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -66407,7 +66714,7 @@
       "profile_url": "https://www.azbpartners.com/people-post/ashish-pareek/"
     },
     {
-      "id": 5059,
+      "id": 5067,
       "name": "Ashish Razdan",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -66722,7 +67029,7 @@
       "snapshot": "Advent International set to invest ~₹2,750 crore in Aditya Birla Housing Finance; CAM, AZB advise"
     },
     {
-      "id": 4987,
+      "id": 4988,
       "name": "Ashnee Desai",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -66735,7 +67042,7 @@
       "profile_url": "https://www.azbpartners.com/people-post/ashnee-desai/"
     },
     {
-      "id": 5134,
+      "id": 5157,
       "name": "Ashni Roy",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -67388,7 +67695,7 @@
       "profile_url": "https://www.azbpartners.com/people-post/ashwath-rau/"
     },
     {
-      "id": 5060,
+      "id": 5068,
       "name": "Ashwin Bishnoi",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -67547,7 +67854,8 @@
         "year": "1998",
         "further": "LL.M. Duke University School of Law (IP and pharmaceuticals; 2004 per Bar & Bench)",
         "source_url": "https://trilegal.com/people/ashwin-sapra/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/ashwin-sapra/"
     },
     {
       "id": 3472,
@@ -67936,10 +68244,11 @@
         "school": "GLC Mumbai",
         "degree": "Government Law College Mumbai (degree not stated)",
         "source_url": "https://trilegal.com/people/ashwyn-misra/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/ashwyn-misra/"
     },
     {
-      "id": 4988,
+      "id": 4989,
       "name": "Asif Ahmed",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -68134,7 +68443,8 @@
         "degree": "ILS Law College University of Pune (degree not stated)",
         "further": "Masters in Business Laws - NLSIU Bangalore",
         "source_url": "https://trilegal.com/people/astha-srivastava/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/astha-srivastava/"
     },
     {
       "id": 699,
@@ -68686,7 +68996,7 @@
       "profile_url": "https://www.azbpartners.com/people-post/atreya-bhattacharya/"
     },
     {
-      "id": 5135,
+      "id": 5158,
       "name": "Atreyee Sarkar",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -68775,6 +69085,42 @@
         }
       ],
       "snapshot": "Lakshmikumaran & Sridharan Attorneys Advises Toyota Group On Acquisition Of Car Dealership Business From..."
+    },
+    {
+      "id": 5223,
+      "name": "Atul Gupta",
+      "firm": "Trilegal",
+      "role": "Partner - Corporate, Labour and Employment",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/atul-gupta/",
+      "education": {
+        "school": "Pune University (college not named)",
+        "degree": "University of Pune",
+        "source_url": "https://trilegal.com/people/atul-gupta/"
+      }
+    },
+    {
+      "id": 5224,
+      "name": "Atul Jain",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/atul-jain/",
+      "education": {
+        "school": "Mumbai University (college not named)",
+        "degree": "B.L.S. LL.B, Mumbai University",
+        "source_url": "https://trilegal.com/people/atul-jain/"
+      }
     },
     {
       "id": 1475,
@@ -68988,7 +69334,7 @@
       "profile_url": "https://www.khaitanco.com/people/atul-pandey"
     },
     {
-      "id": 5061,
+      "id": 5069,
       "name": "Atul Shanker Mathur",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -72584,7 +72930,7 @@
       "snapshot": "Khaitan & Co advises as BKT Tyres wheels in Pirelli to India"
     },
     {
-      "id": 4989,
+      "id": 4990,
       "name": "Ayush Tandon",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -73860,7 +74206,7 @@
       "snapshot": "JSA advises Volvo on NBFC joint venture with Eicher Motors - Bar and Bench"
     },
     {
-      "id": 5062,
+      "id": 5070,
       "name": "Basava Rao",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -74359,7 +74705,8 @@
         "degree": "B.A., LL.B. (Hons.), School of Law, Christ University, Bengaluru",
         "year": "2017",
         "source_url": "https://www.khaitanco.com/people/bhagirath-ashiya"
-      }
+      },
+      "profile_url": "https://www.khaitanco.com/people/bhagirath-ashiya"
     },
     {
       "id": 1090,
@@ -74667,7 +75014,8 @@
         "school": "NLSIU Bangalore",
         "degree": "NLSIU Bangalore (degree not stated)",
         "source_url": "https://trilegal.com/people/bhakta-patnaik/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/bhakta-patnaik/"
     },
     {
       "id": 1256,
@@ -76233,7 +76581,7 @@
       }
     },
     {
-      "id": 5136,
+      "id": 5159,
       "name": "Bhargava K.S",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -76499,7 +76847,7 @@
       "snapshot": "CAM, Trilegal act on Powerica ₹1,100 crore IPO - Bar and Bench"
     },
     {
-      "id": 4990,
+      "id": 4991,
       "name": "Bhargavi Ravi",
       "firm": "AZB & Partners",
       "role": "Counsel",
@@ -77046,7 +77394,7 @@
       "snapshot": "Khaitan & Co, Shardul Amarchand Mangaldas act on BNP Paribas Cardif acquiring stake in IndiaFirst Life..."
     },
     {
-      "id": 4991,
+      "id": 4992,
       "name": "Bhavana Alexander",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -77706,7 +78054,7 @@
       "snapshot": "SNG & Partners advises ICICI managed Fund on acquisition of Purva Ruby Properties"
     },
     {
-      "id": 4992,
+      "id": 4993,
       "name": "Bhavya Mohan",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -78741,7 +79089,7 @@
       "snapshot": "JSA acts on Raajmarg Infrastructure InvIT ₹6,000 crore IPO - Bar and Bench"
     },
     {
-      "id": 5063,
+      "id": 5071,
       "name": "Bijal Ajinkya",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -78761,7 +79109,7 @@
       }
     },
     {
-      "id": 5137,
+      "id": 5160,
       "name": "Bikram Chaudhuri",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -78820,7 +79168,7 @@
       "snapshot": "JSA, Khaitan act on Coforge's $2.35 billion acquisition of Encora - Bar and Bench"
     },
     {
-      "id": 5138,
+      "id": 5161,
       "name": "Binsy Susan",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -80002,7 +80350,8 @@
         "year": "2010",
         "further": "Postgraduate law degree University of Cambridge (not called LLM; no year)",
         "source_url": "https://trilegal.com/people/brajendu-bhaskar/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/brajendu-bhaskar/"
     },
     {
       "id": 2961,
@@ -81119,7 +81468,7 @@
       "snapshot": "Bharucha, Kanga & Co act on Swaraj Green Power and Fuel ₹1,100 crore proposed IPO"
     },
     {
-      "id": 4993,
+      "id": 4994,
       "name": "Chandni Anand",
       "firm": "AZB & Partners",
       "role": "Counsel",
@@ -81394,7 +81743,8 @@
           "value": null
         }
       ],
-      "snapshot": "Trilegal advises Pluxee Group on acquisition of ProEves - Bar and Bench"
+      "snapshot": "Trilegal advises Pluxee Group on acquisition of ProEves - Bar and Bench",
+      "profile_url": "https://trilegal.com/people/charandeep-kaur/"
     },
     {
       "id": 2130,
@@ -82585,7 +82935,8 @@
         "degree": "B.A. LL.B. (Hons.) NALSAR Hyderabad",
         "further": "LL.M. University of California Berkeley School of Law",
         "source_url": "https://trilegal.com/people/chitra-rentala/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/chitra-rentala/"
     },
     {
       "id": 865,
@@ -84205,7 +84556,7 @@
       "snapshot": "Shardul Amarchand Mangaldas, ALMT Legal, JSA act on Tonbo Imaging ₹852 crore IPO"
     },
     {
-      "id": 5139,
+      "id": 5162,
       "name": "Danish Kazi",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -84546,7 +84897,7 @@
       "snapshot": "Vidhigya Associates acts on Sunshine Pictures ₹282 crore IPO"
     },
     {
-      "id": 4994,
+      "id": 4995,
       "name": "Darshika Kothari",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -85921,6 +86272,26 @@
         "degree": "B.A. LL.B. (Hons) Gujarat National Law University",
         "further": "LL.M. University of Chicago Law School",
         "source_url": "https://trilegal.com/people/deep-choudhuri/"
+      },
+      "profile_url": "https://trilegal.com/people/deep-choudhuri/"
+    },
+    {
+      "id": 5225,
+      "name": "Deep Rao Palepu",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/deep-rao-palepu/",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "B.A. LL.B., National University of Juridical Sciences, Kolkata",
+        "further": "LL.M., Columbia Law School, New York",
+        "source_url": "https://trilegal.com/people/deep-rao-palepu/"
       }
     },
     {
@@ -87968,7 +88339,8 @@
         "degree": "LL.B., ILS Pune",
         "further": "LL.M., Mumbai University",
         "source_url": "https://www.legal500.com/firms/32018-trilegal/c-india/lawyers/762925-delano-furtado"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/delano-furtado/"
     },
     {
       "id": 300,
@@ -90925,7 +91297,7 @@
       }
     },
     {
-      "id": 4995,
+      "id": 4996,
       "name": "Dhirajkumar Totala",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -90938,7 +91310,7 @@
       "profile_url": "https://www.azbpartners.com/people-post/dhirajkumar-totala/"
     },
     {
-      "id": 5064,
+      "id": 5072,
       "name": "Dhritiman Roy",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -91396,7 +91768,8 @@
         "degree": "LL.B. University of Delhi",
         "year": "2010",
         "source_url": "https://trilegal.com/people/dhruv-gupta/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/dhruv-gupta/"
     },
     {
       "id": 1454,
@@ -92414,7 +92787,7 @@
       "snapshot": "Clifford Chance Advised Lenders On The Financing Of 2.6GW Taweelah C Power Plant In Abu Dhabi"
     },
     {
-      "id": 5065,
+      "id": 5073,
       "name": "Digant Popat",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -94240,7 +94613,7 @@
       "profile_url": "https://www.khaitanco.com/people/divaspati-singh"
     },
     {
-      "id": 5066,
+      "id": 5074,
       "name": "Divi Dutta",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -95518,7 +95891,7 @@
       "snapshot": "Trilegal, AZB & Partners act on BookMyShow securing investment from KKR"
     },
     {
-      "id": 5067,
+      "id": 5075,
       "name": "Diwakar Maheshwari",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -96129,7 +96502,7 @@
       "snapshot": "SAM advises Anzen India on acquisition of majority stake in 12 Solar"
     },
     {
-      "id": 5140,
+      "id": 5163,
       "name": "Dorothy Thomas",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -96331,7 +96704,7 @@
       "profile_url": "https://www.khaitanco.com/people/siddharth-srivastava"
     },
     {
-      "id": 5141,
+      "id": 5164,
       "name": "Dr. Shardul S. Shroff",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Executive Chairman",
@@ -97837,7 +98210,7 @@
       "snapshot": "JSA advises Hexagon AB on sale of Design & Engineering business to Cadence Design Systems"
     },
     {
-      "id": 5142,
+      "id": 5165,
       "name": "Ekta Gupta",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -100682,7 +101055,7 @@
       "profile_url": "https://www.khaitanco.com/people/gahan-singh"
     },
     {
-      "id": 5068,
+      "id": 5076,
       "name": "Ganapathy Subbiah",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -100830,7 +101203,8 @@
         "degree": "West Bengal National University of Juridical Sciences (NUJS), Kolkata (degree not named)",
         "year": "2007",
         "source_url": "https://trilegal.com/people/ganesh-rao/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/ganesh-rao/"
     },
     {
       "id": 2466,
@@ -102034,7 +102408,7 @@
       "snapshot": "Advent International set to invest ~₹2,750 crore in Aditya Birla Housing Finance; CAM, AZB advise"
     },
     {
-      "id": 5069,
+      "id": 5077,
       "name": "Gaurav Juneja",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -102335,7 +102709,7 @@
       "snapshot": "JSA acts on ~₹241 crore greenfield project financing for BluPine Energy's 150 MW FDRE ..."
     },
     {
-      "id": 4996,
+      "id": 4997,
       "name": "Gaurav Priyadarshi",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -102860,7 +103234,8 @@
         "year": "2005",
         "further": "Masters of Law, New York University School of Law, 2007",
         "source_url": "https://trilegal.com/people/gauri-chhabra/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/gauri-chhabra/"
     },
     {
       "id": 4673,
@@ -103077,7 +103452,8 @@
         "degree": "LL.B., Symbiosis Law School, Pune",
         "year": "2011",
         "source_url": "https://trilegal.com/people/gautam-chabra/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/gautam-chabra/"
     },
     {
       "id": 568,
@@ -103332,7 +103708,8 @@
         "degree": "School of Law, Christ University, Bengaluru (degree not stated)",
         "year": "2011",
         "source_url": "https://trilegal.com/news-insights/trilegal-elects-five-counsels-to-partnership/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/gautam-chawla/"
     },
     {
       "id": 1204,
@@ -103541,7 +103918,7 @@
       }
     },
     {
-      "id": 4997,
+      "id": 4998,
       "name": "Gautam Rego",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -103897,7 +104274,8 @@
         "school": "Symbiosis Pune",
         "degree": "Symbiosis University of Pune (degree not stated)",
         "source_url": "https://trilegal.com/people/gautam-singh/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/gautam-singh/"
     },
     {
       "id": 1787,
@@ -103959,7 +104337,7 @@
       "profile_url": "https://www.khaitanco.com/people/gautam-suseel"
     },
     {
-      "id": 4998,
+      "id": 4999,
       "name": "Gautam Varma",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -106278,7 +106656,7 @@
       "snapshot": "Rajani Associates assists Associated Power Structures on securing ₹1,225 crore from ..."
     },
     {
-      "id": 5070,
+      "id": 5078,
       "name": "Govinda Toshniwal",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -106946,7 +107324,7 @@
       }
     },
     {
-      "id": 4999,
+      "id": 5000,
       "name": "Gursimran Kohli",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -108054,7 +108432,7 @@
       "snapshot": "IC RegFin, JSA, TT&A, Resolution Law acts on Astranova Mobility Series A fundraise"
     },
     {
-      "id": 5143,
+      "id": 5166,
       "name": "Hardik Thakker",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -108676,7 +109054,7 @@
       "snapshot": "Kwality Wall’s scoops up 63.7% majority stake in Go Zero; Anagram Partners, S&R Associates advise"
     },
     {
-      "id": 5000,
+      "id": 5001,
       "name": "Harpreet Singh Ajmani",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -109313,6 +109691,7 @@
         "degree": "National Law School of India University, Bangalore (degree not stated)",
         "source_url": "https://trilegal.com/people/harsh-jain/"
       },
+      "profile_url": "https://trilegal.com/people/harsh-jain/",
       "same_name_elsewhere": [
         {
           "id": 619,
@@ -109327,7 +109706,7 @@
       }
     },
     {
-      "id": 5001,
+      "id": 5002,
       "name": "Harsh Kabra",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -109640,7 +110019,8 @@
         "degree": "B.S.L. LL.B., Symbiosis Law School, Pune",
         "year": "2007",
         "source_url": "https://trilegal.com/people/harsh-maggon/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/harsh-maggon/"
     },
     {
       "id": 4247,
@@ -110448,7 +110828,7 @@
       "snapshot": "Cyril Amarchand Mangaldas, Trilegal, TT&A, Hogan Lovells Cadwalader act on Rentomojo ₹1,255 crore IPO"
     },
     {
-      "id": 5002,
+      "id": 5003,
       "name": "Harshil Dalal",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -113122,7 +113502,7 @@
       "snapshot": "AZB & Partners Advised Paras Healthcare On Its INR 14,500 Million Initial Public Offering"
     },
     {
-      "id": 5144,
+      "id": 5167,
       "name": "Hemant Krishna",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -113837,7 +114217,13 @@
           "value": null
         }
       ],
-      "snapshot": "Trilegal, CAM, Latham, AZB, Equilex, Macfarlanes advise on Mittal-Poonawalla consortium ..."
+      "snapshot": "Trilegal, CAM, Latham, AZB, Equilex, Macfarlanes advise on Mittal-Poonawalla consortium ...",
+      "profile_url": "https://trilegal.com/people/himanshu-sinha/",
+      "education": {
+        "school": "Delhi University",
+        "degree": "University of Delhi",
+        "source_url": "https://trilegal.com/people/himanshu-sinha/"
+      }
     },
     {
       "id": 3948,
@@ -114609,6 +114995,24 @@
         }
       ],
       "snapshot": "Cyril Amarchand Mangaldas advises University of New South Wales on setting up campus ..."
+    },
+    {
+      "id": 5226,
+      "name": "Hridhay Khurana",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration, White-Collar Crime",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/hridhay-khurana/",
+      "education": {
+        "school": "Mumbai University (college not named)",
+        "degree": "B.L.S. LL.B, Mumbai University",
+        "source_url": "https://trilegal.com/people/hridhay-khurana/"
+      }
     },
     {
       "id": 52,
@@ -115440,7 +115844,7 @@
       }
     },
     {
-      "id": 5145,
+      "id": 5168,
       "name": "Ila Kapoor",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -117387,7 +117791,7 @@
       "snapshot": "Trilegal, CAM, Latham, AZB, Equilex, Macfarlanes advise on Mittal-Poonawalla consortium ..."
     },
     {
-      "id": 5003,
+      "id": 5004,
       "name": "Ishan Handa",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -117445,6 +117849,24 @@
         "source_url": "https://khaitanco.com/people/ishan-johri"
       },
       "profile_url": "https://www.khaitanco.com/people/ishan-johri"
+    },
+    {
+      "id": 5079,
+      "name": "Ishan Khanna",
+      "firm": "Khaitan & Co",
+      "role": "Counsel",
+      "role_bucket": "Counsel",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/ishan-khanna",
+      "education": {
+        "school": "HNLU Raipur",
+        "degree": "B.A. LL.B (Hons.), Hidayatullah National Law University, Raipur",
+        "source_url": "https://www.khaitanco.com/people/ishan-khanna"
+      }
     },
     {
       "id": 1805,
@@ -119135,7 +119557,7 @@
       "snapshot": "Khaitan & Co advises Megaport on acquisition of Aryaka Networks"
     },
     {
-      "id": 5146,
+      "id": 5169,
       "name": "J.V. Abhay",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -119344,6 +119766,24 @@
         }
       ],
       "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI"
+    },
+    {
+      "id": 5227,
+      "name": "Jafar Alam",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/jafar-alam/",
+      "education": {
+        "school": "Delhi University",
+        "degree": "St. Stephen’s College and the Faculty of Law, University of Delhi",
+        "source_url": "https://trilegal.com/people/jafar-alam/"
+      }
     },
     {
       "id": 4657,
@@ -120203,7 +120643,8 @@
         "year": "2013",
         "further": "LL.M. (Law and Technology), University of California Berkeley School of Law, 2016",
         "source_url": "https://trilegal.com/people/jaideep-reddy/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/jaideep-reddy/"
     },
     {
       "id": 3205,
@@ -121712,7 +122153,8 @@
         "school": "NLSIU Bangalore",
         "degree": "B.A. LLB, National Law School of India University, Bangalore",
         "source_url": "https://trilegal.com/people/janmali-manikala/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/janmali-manikala/"
     },
     {
       "id": 3423,
@@ -124228,7 +124670,7 @@
       }
     },
     {
-      "id": 5071,
+      "id": 5080,
       "name": "Jeevan Ballav Panda",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -126329,6 +126771,25 @@
         "school": "NLU Delhi",
         "degree": "B.A. LL.B. (Hons.), National Law University, Delhi",
         "source_url": "https://trilegal.com/people/jishnu-sanyal/"
+      },
+      "profile_url": "https://trilegal.com/people/jishnu-sanyal/"
+    },
+    {
+      "id": 5228,
+      "name": "Jitendra Motwani",
+      "firm": "Trilegal",
+      "role": "Partner - Tax, Dispute Resolution and Arbitration",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/jitendra-motwani/",
+      "education": {
+        "school": "KC Law College Mumbai",
+        "degree": "Bcom LLB, KC College",
+        "source_url": "https://trilegal.com/people/jitendra-motwani/"
       }
     },
     {
@@ -126636,7 +127097,7 @@
       "snapshot": "Wilson Sonsini, JSA, Latham act on Marvell's acquisition of Celestial AI"
     },
     {
-      "id": 5147,
+      "id": 5170,
       "name": "Jogeshwar Mishra",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -127434,7 +127895,8 @@
         "degree": "ILS Law College, Pune (degree not named)",
         "year": "2002",
         "source_url": "https://www.barandbench.com/news/joseph-jimmy-leaves-cam-to-join-trilegal-as-partner"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/joseph-jimmy/"
     },
     {
       "id": 4026,
@@ -128330,6 +128792,25 @@
       "snapshot": "KreditBee becomes Unicorn with $280 million Series E fundraise; Touchstone, Trilegal ..."
     },
     {
+      "id": 5229,
+      "name": "Juhi Mathur",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/juhi-mathur/",
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "B.LS. LL.B., Government Law College, Mumbai",
+        "further": "LL.M., International Dispute Settlement (MIDS), University of Geneva and Graduate Institute of International and Development Studies",
+        "source_url": "https://trilegal.com/people/juhi-mathur/"
+      }
+    },
+    {
       "id": 3448,
       "name": "Juhi Mittal",
       "firm": "Cyril Amarchand Mangaldas",
@@ -128844,7 +129325,7 @@
       "snapshot": "Trilegal advises Mahindra Lifespaces on JV with Mitsui Fudosan for Bengaluru housing project"
     },
     {
-      "id": 5072,
+      "id": 5081,
       "name": "Jyoti Sinha",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -129700,7 +130181,8 @@
         "school": "NLU Jodhpur",
         "degree": "Dual degree in Business and Law, National Law University, Jodhpur",
         "source_url": "https://trilegal.com/people/kabeer-mathur/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/kabeer-mathur/"
     },
     {
       "id": 3981,
@@ -130369,6 +130851,19 @@
       "snapshot": "Trilegal acts on Capital Infra Trust ₹1,250 crore QIP and ₹345 crore preferential issue"
     },
     {
+      "id": 5005,
+      "name": "Kamal Shankar",
+      "firm": "AZB & Partners",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.azbpartners.com/people-post/kamal-shankar/"
+    },
+    {
       "id": 1886,
       "name": "Kamayani Mittal",
       "firm": "Khaitan & Co",
@@ -130997,7 +131492,7 @@
       "snapshot": "DSK Legal, Trilegal, JSA, Phoenix Legal, Aretha Legal act on FarMart $35 million Series C fundraise"
     },
     {
-      "id": 5148,
+      "id": 5171,
       "name": "Kanika Goenka",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -131558,7 +132053,8 @@
         "school": "Symbiosis Pune",
         "degree": "BBA LLB, Symbiosis Law School",
         "source_url": "https://trilegal.com/people/kanishka-maggon/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/kanishka-maggon/"
     },
     {
       "id": 961,
@@ -131620,7 +132116,8 @@
         "school": "NLSIU Bangalore",
         "degree": "National Law School of India University, Bengaluru (degree not named)",
         "source_url": "https://www.barandbench.com/news/jsa-kannan-rahul-join-trilegal-partnership"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/kannan-rahul/"
     },
     {
       "id": 2207,
@@ -131699,7 +132196,7 @@
       "snapshot": "SAM acts on Nazara's ₹918 crore stake acquisition in Bluetile Games and BestPlay Systems"
     },
     {
-      "id": 5004,
+      "id": 5006,
       "name": "Kapil Arora",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -132218,7 +132715,7 @@
       "snapshot": "Cyril Amarchand Mangaldas Advised Adani Ports And Special Economic Zone Limited On Its Proposed..."
     },
     {
-      "id": 5149,
+      "id": 5172,
       "name": "Karan Joseph",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -132835,10 +133332,10 @@
       }
     },
     {
-      "id": 5193,
+      "id": 5230,
       "name": "Karan Singh",
       "firm": "Trilegal",
-      "role": "Partner",
+      "role": "Partner - Corporate, Restructuring, Special Situations and Insolvency",
       "role_bucket": "Partner",
       "transaction_types": [],
       "practice_areas": [],
@@ -133186,6 +133683,24 @@
         }
       ],
       "snapshot": "SAM advises on ₹2,300 crore refinancing of Jayaswal Neco Industries - Bar and Bench"
+    },
+    {
+      "id": 5231,
+      "name": "Karishma Dodeja",
+      "firm": "Trilegal",
+      "role": "Partner - Corporate, Restructuring, Special Situations and Insolvency",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/karishma-dodeja/",
+      "education": {
+        "school": "NALSAR Hyderabad",
+        "degree": "B.A. LL.B., (Hons.), National Academy of Legal Studies and Research, Hyderabad",
+        "source_url": "https://trilegal.com/people/karishma-dodeja/"
+      }
     },
     {
       "id": 3852,
@@ -134288,7 +134803,7 @@
       "snapshot": "CAM, Trilegal act on MEIL Energy acquiring a 250 MW thermal power project in Tamil Nadu ..."
     },
     {
-      "id": 5073,
+      "id": 5082,
       "name": "Kartikey Mahajan",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -134647,7 +135162,7 @@
       "snapshot": "SNG & Partners advises on inaugural investment by HDFC Capital - Hulic joint debt platform"
     },
     {
-      "id": 5074,
+      "id": 5083,
       "name": "Karun Cariappa",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -134750,7 +135265,7 @@
       "snapshot": "Trilegal, Cooley, AZB, Latham, SAM, CMS INDUSLAW act on CRED securing $900 million from Meta"
     },
     {
-      "id": 5075,
+      "id": 5084,
       "name": "Karun Mehta",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -134964,7 +135479,7 @@
       "snapshot": "Desai & Diwanji, TT&A act on Shapoorji Pallonji group's $390 million fundraise"
     },
     {
-      "id": 5005,
+      "id": 5007,
       "name": "Kashish Bhatia",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -137524,6 +138039,24 @@
         "year": "2005",
         "further": "Solicitor, Bombay Incorporated Law Society (2007)",
         "source_url": "https://www.barandbench.com/law-firms/corporate/cyril-amarchand-mangaldas-ketaki-gor-mehta-partner-gift-city-office"
+      }
+    },
+    {
+      "id": 5232,
+      "name": "Ketan Gaur",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/ketan-gaur/",
+      "education": {
+        "school": "GGSIPU Delhi",
+        "degree": "Guru Gobind Singh Indraprastha University, New Delhi",
+        "source_url": "https://trilegal.com/people/ketan-gaur/"
       }
     },
     {
@@ -140916,7 +141449,8 @@
         "school": "KC Law College Mumbai",
         "degree": "Bachelor of law, KC Law College, Mumbai University",
         "source_url": "https://trilegal.com/people/komal-dani/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/komal-dani/"
     },
     {
       "id": 4482,
@@ -141114,6 +141648,24 @@
         }
       ],
       "snapshot": "CAM, Trilegal act on MEIL Energy acquiring a 250 MW thermal power project in Tamil Nadu ..."
+    },
+    {
+      "id": 5233,
+      "name": "Kosha Thaker",
+      "firm": "Trilegal",
+      "role": "Partner - Corporate, Private Equity",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/kosha-thaker/",
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "Government Law College, Mumbai",
+        "source_url": "https://trilegal.com/people/kosha-thaker/"
+      }
     },
     {
       "id": 2390,
@@ -141392,7 +141944,8 @@
         "school": "ILS Pune",
         "degree": "B.S.L., LL.B., ILS Law College, University of Pune",
         "source_url": "https://trilegal.com/people/kosturi-ghosh/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/kosturi-ghosh/"
     },
     {
       "id": 949,
@@ -142294,6 +142847,25 @@
       "snapshot": "Khaitan & Co Advised Sumitomo Corporation On Acquisition Of 49% Equity Shareholding In Clean Solar Power..."
     },
     {
+      "id": 5085,
+      "name": "Krishnendu Sen",
+      "firm": "Khaitan & Co",
+      "role": "Counsel",
+      "role_bucket": "Counsel",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/krishnendu-sen",
+      "education": {
+        "school": "NLU Jodhpur",
+        "degree": "B.A., LL.B., (Hons.), National Law University, Jodhpur (2011)",
+        "year": "2011",
+        "source_url": "https://www.khaitanco.com/people/krishnendu-sen"
+      }
+    },
+    {
       "id": 4075,
       "name": "Kritagya Agarwal",
       "firm": "Anagram Partners",
@@ -143044,7 +143616,7 @@
       "snapshot": "Blackstone-backed Nexus shops for Kolkata mall Diamond Plaza; Khaitan, SAM advise"
     },
     {
-      "id": 5150,
+      "id": 5173,
       "name": "Kriti Kalyani",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -144902,7 +145474,8 @@
         "school": "GLC Mumbai",
         "degree": "Government Law College, Mumbai (degree not named)",
         "source_url": "https://trilegal.com/people/kunaal-shah/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/kunaal-shah/"
     },
     {
       "id": 3844,
@@ -145150,7 +145723,8 @@
         "school": "Pune University (college not named)",
         "degree": "University of Pune (degree not named)",
         "source_url": "https://trilegal.com/people/kunal-chandra/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/kunal-chandra/"
     },
     {
       "id": 3580,
@@ -145415,7 +145989,8 @@
         "degree": "LL.B., NLSIU",
         "further": "LL.M., Harvard; European Master in Law & Economics",
         "source_url": "https://www.legal500.com/firms/32018-trilegal/c-india/lawyers/1395465-kunal-gupta"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/kunal-gupta/"
     },
     {
       "id": 3403,
@@ -147391,6 +147966,24 @@
       }
     },
     {
+      "id": 5174,
+      "name": "Lalan Gupta",
+      "firm": "Shardul Amarchand Mangaldas & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.amsshardul.com/team/lalan-gupta/",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "Bachelor of Law LL.B, Symbiosis Society’s Law College",
+        "source_url": "https://www.amsshardul.com/team/lalan-gupta/"
+      }
+    },
+    {
       "id": 1432,
       "name": "Lalit Kumar",
       "firm": "JSA Advocates & Solicitors",
@@ -149277,7 +149870,7 @@
       "snapshot": "CAM advises Dixon on acquiring 51% shareholding in QTech India - Bar and Bench"
     },
     {
-      "id": 5076,
+      "id": 5086,
       "name": "M Nikhilesh Rao",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -151735,7 +152328,8 @@
         "degree": "B.L.S. LL.B., Mumbai University (Rizvi Law College)",
         "further": "Solicitor, Bombay Incorporated Law Society (per SAM profile)",
         "source_url": "https://trilegal.com/people/mahesh-wasadikar/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/mahesh-wasadikar/"
     },
     {
       "id": 1425,
@@ -152975,7 +153569,8 @@
         "school": "Bharati Vidyapeeth Pune",
         "degree": "B.B.A. LL.B., New Law College, Bharati Vidyapeeth University",
         "source_url": "https://trilegal.com/people/maitreya-rajurkar/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/maitreya-rajurkar/"
     },
     {
       "id": 2840,
@@ -154097,6 +154692,24 @@
       "snapshot": "Trilegal, CAM, Latham, AZB, Equilex, Macfarlanes advise on Mittal-Poonawalla consortium ..."
     },
     {
+      "id": 5234,
+      "name": "Mallika Chopra",
+      "firm": "Trilegal",
+      "role": "Partner - Banking and Finance",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/mallika-chopra/",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "Symbiosis Law School, Pune",
+        "source_url": "https://trilegal.com/people/mallika-chopra/"
+      }
+    },
+    {
       "id": 2161,
       "name": "Mallika Noorani",
       "firm": "Parinam Law Associates",
@@ -154862,7 +155475,7 @@
       "profile_url": "https://www.amsshardul.com/team/manan-mehta/"
     },
     {
-      "id": 5077,
+      "id": 5087,
       "name": "Manas Kumar Chaudhuri",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -157362,7 +157975,7 @@
       "snapshot": "Cyril Amarchand Mangaldas cements Ambuja – ACC merger - Bar and Bench"
     },
     {
-      "id": 5006,
+      "id": 5008,
       "name": "Manjula Baxla",
       "firm": "AZB & Partners",
       "role": "Counsel",
@@ -158563,7 +159176,7 @@
       "snapshot": "CAM advises Cerberus and IFC on ₹1,600 crore NCD subscription - Bar and Bench"
     },
     {
-      "id": 5151,
+      "id": 5175,
       "name": "Manu Nair",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -161210,7 +161823,7 @@
       "snapshot": "AZB & Partners Advised Warburg Pincus On INR 1,663 Crore Acquisition Of 38.51% Stake In Pricol Autotech..."
     },
     {
-      "id": 5078,
+      "id": 5088,
       "name": "Mayank Singh",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -162364,7 +162977,8 @@
         "school": "NLSIU Bangalore",
         "degree": "B.A. LL.B., National Law School of India University, Bengaluru",
         "source_url": "https://trilegal.com/people/megha-kaladharan/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/megha-kaladharan/"
     },
     {
       "id": 3415,
@@ -162637,7 +163251,7 @@
       }
     },
     {
-      "id": 5152,
+      "id": 5176,
       "name": "Meghna Nachappa",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -164161,7 +164775,8 @@
         "year": "2010",
         "further": "LL.M. (Commercial Law), University of Cambridge",
         "source_url": "https://trilegal.com/people/meyyappan-nagappan/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/meyyappan-nagappan/"
     },
     {
       "id": 2962,
@@ -164619,7 +165234,7 @@
       "snapshot": "Trilegal, TT&A, Hogan Lovells Cadwalader act on APAR Industries ₹2,500 crore QIP"
     },
     {
-      "id": 5079,
+      "id": 5089,
       "name": "Mihika Jalan",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -164992,6 +165607,24 @@
         "degree": "J.D., Columbia Law School",
         "year": "1998",
         "source_url": "https://www.legal500.com/firms/2086-linklaters-llp/r-england/lawyers/621101-mike-bienenfeld"
+      }
+    },
+    {
+      "id": 5235,
+      "name": "Milanka Chaudhury",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/milanka-chaudhury/",
+      "education": {
+        "school": "Delhi University",
+        "degree": "Campus Law Centre, University of Delhi",
+        "source_url": "https://trilegal.com/people/milanka-chaudhury/"
       }
     },
     {
@@ -165633,7 +166266,13 @@
           "value": null
         }
       ],
-      "snapshot": "Parinam Law Associates, Trilegal act on Home Credit's ₹967 crore acquisition of Varthana"
+      "snapshot": "Parinam Law Associates, Trilegal act on Home Credit's ₹967 crore acquisition of Varthana",
+      "profile_url": "https://trilegal.com/people/mitali-halbe/",
+      "education": {
+        "school": "Mumbai University (college not named)",
+        "degree": "University of Mumbai",
+        "source_url": "https://trilegal.com/people/mitali-halbe/"
+      }
     },
     {
       "id": 186,
@@ -166295,6 +166934,24 @@
         }
       ],
       "snapshot": "CPP Investments to invest ₹3,000 crore in Prestige Hospitality Ventures; Trilegal, CAM advise"
+    },
+    {
+      "id": 5236,
+      "name": "Mohammed Shameer",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration, White-Collar Crime",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/mohammed-shameer/",
+      "education": {
+        "school": "Christ University",
+        "degree": "Christ College of Law",
+        "source_url": "https://trilegal.com/people/mohammed-shameer/"
+      }
     },
     {
       "id": 4356,
@@ -166960,7 +167617,8 @@
         "school": "GNLU Gandhinagar",
         "degree": "B.Com LL.B. (Hons.), Gujarat National Law University",
         "source_url": "https://trilegal.com/people/mohit-rohatgi/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/mohit-rohatgi/"
     },
     {
       "id": 3339,
@@ -167577,7 +168235,13 @@
           "value": null
         }
       ],
-      "snapshot": "CAM advises QBE Holdings on acquiring Raheja QBE General Insurance Company"
+      "snapshot": "CAM advises QBE Holdings on acquiring Raheja QBE General Insurance Company",
+      "profile_url": "https://trilegal.com/people/monik-damania/",
+      "education": {
+        "school": "Mumbai University (college not named)",
+        "degree": "Bachelor of Laws, Mumbai University and  Company Secretary.",
+        "source_url": "https://trilegal.com/people/monik-damania/"
+      }
     },
     {
       "id": 2949,
@@ -167670,7 +168334,8 @@
         "school": "KC Law College Mumbai",
         "degree": "KC Law College, University of Mumbai (degree type not stated)",
         "source_url": "https://trilegal.com/people/monika-bhonsale/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/monika-bhonsale/"
     },
     {
       "id": 84,
@@ -169378,7 +170043,8 @@
         "degree": "LL.B. (Hons.), Amity Law School",
         "further": "LL.M. (IP), Queen Mary, University of London",
         "source_url": "https://www.amsshardul.com/wp-content/uploads/2026/07/IP_Mukul-Baveja.pdf"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/mukul-baveja/"
     },
     {
       "id": 4666,
@@ -169953,7 +170619,8 @@
         "school": "Symbiosis Pune",
         "degree": "Symbiosis Law School, Pune (degree type not stated)",
         "source_url": "https://trilegal.com/people/murtaza-zoomkawala/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/murtaza-zoomkawala/"
     },
     {
       "id": 346,
@@ -170239,7 +170906,7 @@
       "snapshot": "Trilegal, Sheppard act on $310 million acquisition of iMerit by EXL - Bar and Bench"
     },
     {
-      "id": 5153,
+      "id": 5177,
       "name": "Muzammil Husain",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -172363,7 +173030,7 @@
       "snapshot": "Shardul Amarchand Mangaldas advises NDR Smart Spaces on ₹225 crore investment by IFC"
     },
     {
-      "id": 5154,
+      "id": 5178,
       "name": "Namrata Ramachandran",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -172906,7 +173573,7 @@
       "snapshot": "Trilegal advises Edelweiss Infrastructure, SEPL Energy on divestment of stake in 12 solar ..."
     },
     {
-      "id": 5080,
+      "id": 5090,
       "name": "Nandini Khaitan",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -173020,7 +173687,7 @@
       "snapshot": "JSA advises Ixigo on majority stake acquisition in Brevistay - Bar and Bench"
     },
     {
-      "id": 5081,
+      "id": 5091,
       "name": "Nandini Navale",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -173484,7 +174151,7 @@
       "snapshot": "Swiggy set to sell Lynk to Udaan; Trilegal advises"
     },
     {
-      "id": 5007,
+      "id": 5009,
       "name": "Nandita Govind",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -173542,7 +174209,7 @@
       "snapshot": "Khaitan, SAM act on VINCI Highways acquiring 700 km highway assets across AP and Gujarat"
     },
     {
-      "id": 5008,
+      "id": 5010,
       "name": "Nanditha Gopal",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -174365,7 +175032,7 @@
       "snapshot": "S&R Associates Advised Book Running Lead Managers on Paras Healthcare Limited’s INR 14.5 Billion IPO"
     },
     {
-      "id": 5155,
+      "id": 5179,
       "name": "Naval Satarawala Chopra",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -174384,7 +175051,7 @@
       }
     },
     {
-      "id": 5009,
+      "id": 5011,
       "name": "Navdeep Baidwan",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -175220,7 +175887,8 @@
         "school": "Delhi University",
         "degree": "LLB, Campus Law Centre, University of Delhi",
         "source_url": "https://trilegal.com/people/nayantara-nag/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/nayantara-nag/"
     },
     {
       "id": 2143,
@@ -175572,7 +176240,7 @@
       "snapshot": "Khaitan, SAM act on Reliance's ₹156 crore acquisition of Manna Foods"
     },
     {
-      "id": 5082,
+      "id": 5092,
       "name": "Neelakantan V R",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -175591,7 +176259,7 @@
       }
     },
     {
-      "id": 5156,
+      "id": 5180,
       "name": "Neelam Pathak",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -175994,7 +176662,8 @@
         "school": "Symbiosis Pune",
         "degree": "Symbiosis (degree not stated)",
         "source_url": "https://www.legal500.com/firms/32018-trilegal/c-india/lawyers/-neeraj-menon"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/neeraj-menon/"
     },
     {
       "id": 2652,
@@ -178632,7 +179301,8 @@
         "school": "Army Institute of Law",
         "degree": "B.A. LL.B., Army Institute of Law, Mohali",
         "source_url": "https://trilegal.com/people/niharika-puri/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/niharika-puri/"
     },
     {
       "id": 1798,
@@ -180046,7 +180716,7 @@
       }
     },
     {
-      "id": 5083,
+      "id": 5093,
       "name": "Nikhil Ranjan",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -180247,7 +180917,8 @@
           }
         }
       ],
-      "snapshot": "Trilegal advises JM Financial on ₹150 crore investment in NG Electro - Bar and Bench"
+      "snapshot": "Trilegal advises JM Financial on ₹150 crore investment in NG Electro - Bar and Bench",
+      "profile_url": "https://trilegal.com/people/nikhil-sachdeva/"
     },
     {
       "id": 2505,
@@ -180434,7 +181105,7 @@
       "snapshot": "CAM, AZB act on Warburg Pincus acquiring stake in Fleur Hotels - Bar and Bench"
     },
     {
-      "id": 5084,
+      "id": 5094,
       "name": "Nikhilesh Panchal",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -181346,7 +182017,7 @@
       "snapshot": "SAM acts on Tractor Junction ₹200 crore fundraise - Bar and Bench"
     },
     {
-      "id": 5010,
+      "id": 5012,
       "name": "Nikunj Maheshwari",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -182086,7 +182757,7 @@
       "snapshot": "Cyril Amarchand Mangaldas, Trilegal, Sidley Austin act on Belrise Industries ₹1,700 crore QIP"
     },
     {
-      "id": 5085,
+      "id": 5095,
       "name": "Nimisha Trehan",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -182240,7 +182911,7 @@
       "snapshot": "Trilegal acts on IDfy ₹476 crore Series F fundraise - Bar and Bench"
     },
     {
-      "id": 5011,
+      "id": 5013,
       "name": "Nipun Sawhney",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -183330,6 +184001,24 @@
       "snapshot": "SAM advises Anzen India on acquisition of majority stake in 12 Solar"
     },
     {
+      "id": 5181,
+      "name": "Nishant Joshi",
+      "firm": "Shardul Amarchand Mangaldas & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.amsshardul.com/team/nishant-joshi/",
+      "education": {
+        "school": "Delhi University",
+        "degree": "B.Sc. (Hons.), LL.B. (Delhi University)",
+        "source_url": "https://www.amsshardul.com/team/nishant-joshi/"
+      }
+    },
+    {
       "id": 1845,
       "name": "Nishant Parikh",
       "firm": "Trilegal",
@@ -183498,7 +184187,7 @@
       }
     },
     {
-      "id": 5157,
+      "id": 5182,
       "name": "Nishant Singh",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -184163,6 +184852,19 @@
         }
       ],
       "snapshot": "Trilegal Advised Unlimited Renewables Holdings B.V. On Investment Of Up to 49% Stake In Project SPVs By..."
+    },
+    {
+      "id": 5237,
+      "name": "Nitesh Jain",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/nitesh-jain/"
     },
     {
       "id": 3671,
@@ -185556,7 +186258,7 @@
       "snapshot": "Khaitan & Co, Shardul Amarchand Mangaldas act on BNP Paribas Cardif acquiring stake in IndiaFirst Life..."
     },
     {
-      "id": 5158,
+      "id": 5183,
       "name": "Niyati Gandhi",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -185818,7 +186520,7 @@
       "snapshot": "Trilegal, AZB & Partners act on PMI Electro Mobility securing $310 million investment from KKR"
     },
     {
-      "id": 5012,
+      "id": 5014,
       "name": "Nooruddin Dhilla",
       "firm": "AZB & Partners",
       "role": "Counsel",
@@ -185977,7 +186679,7 @@
       "snapshot": "SAM, Clove Legal act on JK Paper's ₹235 crore acquisition of Borkar Packaging"
     },
     {
-      "id": 5013,
+      "id": 5015,
       "name": "Nupur Singh",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -186605,7 +187307,7 @@
       }
     },
     {
-      "id": 5086,
+      "id": 5096,
       "name": "Onkar Sharma",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -186740,7 +187442,7 @@
       "snapshot": "S&R Associates Advised IHH Healthcare Berhad On INR 22 Billion Transfer Of Stake In Gleneagles Healthcare ..."
     },
     {
-      "id": 5087,
+      "id": 5097,
       "name": "P L Agarwal",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -187981,7 +188683,8 @@
         "school": "NLIU Bhopal",
         "degree": "B.A. LL.B. (Hons.), National Law Institute University, Bhopal",
         "source_url": "https://trilegal.com/people/pallabi-ghosal/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/pallabi-ghosal/"
     },
     {
       "id": 3366,
@@ -188007,6 +188710,42 @@
         }
       ],
       "snapshot": "Cyril Amarchand Mangaldas advises Guardian Life Insurance Company of America on selling Guardian India to HCL"
+    },
+    {
+      "id": 5238,
+      "name": "Pallav Shukla",
+      "firm": "Trilegal",
+      "role": "Partner - White-Collar Crime, Labour and Employment, Art Advisory",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/pallav-shukla/",
+      "education": {
+        "school": "ILS Pune",
+        "degree": "ILS Law College, Pune",
+        "source_url": "https://trilegal.com/people/pallav-shukla/"
+      }
+    },
+    {
+      "id": 5239,
+      "name": "Pallavi Banerjee",
+      "firm": "Trilegal",
+      "role": "Partner - Banking and Finance",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/pallavi-banerjee/",
+      "education": {
+        "school": "NUJS Kolkata",
+        "degree": "The National University of Juridical Sciences Kolkata, India.",
+        "source_url": "https://trilegal.com/people/pallavi-banerjee/"
+      }
     },
     {
       "id": 1267,
@@ -188646,7 +189385,7 @@
       }
     },
     {
-      "id": 5014,
+      "id": 5016,
       "name": "Parag Maini",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -189804,7 +190543,7 @@
       }
     },
     {
-      "id": 5159,
+      "id": 5184,
       "name": "Parth Gokhale",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -190234,7 +190973,8 @@
         "degree": "BSL LL.B., ILS Law College, Pune",
         "further": "Master of Business Laws, National Law School of India University, Bangalore",
         "source_url": "https://trilegal.com/people/parvathy-tharamel/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/parvathy-tharamel/"
     },
     {
       "id": 1739,
@@ -190610,6 +191350,25 @@
       "snapshot": "KreditBee becomes Unicorn with $280 million Series E fundraise; Touchstone, Trilegal ..."
     },
     {
+      "id": 5098,
+      "name": "Pavi Jain",
+      "firm": "Khaitan & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/pavi-jain",
+      "education": {
+        "school": "NLIU Bhopal",
+        "degree": "B.A., LL.B., (Hons.), National Law Institute University, Bhopal (2013)",
+        "year": "2013",
+        "source_url": "https://www.khaitanco.com/people/pavi-jain"
+      }
+    },
+    {
       "id": 1895,
       "name": "Pavithra Thammaiah",
       "firm": "Khaitan & Co",
@@ -190919,6 +191678,19 @@
       "snapshot": "Khaitan, SAM act on VINCI Highways acquiring 700 km highway assets across AP and Gujarat"
     },
     {
+      "id": 5240,
+      "name": "Payel Chatterjee",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration, White-Collar Crime",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/payel-chatterjee/"
+    },
+    {
       "id": 260,
       "name": "Penelope Bergkamp",
       "firm": "Sullivan & Cromwell",
@@ -190971,7 +191743,7 @@
       "snapshot": "White & Case, AZB, Sullivan, Cyril Amarchand Mangaldas act on Sun Pharma's $11.75 ..."
     },
     {
-      "id": 5015,
+      "id": 5017,
       "name": "Percis Anklesaria",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -191265,7 +192037,7 @@
       "snapshot": "Cyril Amarchand Mangaldas, AZB act on Arka Fincap securing investment from TPG's The Rise Funds"
     },
     {
-      "id": 5088,
+      "id": 5099,
       "name": "Pirabu Mohan",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -192897,7 +193669,7 @@
       "snapshot": "Rajani Associates assists Associated Power Structures on securing ₹1,225 crore from ..."
     },
     {
-      "id": 5089,
+      "id": 5100,
       "name": "Prabal Mehrotra",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -192962,7 +193734,7 @@
       }
     },
     {
-      "id": 5016,
+      "id": 5018,
       "name": "Prabhav Shroff",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -195195,7 +195967,8 @@
         "school": "NLU Jodhpur",
         "degree": "National Law University, Jodhpur (degree not stated)",
         "source_url": "https://trilegal.com/people/pranav-atit/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/pranav-atit/"
     },
     {
       "id": 505,
@@ -197275,6 +198048,25 @@
         "degree": "B.A. LL.B., Hidayatullah National Law University",
         "further": "LL.M., Stanford Law School",
         "source_url": "https://trilegal.com/people/prarthna-baranwal/"
+      },
+      "profile_url": "https://trilegal.com/people/prarthna-baranwal/"
+    },
+    {
+      "id": 5241,
+      "name": "Prasan Dhar",
+      "firm": "Trilegal",
+      "role": "Partner - Banking and Finance",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/prasan-dhar/",
+      "education": {
+        "school": "Oxford (UK)",
+        "degree": "University of Oxford",
+        "source_url": "https://trilegal.com/people/prasan-dhar/"
       }
     },
     {
@@ -198604,7 +199396,7 @@
       }
     },
     {
-      "id": 5090,
+      "id": 5101,
       "name": "Prateek Desai",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -198624,7 +199416,7 @@
       }
     },
     {
-      "id": 5160,
+      "id": 5185,
       "name": "Prateek Gupta",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -198804,7 +199596,7 @@
       "snapshot": "AZB, JSA act on Canara Robeco ~₹1,326 crore IPO"
     },
     {
-      "id": 5091,
+      "id": 5102,
       "name": "Prateek Kumar",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -198877,7 +199669,8 @@
           }
         }
       ],
-      "snapshot": "Trilegal advises DSP Finance on its merger with Volt Money"
+      "snapshot": "Trilegal advises DSP Finance on its merger with Volt Money",
+      "profile_url": "https://trilegal.com/people/prateek-lala/"
     },
     {
       "id": 1586,
@@ -199543,7 +200336,7 @@
       "snapshot": "Khaitan & Co Advised Nexus Select Trust On Proposed Acquisition Of City Centre, Patna For Approximately..."
     },
     {
-      "id": 5092,
+      "id": 5103,
       "name": "Pratik Thakkar",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -200423,7 +201216,8 @@
         "school": "Symbiosis Pune",
         "degree": "Symbiosis Law School, Pune (degree not stated)",
         "source_url": "https://trilegal.com/people/pratyush-singh/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/pratyush-singh/"
     },
     {
       "id": 4832,
@@ -201377,7 +202171,7 @@
       "snapshot": "Trilegal, CAM, Latham, AZB, Equilex, Macfarlanes advise on Mittal-Poonawalla consortium ..."
     },
     {
-      "id": 5017,
+      "id": 5019,
       "name": "Prerna Ponappa",
       "firm": "AZB & Partners",
       "role": "Counsel",
@@ -202835,7 +203629,7 @@
       "snapshot": "CMS INDUSLAW, ELP act on Avtar Steel ₹585 crore+ proposed IPO"
     },
     {
-      "id": 5093,
+      "id": 5104,
       "name": "Priya Singh",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -203541,7 +204335,7 @@
       "snapshot": "CAM advises Kwality Wall's on listing shares on BSE and NSE - Bar and Bench"
     },
     {
-      "id": 5018,
+      "id": 5020,
       "name": "Priyamvada Shenoy",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -203620,7 +204414,7 @@
       "snapshot": "Shardul Amarchand Mangaldas & Co advises TKMS on joint venture with CFF Fluid Control"
     },
     {
-      "id": 5019,
+      "id": 5021,
       "name": "Priyank Ladoia",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -203997,7 +204791,7 @@
       "snapshot": "JSA, Cyril Amarchand Mangaldas act on Allianz - Jio General Insurance JV"
     },
     {
-      "id": 5020,
+      "id": 5022,
       "name": "Priyanka Shetty",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -204837,7 +205631,7 @@
       "profile_url": "https://www.amsshardul.com/team/puja-sondhi/"
     },
     {
-      "id": 5094,
+      "id": 5105,
       "name": "Pulkit Chaturvedi",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -206389,7 +207183,7 @@
       "snapshot": "Cyril Amarchand Mangaldas acts on Ambuja Cements – Orient Cement merger"
     },
     {
-      "id": 5021,
+      "id": 5023,
       "name": "Qais Jamal",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -207191,6 +207985,24 @@
       "snapshot": "Trilegal advises Mahindra Lifespaces on JV with Mitsui Fudosan for Bengaluru housing project"
     },
     {
+      "id": 5242,
+      "name": "Rachita R. Bhat",
+      "firm": "Trilegal",
+      "role": "Partner - Corporate",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/rachita-r-bhat/",
+      "education": {
+        "school": "ILS Pune",
+        "degree": "ILS Law College, Pune.",
+        "source_url": "https://trilegal.com/people/rachita-r-bhat/"
+      }
+    },
+    {
       "id": 1192,
       "name": "Rachita Shah",
       "firm": "Cyril Amarchand Mangaldas",
@@ -207296,6 +208108,25 @@
         }
       ],
       "snapshot": "SAM, Sidley Austin, Trilegal act on Brookfield India REIT ₹3,500 crore QIP"
+    },
+    {
+      "id": 5106,
+      "name": "Radhika Agarwal",
+      "firm": "Khaitan & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/radhika-agarwal",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "B.A., LL.B. (Hons.), National Law School of India University, Bangalore (2012)",
+        "year": "2012",
+        "source_url": "https://www.khaitanco.com/people/radhika-agarwal"
+      }
     },
     {
       "id": 2775,
@@ -207652,7 +208483,7 @@
       "snapshot": "Phoenix Legal advises Planetcast on acquisition of BroadStream Solutions"
     },
     {
-      "id": 5161,
+      "id": 5186,
       "name": "Radhika M Dudhat",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -208206,6 +209037,19 @@
       "snapshot": "DSK Legal, Troutman Pepper Locke advise Energage on merger with Engagedly"
     },
     {
+      "id": 5024,
+      "name": "Raghav Chadha",
+      "firm": "AZB & Partners",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.azbpartners.com/people-post/raghav-chadha/"
+    },
+    {
       "id": 4276,
       "name": "Raghav Gupta",
       "firm": "S&R Associates",
@@ -208399,7 +209243,7 @@
       "snapshot": "Khaitan & Co assists RPG Life Sciences on carve-out of its API business"
     },
     {
-      "id": 5022,
+      "id": 5025,
       "name": "Raghav Seth",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -208992,7 +209836,8 @@
         "school": "HNLU Raipur",
         "degree": "Hidayatullah National Law University, Raipur (degree not stated)",
         "source_url": "https://trilegal.com/people/rahil-pereira/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/rahil-pereira/"
     },
     {
       "id": 1936,
@@ -209289,7 +210134,8 @@
         "school": "Symbiosis Pune",
         "degree": "Symbiosis International University, Pune (degree not stated)",
         "source_url": "https://trilegal.com/people/rahul-arora/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/rahul-arora/"
     },
     {
       "id": 1665,
@@ -209609,7 +210455,8 @@
         "degree": "B.S.L. LL.B., ILS Law College, Pune",
         "further": "LL.M., University of California, Berkeley",
         "source_url": "https://trilegal.com/people/rahul-chugh/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/rahul-chugh/"
     },
     {
       "id": 4133,
@@ -209643,7 +210490,7 @@
       }
     },
     {
-      "id": 5095,
+      "id": 5107,
       "name": "Rahul Dhanuka",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -212017,6 +212864,25 @@
       "snapshot": "Shardul Amarchand Mangaldas advises SolarSquare on $53 million Series C fundraise"
     },
     {
+      "id": 5108,
+      "name": "Rajat Mukherjee",
+      "firm": "Khaitan & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/rajat-mukherjee",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "LL.B., Symbiosis Society's Law College, Pune",
+        "further": "LL.M., Columbia University's School of Law, New York",
+        "source_url": "https://www.khaitanco.com/people/rajat-mukherjee"
+      }
+    },
+    {
       "id": 1907,
       "name": "Rajat Pareek",
       "firm": "Cyril Amarchand Mangaldas",
@@ -212584,7 +213450,7 @@
       }
     },
     {
-      "id": 5023,
+      "id": 5026,
       "name": "Rajendra Barot",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -212801,6 +213667,25 @@
         "year": "2004",
         "further": "LL.M., Georgetown University Law Center",
         "source_url": "https://www.barandbench.com/law-firms/corporate/simone-reis-rajesh-simhan-leave-nishith-desai-associates-anagram-partners"
+      }
+    },
+    {
+      "id": 5109,
+      "name": "Rajiv Bhatnagar",
+      "firm": "Khaitan & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/rajiv-bhatnagar",
+      "education": {
+        "school": "Delhi University",
+        "degree": "LL.B., Delhi University (2005)",
+        "year": "2005",
+        "source_url": "https://www.khaitanco.com/people/rajiv-bhatnagar"
       }
     },
     {
@@ -213027,7 +213912,7 @@
       }
     },
     {
-      "id": 5096,
+      "id": 5110,
       "name": "Rajiv Khaitan",
       "firm": "Khaitan & Co",
       "role": "Senior Partner and Head of Bengaluru Office",
@@ -214571,7 +215456,7 @@
       "snapshot": "CAM assists BNP Paribas on restructuring - Bar and Bench"
     },
     {
-      "id": 5162,
+      "id": 5187,
       "name": "Ranjana Adhikari",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -215860,7 +216745,7 @@
       }
     },
     {
-      "id": 5097,
+      "id": 5111,
       "name": "Ratnil Chauhan",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -216013,7 +216898,7 @@
       "snapshot": "CAM, SAM act on Devyani International – Sapphire Foods merger"
     },
     {
-      "id": 5098,
+      "id": 5112,
       "name": "Raveena Rai",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -216032,7 +216917,7 @@
       }
     },
     {
-      "id": 5024,
+      "id": 5027,
       "name": "Ravi Bhasin",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -217101,7 +217986,8 @@
         "degree": "ILS Law College, Pune (degree not stated)",
         "year": "2013",
         "source_url": "https://www.barandbench.com/news/corporate/raya-hazarika-joins-trilegal-as-partner-in-corporate-practice"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/raya-hazarika/"
     },
     {
       "id": 1932,
@@ -220258,7 +221144,8 @@
         "school": "Symbiosis Pune",
         "degree": "Symbiosis (degree not stated)",
         "source_url": "https://www.legal500.com/firms/32018-trilegal/c-india/lawyers/1907347-richa-choudhary"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/richa-choudhary/"
     },
     {
       "id": 2357,
@@ -221715,7 +222602,7 @@
       "snapshot": "Dua Associates Advises Piramal Finance Limited In Its Financing Of Nimbus Projects Limited"
     },
     {
-      "id": 5163,
+      "id": 5188,
       "name": "Rishabh Jaisani",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -222007,6 +222894,25 @@
         }
       ],
       "snapshot": "Cyril Amarchand Mangaldas, Khaitan & Co act on merger of Happiest Minds into ITC Infotech"
+    },
+    {
+      "id": 5113,
+      "name": "Rishabh Vora",
+      "firm": "Khaitan & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/rishabh-vora",
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "B.L.S., L.L.B., Government Law College, Mumbai (2013)",
+        "year": "2013",
+        "source_url": "https://www.khaitanco.com/people/rishabh-vora"
+      }
     },
     {
       "id": 1098,
@@ -222310,7 +223216,8 @@
         "school": "NLIU Bhopal",
         "degree": "National Law Institute University, Bhopal (degree not stated)",
         "source_url": "https://trilegal.com/people/rishi-jain/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/rishi-jain/"
     },
     {
       "id": 1536,
@@ -223530,7 +224437,7 @@
       "snapshot": "Cyril Amarchand Mangaldas Advised Bessemer Venture Partners And Prosus On Series B Investment In Oolka"
     },
     {
-      "id": 5099,
+      "id": 5114,
       "name": "Rithika Reddy",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -223886,7 +224793,7 @@
       "snapshot": "Trilegal, JSA act on strategic partnership between Jupiter Wagons and Lucchini RS"
     },
     {
-      "id": 5100,
+      "id": 5115,
       "name": "Ritika Vardhan",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -224448,7 +225355,7 @@
       "snapshot": "SAM advises Aye Finance on ₹1,010 Crore IPO - Bar and Bench"
     },
     {
-      "id": 5164,
+      "id": 5189,
       "name": "Ritwik Bhattacharya",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -224600,6 +225507,25 @@
         "degree": "B.LS. LL.B. Government Law College, Mumbai (2016)",
         "year": "2016",
         "source_url": "https://www.khaitanco.com/people/riya-agicha"
+      }
+    },
+    {
+      "id": 5116,
+      "name": "Riya Bhattacharjee",
+      "firm": "Khaitan & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/riya-bhattacharjee",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "BA., LL.B., Symbiosis International University, Pune (2011)",
+        "year": "2011",
+        "source_url": "https://www.khaitanco.com/people/riya-bhattacharjee"
       }
     },
     {
@@ -225084,6 +226010,24 @@
       "snapshot": "Lex Consult, JSA act on Supply6 Series A fundraise"
     },
     {
+      "id": 5243,
+      "name": "Riyaz Bhagat",
+      "firm": "Trilegal",
+      "role": "Partner - Energy, Infrastructure & Projects",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/riyaz-bhagat/",
+      "education": {
+        "school": "NLU Jodhpur",
+        "degree": "B.A. LLB (Hons), National Law University, Jodhpur",
+        "source_url": "https://trilegal.com/people/riyaz-bhagat/"
+      }
+    },
+    {
       "id": 277,
       "name": "Rob Ishii",
       "firm": "Wilson Sonsini Goodrich & Rosati",
@@ -225464,7 +226408,7 @@
       "profile_url": "https://www.amsshardul.com/team/rohan-arora/"
     },
     {
-      "id": 5025,
+      "id": 5028,
       "name": "Rohan Bagai",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -225634,7 +226578,7 @@
       }
     },
     {
-      "id": 5026,
+      "id": 5029,
       "name": "Rohan Khare",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -226506,7 +227450,7 @@
       "profile_url": "https://www.amsshardul.com/team/rohit-bajaj/"
     },
     {
-      "id": 5165,
+      "id": 5190,
       "name": "Rohit Dhingra",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -226584,7 +227528,7 @@
       "profile_url": "https://www.azbpartners.com/people-post/rohit-dutta/"
     },
     {
-      "id": 5166,
+      "id": 5191,
       "name": "Rohit Garg",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -226824,7 +227768,8 @@
           "value": null
         }
       ],
-      "snapshot": "Trilegal advises Remunance Services on its acquisition by Hightekers Group"
+      "snapshot": "Trilegal advises Remunance Services on its acquisition by Hightekers Group",
+      "profile_url": "https://trilegal.com/people/rohit-kumar-s/"
     },
     {
       "id": 4667,
@@ -227121,7 +228066,8 @@
         "degree": "B.Sc. LL.B. (Hons.) Gujarat National Law University",
         "year": "2013",
         "source_url": "https://trilegal.com/people/rohit-tiwari/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/rohit-tiwari/"
     },
     {
       "id": 4056,
@@ -227301,7 +228247,7 @@
       "profile_url": "https://www.khaitanco.com/people/rolwine-alva"
     },
     {
-      "id": 5167,
+      "id": 5192,
       "name": "Roma A. Das",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -227671,7 +228617,7 @@
       "snapshot": "CAM, Khaitan, SAM act on Clean Max Enviro Energy IPO"
     },
     {
-      "id": 5168,
+      "id": 5193,
       "name": "Roopal Kulsrestha",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -227832,7 +228778,7 @@
       "snapshot": "Cyril Amarchand Mangaldas advises TruBridge on ~$565‑million acquisition by IKS Health"
     },
     {
-      "id": 5169,
+      "id": 5194,
       "name": "Roshan Thomas",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -227909,7 +228855,7 @@
       "snapshot": "DSK Legal, Troutman Pepper Locke advise Energage on merger with Engagedly"
     },
     {
-      "id": 5101,
+      "id": 5117,
       "name": "Roshnek Dhalla",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -228983,7 +229929,8 @@
         "degree": "National Law University Lucknow (degree not named)",
         "further": "LL.M. University of Michigan Law School 2012",
         "source_url": "https://www.barandbench.com/law-firms/corporate/ll-partners-rudresh-singh-to-join-trilegals-competition-team"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/rudresh-singh/"
     },
     {
       "id": 231,
@@ -231510,7 +232457,7 @@
       "snapshot": "Anupam Rasayan India acquires controlling stake in Bliss GVS Pharma; Kanga & Co advises sellers"
     },
     {
-      "id": 5102,
+      "id": 5118,
       "name": "Sachin Bhandawat",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -231923,7 +232870,8 @@
         "degree": "L.L.B. GJ Advani Law College Mumbai",
         "further": "Diploma in Cyber Law (Asian School of Cyber Laws and Government Law College)",
         "source_url": "https://trilegal.com/people/sadaf-shaikh/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/sadaf-shaikh/"
     },
     {
       "id": 443,
@@ -232487,7 +233435,7 @@
       "snapshot": "JSA acts on ~₹241 crore greenfield project financing for BluPine Energy's 150 MW FDRE ..."
     },
     {
-      "id": 5027,
+      "id": 5030,
       "name": "Sagnik Chatterjee",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -233052,7 +234000,7 @@
       "snapshot": "Trilegal, CMS INDUSLAW act on EMI Metals ₹500 crore+ proposed IPO - Bar and Bench"
     },
     {
-      "id": 5103,
+      "id": 5119,
       "name": "Sahil Narang",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -233121,7 +234069,7 @@
       "profile_url": "https://www.khaitanco.com/people/sahil-shah"
     },
     {
-      "id": 5028,
+      "id": 5031,
       "name": "Sahil Tandon",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -233372,7 +234320,8 @@
         "school": "NLSIU Bangalore",
         "degree": "National Law School of India University Bengaluru (degree not named)",
         "source_url": "https://trilegal.com/people/sai-krishna-bharathan/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/sai-krishna-bharathan/"
     },
     {
       "id": 4248,
@@ -234884,7 +235833,7 @@
       "snapshot": "Bharucha, Kanga & Co act on Swaraj Green Power and Fuel ₹1,100 crore proposed IPO"
     },
     {
-      "id": 5170,
+      "id": 5195,
       "name": "Sakshi Mehra",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -235978,7 +236927,7 @@
       }
     },
     {
-      "id": 5029,
+      "id": 5032,
       "name": "Saloni Thakkar",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -236272,7 +237221,7 @@
       "snapshot": "Cyril Amarchand Mangaldas Advised Arkade Developers On The Acquisition Of Woollen & Textile Industries..."
     },
     {
-      "id": 5104,
+      "id": 5120,
       "name": "Saman Ahsan",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -237922,7 +238871,21 @@
         "school": "GLC Mumbai",
         "degree": "GLC Mumbai (degree not stated)",
         "source_url": "https://www.legal500.com/firms/32018-trilegal/c-india/lawyers/2621504-samira-lalani"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/samira-lalani/"
+    },
+    {
+      "id": 5244,
+      "name": "Samit Shukla",
+      "firm": "Trilegal",
+      "role": "Partner - Real Estate, Dispute Resolution and Arbitration",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/samit-shukla/"
     },
     {
       "id": 3810,
@@ -238006,7 +238969,8 @@
         "school": "Seshadripuram Law College Bangalore",
         "degree": "Seshadripuram Law College (degree not named)",
         "source_url": "https://trilegal.com/people/r-sampath-kumar/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/r-sampath-kumar/"
     },
     {
       "id": 2296,
@@ -238748,7 +239712,8 @@
         "degree": "National Law School of India University Bengaluru (degree not named)",
         "further": "UCLA School of Law (degree not named)",
         "source_url": "https://trilegal.com/people/samsuddha-majumder/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/samsuddha-majumder/"
     },
     {
       "id": 2929,
@@ -240079,7 +241044,7 @@
       "snapshot": "VERTICES, Argus, JSA, Antares act on FlipSpaces $50 million Series C fundraise"
     },
     {
-      "id": 5171,
+      "id": 5196,
       "name": "Sandip Beri",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -241088,7 +242053,8 @@
         "school": "NLSIU Bangalore",
         "degree": "National Law School of India University Bengaluru (degree not named)",
         "source_url": "https://trilegal.com/people/sanjam-arora/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/sanjam-arora/"
     },
     {
       "id": 3375,
@@ -242268,7 +243234,7 @@
       "profile_url": "https://www.khaitanco.com/people/sanjay-khan-nagra"
     },
     {
-      "id": 5105,
+      "id": 5121,
       "name": "Sanjay Sanghvi",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -242687,7 +243653,7 @@
       "snapshot": "Shardul Amarchand Mangaldas, Khaitan, Davis Polk act on Crystal Crop Protection's ..."
     },
     {
-      "id": 5172,
+      "id": 5197,
       "name": "Sanjiv Malhotra",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Senior Advisor – Head of Tax",
@@ -244016,7 +244982,7 @@
       }
     },
     {
-      "id": 5030,
+      "id": 5033,
       "name": "Sarah Jayne Rufus",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -244356,7 +245322,7 @@
       "snapshot": "IC RegFin Legal, Rajani Associates, SAM act on NowPurchase fundraise"
     },
     {
-      "id": 5106,
+      "id": 5122,
       "name": "Saransh Shaw",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -247504,7 +248470,7 @@
       "snapshot": "CAM, SAM, Trilegal act on Amagi Media Labs ₹1,788.62 crore IPO - Bar and Bench"
     },
     {
-      "id": 5173,
+      "id": 5198,
       "name": "Saurav Panda",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -247815,6 +248781,25 @@
         }
       ],
       "snapshot": "JSA advises Ixigo on majority stake acquisition in Brevistay - Bar and Bench"
+    },
+    {
+      "id": 5123,
+      "name": "Savita Singh",
+      "firm": "Khaitan & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/savita-singh",
+      "education": {
+        "school": "Mumbai University (college not named)",
+        "degree": "M.A., LL.B., Mumbai University (2001)",
+        "year": "2001",
+        "source_url": "https://www.khaitanco.com/people/savita-singh"
+      }
     },
     {
       "id": 4108,
@@ -248329,7 +249314,7 @@
       "snapshot": "SAM, Phoenix Legal act on Seekho $28 million fundraise - Bar and Bench"
     },
     {
-      "id": 5031,
+      "id": 5034,
       "name": "Sayobani Basu",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -248983,7 +249968,7 @@
       "snapshot": "Khaitan & Co, Shardul Amarchand Mangaldas act on BNP Paribas Cardif acquiring stake in IndiaFirst Life..."
     },
     {
-      "id": 5107,
+      "id": 5124,
       "name": "Shabbeer Ahmed",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -249206,7 +250191,7 @@
       "snapshot": "Trilegal advises Allana Group on JV with Captain Fresh to launch India's largest ... - Bar and Bench"
     },
     {
-      "id": 5032,
+      "id": 5035,
       "name": "Shagoofa Rashid Khan",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -249219,7 +250204,7 @@
       "profile_url": "https://www.azbpartners.com/people-post/shagoofa-rashid-khan/"
     },
     {
-      "id": 5033,
+      "id": 5036,
       "name": "Shagun Badhwar",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -249274,7 +250259,7 @@
       "snapshot": "VERTICES PARTNERS, CAM act on Prayaan Capital ₹110 crore Series A fundraise"
     },
     {
-      "id": 5174,
+      "id": 5199,
       "name": "Shahana Chatterji",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -249321,7 +250306,7 @@
       "snapshot": "CAM, Trilegal act on MEIL Energy acquiring a 250 MW thermal power project in Tamil Nadu ..."
     },
     {
-      "id": 5034,
+      "id": 5037,
       "name": "Shahrukh Khan",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -250145,6 +251130,26 @@
       "snapshot": "AZB & Partners Advised Aegis Logistics On INR 3,500 Crore QIP"
     },
     {
+      "id": 5245,
+      "name": "Shalaka Patil",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/shalaka-patil/",
+      "education": {
+        "school": "GLC Mumbai",
+        "degree": "B.L.S., LL.B., 2009 – Government Law College, Mumbai",
+        "year": "2009",
+        "further": "LL.M., 2011 – Harvard Law School",
+        "source_url": "https://trilegal.com/people/shalaka-patil/"
+      }
+    },
+    {
       "id": 463,
       "name": "Shaleen Tiwari",
       "firm": "Cyril Amarchand Mangaldas",
@@ -250250,7 +251255,7 @@
       "snapshot": "SAM advises ChrysCapital on minority stake acquisition in Linux Laboratories; K Law advises Tata..."
     },
     {
-      "id": 5175,
+      "id": 5200,
       "name": "Shally Bhasin",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -251121,7 +252126,7 @@
       "snapshot": "Khaitan & Co advises as BKT Tyres wheels in Pirelli to India"
     },
     {
-      "id": 5176,
+      "id": 5201,
       "name": "Shaneen Parikh",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -251812,7 +252817,7 @@
       }
     },
     {
-      "id": 5177,
+      "id": 5202,
       "name": "Shantanu Tyagi",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -251963,7 +252968,7 @@
       "profile_url": "https://www.khaitanco.com/people/sharad-abhyankar"
     },
     {
-      "id": 5108,
+      "id": 5125,
       "name": "Sharad Moudgal",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -253119,7 +254124,7 @@
       "snapshot": "Trilegal, TT&A, Cyril Amarchand Mangaldas act on Sarvam AI $300 million Series B fundraise"
     },
     {
-      "id": 5178,
+      "id": 5203,
       "name": "Shashank Mishra",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -253137,7 +254142,7 @@
       }
     },
     {
-      "id": 5109,
+      "id": 5126,
       "name": "Shashank Patil",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -256455,7 +257460,7 @@
       "snapshot": "Zepto lines up CAM, SAM, Latham & Watkins for IPO push - Bar and Bench"
     },
     {
-      "id": 5035,
+      "id": 5038,
       "name": "Shivang Sargoch",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -257327,7 +258332,8 @@
         "school": "Warwick (UK)",
         "degree": "University of Warwick; BPP Law School (degrees not named)",
         "source_url": "https://trilegal.com/people/shivani-kabra/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/shivani-kabra/"
     },
     {
       "id": 2740,
@@ -261364,7 +262370,7 @@
       "snapshot": "KreditBee becomes Unicorn with $280 million Series E fundraise; Touchstone, Trilegal ..."
     },
     {
-      "id": 5110,
+      "id": 5127,
       "name": "Shreya Dua",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -261904,7 +262910,8 @@
         "school": "NLSIU Bangalore",
         "degree": "B.A. LL.B. (Hons.) National Law School of India University Bengaluru",
         "source_url": "https://trilegal.com/people/shreya-kundu/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/shreya-kundu/"
     },
     {
       "id": 963,
@@ -262633,6 +263640,19 @@
         }
       ],
       "snapshot": "Khaitan, JSA act on Augmont ₹800 crore proposed IPO - Bar and Bench"
+    },
+    {
+      "id": 5039,
+      "name": "Shreya Singh",
+      "firm": "AZB & Partners",
+      "role": "Counsel",
+      "role_bucket": "Counsel",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.azbpartners.com/people-post/shreya-singh/"
     },
     {
       "id": 1746,
@@ -263447,7 +264467,7 @@
       "snapshot": "Desai & Diwanji, Fox & Mandal act on Bombay Coated & Special Steels ₹185 crore IPO"
     },
     {
-      "id": 5036,
+      "id": 5040,
       "name": "Shriram Shah",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -264130,7 +265150,7 @@
       }
     },
     {
-      "id": 5037,
+      "id": 5041,
       "name": "Shruti Garg",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -264822,7 +265842,8 @@
         "school": "NUJS Kolkata",
         "degree": "West Bengal National University of Juridical Sciences Kolkata (degree not named)",
         "source_url": "https://trilegal.com/people/shruti-rajan/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/shruti-rajan/"
     },
     {
       "id": 2392,
@@ -265067,7 +266088,7 @@
       "snapshot": "Trilegal advises Mahindra Lifespaces on JV with Mitsui Fudosan for Bengaluru housing project"
     },
     {
-      "id": 5179,
+      "id": 5204,
       "name": "Shrutikirti Kumar",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -266916,7 +267937,7 @@
       "snapshot": "CMS INDUSLAW advises Shriram Pistons on €159 million acquisition of three companies ..."
     },
     {
-      "id": 5180,
+      "id": 5205,
       "name": "Shweta Shroff Chopra",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -267326,7 +268347,8 @@
         "school": "NLU Jodhpur",
         "degree": "National Law University Jodhpur (degree not named)",
         "source_url": "https://trilegal.com/people/sibani-saxena/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/sibani-saxena/"
     },
     {
       "id": 859,
@@ -267583,7 +268605,7 @@
       "snapshot": "Anagram Partners, Khaitan & Co act on Brookfield's $1.7 billion acquisition of PGP Glass from Blackstone"
     },
     {
-      "id": 5181,
+      "id": 5206,
       "name": "Siddhant Kant",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -268372,7 +269394,8 @@
         "school": "HNLU Raipur",
         "degree": "Hidayatullah National Law University Raipur (degree not named)",
         "source_url": "https://trilegal.com/people/siddharth-dang/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/siddharth-dang/"
     },
     {
       "id": 4772,
@@ -268406,6 +269429,19 @@
         }
       ],
       "snapshot": "Khaitan & Co Advised Brookfield Asset Management On Acquisition Of Eight Warehousing Assets From ESR..."
+    },
+    {
+      "id": 5246,
+      "name": "Siddharth Gupta",
+      "firm": "Trilegal",
+      "role": "Partner - White-Collar Crime",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/siddharth-gupta/"
     },
     {
       "id": 759,
@@ -269037,6 +270073,25 @@
         "degree": "ILS Law College, Pune (degree not named)",
         "year": "2009",
         "source_url": "https://www.barandbench.com/news/corporate/unacademy-general-counsel-siddharth-manchanda-rejoins-induslaw"
+      }
+    },
+    {
+      "id": 5128,
+      "name": "Siddharth Marwah",
+      "firm": "Khaitan & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/siddharth-marwah",
+      "education": {
+        "school": "Delhi University",
+        "degree": "LL.B., Campus Law Centre, University of Delhi (2015)",
+        "year": "2015",
+        "source_url": "https://www.khaitanco.com/people/siddharth-marwah"
       }
     },
     {
@@ -269728,7 +270783,8 @@
         "degree": "LL.B. Mumbai University",
         "further": "LL.M. University of Warwick",
         "source_url": "https://trilegal.com/people/siddharth-ranade/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/siddharth-ranade/"
     },
     {
       "id": 3977,
@@ -270104,7 +271160,7 @@
       }
     },
     {
-      "id": 5182,
+      "id": 5207,
       "name": "Siddhartha Datta",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -272300,6 +273356,25 @@
       "snapshot": "Trilegal, AZB & Partners act on BookMyShow securing investment from KKR"
     },
     {
+      "id": 5208,
+      "name": "Smarika Singh",
+      "firm": "Shardul Amarchand Mangaldas & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.amsshardul.com/team/smarika-singh/",
+      "education": {
+        "school": "NLIU Bhopal",
+        "degree": "B.A., LL.B. (Hons.) National Law Institute University, Bhopal, 2008",
+        "year": "2008",
+        "source_url": "https://www.amsshardul.com/team/smarika-singh/"
+      }
+    },
+    {
       "id": 1461,
       "name": "Smita Jha",
       "firm": "Khaitan & Co",
@@ -273460,7 +274535,8 @@
         "school": "ILS Pune",
         "degree": "ILS Law College Pune (degree not named)",
         "source_url": "https://trilegal.com/people/sneha-vardhan/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/sneha-vardhan/"
     },
     {
       "id": 1095,
@@ -273806,6 +274882,24 @@
         }
       ],
       "snapshot": "JSA advises JSW Green Mobility on investment in Lithium Urban Technologies"
+    },
+    {
+      "id": 5247,
+      "name": "Snigdha Guha Roy",
+      "firm": "Trilegal",
+      "role": "Partner - Corporate",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/snigdha-guha-roy/",
+      "education": {
+        "school": "GNLU Gandhinagar",
+        "degree": "Gujarat National Law University, Gandhinagar",
+        "source_url": "https://trilegal.com/people/snigdha-guha-roy/"
+      }
     },
     {
       "id": 4695,
@@ -275319,7 +276413,7 @@
       "snapshot": "Saraf & Partners, S&R advise on Fortis Healthcare's ₹2,182 crore acquisition of Gleneagles Healthcare India"
     },
     {
-      "id": 5111,
+      "id": 5129,
       "name": "Soumil Garg",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -275377,7 +276471,7 @@
       "snapshot": "AZB & Partners Advised Warburg Pincus On INR 1,663 Crore Acquisition Of 38.51% Stake In Pricol Autotech..."
     },
     {
-      "id": 5038,
+      "id": 5042,
       "name": "Soumit Nikhra",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -275466,7 +276560,7 @@
       }
     },
     {
-      "id": 5183,
+      "id": 5209,
       "name": "Soummo Biswas",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -276372,6 +277466,25 @@
         }
       ],
       "snapshot": "Trilegal, JSA, Solicis Lex act on Samara Capital's stake acquisition in Associated Road Carriers, Calyx..."
+    },
+    {
+      "id": 5248,
+      "name": "Sourabh Rath",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration, White-Collar Crime",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/sourabh-rath/",
+      "education": {
+        "school": "RGNUL Patiala",
+        "degree": "B.A.LL.B. (Hons.), Rajiv Gandhi National University of Law, Punjab, Patiala",
+        "further": "LL.M., The University of Chicago Law School",
+        "source_url": "https://trilegal.com/people/sourabh-rath/"
+      }
     },
     {
       "id": 4610,
@@ -278151,7 +279264,8 @@
         "school": "NLSIU Bangalore",
         "degree": "NLSIU (degree not stated)",
         "source_url": "https://www.legal500.com/firms/32018-trilegal/c-india/lawyers/252823-sridhar-gorthi"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/sridhar-gorthi/"
     },
     {
       "id": 1048,
@@ -278593,7 +279707,7 @@
       "profile_url": "https://www.azbpartners.com/people-post/srinath-dasari/"
     },
     {
-      "id": 5184,
+      "id": 5210,
       "name": "Srinivas Anirudh",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -280441,7 +281555,7 @@
       "snapshot": "S&R Associates Advised IHH Healthcare Berhad On INR 22 Billion Transfer Of Stake In Gleneagles Healthcare ..."
     },
     {
-      "id": 5112,
+      "id": 5130,
       "name": "Stuti Galiya",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -282532,7 +283646,7 @@
       "profile_url": "https://www.azbpartners.com/people-post/sudish-sharma/"
     },
     {
-      "id": 5039,
+      "id": 5043,
       "name": "Sugandha Bhatia",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -282791,7 +283905,7 @@
       "snapshot": "Trilegal advises DSP Finance on its merger with Volt Money"
     },
     {
-      "id": 5185,
+      "id": 5211,
       "name": "Suhani Dwivedi",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -282840,7 +283954,7 @@
       "snapshot": "Trilegal acts on establishment of dedicated separately managed account for Sumitomo Mitsui Trust Bank"
     },
     {
-      "id": 5040,
+      "id": 5044,
       "name": "Suharsh Sinha",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -283035,7 +284149,7 @@
       "snapshot": "SAM, Phoenix Legal act on Seekho $28 million fundraise - Bar and Bench"
     },
     {
-      "id": 5113,
+      "id": 5131,
       "name": "Sukanya Hazarika",
       "firm": "Khaitan & Co",
       "role": "Director, Corporate and Commercial",
@@ -283494,7 +284608,8 @@
         "school": "Delhi University",
         "degree": "Campus Law Centre, University of Delhi (degree not stated)",
         "source_url": "https://trilegal.com/people/sumi-saikia/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/sumi-saikia/"
     },
     {
       "id": 785,
@@ -284454,7 +285569,7 @@
       "profile_url": "https://www.khaitanco.com/people/supratim-chakraborty"
     },
     {
-      "id": 5186,
+      "id": 5212,
       "name": "Supritha Prodaturi",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -285523,7 +286638,7 @@
       }
     },
     {
-      "id": 5041,
+      "id": 5045,
       "name": "Suresh Varanasi",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -286451,6 +287566,24 @@
       "snapshot": "Rajani Associates assists Associated Power Structures on securing ₹1,225 crore from ..."
     },
     {
+      "id": 5249,
+      "name": "Sushmita Gandhi",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/sushmita-gandhi/",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "B.S.L. LLB, Symbiosis Law School, Pune",
+        "source_url": "https://trilegal.com/people/sushmita-gandhi/"
+      }
+    },
+    {
       "id": 4451,
       "name": "Sushmita Sharma",
       "firm": "Trilegal",
@@ -287027,7 +288160,7 @@
       "snapshot": "Capitaland sells ITPC Chennai to Mindspace, 360 One for ₹3000 crore - Bar and Bench"
     },
     {
-      "id": 5114,
+      "id": 5132,
       "name": "Swarup Sil",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -287243,10 +288376,11 @@
         "school": "NUALS Kochi",
         "degree": "B.A. LLB, National University of Advanced Legal Studies",
         "source_url": "https://trilegal.com/people/swathy-pisharody/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/swathy-pisharody/"
     },
     {
-      "id": 5187,
+      "id": 5213,
       "name": "Swathy Ramanath",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -288580,7 +289714,7 @@
       }
     },
     {
-      "id": 5115,
+      "id": 5133,
       "name": "Tamarra Sequeira",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -289649,7 +290783,8 @@
         "degree": "LL.B, Government Law College, Mumbai",
         "further": "LL.M, Fordham Law School, New York",
         "source_url": "https://trilegal.com/people/tanmay-patnaik/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/tanmay-patnaik/"
     },
     {
       "id": 3165,
@@ -290759,6 +291894,25 @@
       }
     },
     {
+      "id": 5134,
+      "name": "Tanvi Kumar",
+      "firm": "Khaitan & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/tanvi-kumar",
+      "education": {
+        "school": "ILS Pune",
+        "degree": "B.S.L., LL.B., ILS Law College, Pune (2009)",
+        "year": "2009",
+        "source_url": "https://www.khaitanco.com/people/tanvi-kumar"
+      }
+    },
+    {
       "id": 3529,
       "name": "Tanvi Shinde",
       "firm": "Dentons Link Legal",
@@ -291251,7 +292405,8 @@
         "degree": "BBA LLB, Symbiosis Law School, Pune",
         "further": "LLM, University of Los Angeles, California (as written on page)",
         "source_url": "https://trilegal.com/people/tanya-nanda/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/tanya-nanda/"
     },
     {
       "id": 938,
@@ -291522,6 +292677,7 @@
         "degree": "Amity Law School (degree not stated)",
         "source_url": "https://trilegal.com/people/tanya-uppal/"
       },
+      "profile_url": "https://trilegal.com/people/tanya-uppal/",
       "same_name_elsewhere": [
         {
           "id": 2525,
@@ -291920,7 +293076,7 @@
       "snapshot": "Argus Partners advises Conscient on JV with Hines Group for development of premium luxury residential..."
     },
     {
-      "id": 5188,
+      "id": 5214,
       "name": "Tarumoy Chaudhuri",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -292858,7 +294014,8 @@
         "school": "ILS Pune",
         "degree": "ILS Law College, Pune (degree not stated)",
         "source_url": "https://trilegal.com/people/tejas-adiga/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/tejas-adiga/"
     },
     {
       "id": 1638,
@@ -294445,7 +295602,8 @@
         "school": "NLU Jodhpur",
         "degree": "National Law University Jodhpur (degree not stated)",
         "source_url": "https://trilegal.com/people/thomas-vallianeth/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/thomas-vallianeth/"
     },
     {
       "id": 4289,
@@ -294514,7 +295672,7 @@
       "snapshot": "Khaitan & Co Advised Anarock On Acquisition Of Majority Stake In DSP Design Associates"
     },
     {
-      "id": 5116,
+      "id": 5135,
       "name": "Thriyambak J. Kannan",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -295633,7 +296791,7 @@
       "snapshot": "Khaitan & Co advises SITA on India leg of acquisition of Flightscape from CAE Inc"
     },
     {
-      "id": 5042,
+      "id": 5046,
       "name": "Toshit Shandilya",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -296366,7 +297524,7 @@
       "profile_url": "https://www.amsshardul.com/team/trishita-dasgupta/"
     },
     {
-      "id": 5117,
+      "id": 5136,
       "name": "Trivikram Khaitan",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -297151,7 +298309,7 @@
       }
     },
     {
-      "id": 5189,
+      "id": 5215,
       "name": "Uday Opal",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -298226,6 +299384,25 @@
       "snapshot": "Khaitan, Lexygen, US law firms act on Standex’s acquisition of Amran/Narayan Group"
     },
     {
+      "id": 5250,
+      "name": "Upasana Rao",
+      "firm": "Trilegal",
+      "role": "Partner - Corporate, Environmental, Social, and Governance (ESG), Private Equity",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/upasana-rao/",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "Symbiosis Law School, Pune (2005)",
+        "year": "2005",
+        "source_url": "https://trilegal.com/people/upasana-rao/"
+      }
+    },
+    {
       "id": 1590,
       "name": "Upendra Nath Sharma",
       "firm": "JSA Advocates & Solicitors",
@@ -298373,7 +299550,7 @@
       "snapshot": "Cyril Amarchand Mangaldas, Trilegal, Khaitan & Co act on JSW One ₹3,054 crore proposed IPO"
     },
     {
-      "id": 5043,
+      "id": 5047,
       "name": "Urvashi Misra",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -299278,7 +300455,7 @@
       }
     },
     {
-      "id": 5118,
+      "id": 5137,
       "name": "VVV Sastry",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -299557,6 +300734,25 @@
         }
       ],
       "snapshot": "Trilegal acts on Kimbal $22 million Series B fundraise - Bar and Bench"
+    },
+    {
+      "id": 5138,
+      "name": "Vaibhav Bhardwaj",
+      "firm": "Khaitan & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/vaibhav-bhardwaj",
+      "education": {
+        "school": "GGSIPU Delhi",
+        "degree": "B.A., LL.B. (Hons.), Guru Gobind Singh Indraprastha University, New Delhi (2008)",
+        "year": "2008",
+        "source_url": "https://www.khaitanco.com/people/vaibhav-bhardwaj"
+      }
     },
     {
       "id": 1414,
@@ -300125,7 +301321,8 @@
         "school": "NLU Jodhpur",
         "degree": "National Law University Jodhpur (degree not stated)",
         "source_url": "https://trilegal.com/people/vaibhav-kothari/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/vaibhav-kothari/"
     },
     {
       "id": 864,
@@ -300827,7 +302024,7 @@
       "profile_url": "https://www.azbpartners.com/people-post/vaidhyanadhan-iyer/"
     },
     {
-      "id": 5190,
+      "id": 5216,
       "name": "Vaijayant Paliwal",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -301175,7 +302372,7 @@
       "snapshot": "Capitaland sells ITPC Chennai to Mindspace, 360 One for ₹3000 crore - Bar and Bench"
     },
     {
-      "id": 5119,
+      "id": 5139,
       "name": "Vaishnavi Chillakuru",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -304802,7 +305999,7 @@
       }
     },
     {
-      "id": 5044,
+      "id": 5048,
       "name": "Varun Lamba",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -304998,7 +306195,7 @@
       "snapshot": "NSE IPO: Which law firms are advising the stock exchange on its public listing?"
     },
     {
-      "id": 5120,
+      "id": 5140,
       "name": "Varun Narayan",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -305049,7 +306246,7 @@
       "snapshot": "SAM acts on JSW Energy ₹3,000 crore preferential issue - Bar and Bench"
     },
     {
-      "id": 5191,
+      "id": 5217,
       "name": "Varun Pathak",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
@@ -305294,7 +306491,25 @@
       "snapshot": "Khaitan & Co assists ANTA Sports on acquiring shares in PUMA"
     },
     {
-      "id": 5121,
+      "id": 5251,
+      "name": "Varuna Bhanrale",
+      "firm": "Trilegal",
+      "role": "Partner - Dispute Resolution and Arbitration",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/varuna-bhanrale/",
+      "education": {
+        "school": "Symbiosis Pune",
+        "degree": "BA. LLB. (Hons) from Symbiosis Law School, Pune, India",
+        "source_url": "https://trilegal.com/people/varuna-bhanrale/"
+      }
+    },
+    {
+      "id": 5141,
       "name": "Vasavi Kaparthi",
       "firm": "Khaitan & Co",
       "role": "Counsel",
@@ -305578,7 +306793,7 @@
       "snapshot": "Cyril Amarchand Mangaldas, S&R Associates, Hogan Lovells Cadwalader act on Lohia ..."
     },
     {
-      "id": 5045,
+      "id": 5049,
       "name": "Vatsala Rai",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -306685,7 +307900,8 @@
         "school": "ILS Pune",
         "degree": "ILS Pune (degree not stated)",
         "source_url": "https://www.legal500.com/firms/32018-trilegal/c-india/lawyers/1920623-veena-gopalakrishnan"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/veena-gopalakrishnan/"
     },
     {
       "id": 2309,
@@ -307925,7 +309141,8 @@
           "value": null
         }
       ],
-      "snapshot": "CAM, Latham, Trilegal, JSA, Khaitan act on Manipal Hospitals ₹8,000 crore proposed IPO"
+      "snapshot": "CAM, Latham, Trilegal, JSA, Khaitan act on Manipal Hospitals ₹8,000 crore proposed IPO",
+      "profile_url": "https://trilegal.com/people/vidhi-sarin/"
     },
     {
       "id": 1257,
@@ -308191,7 +309408,7 @@
       "snapshot": "Snabbit snaps up $56 million from Series D fundraise; JSA, Shardul Amarchand Mangaldas ..."
     },
     {
-      "id": 5046,
+      "id": 5050,
       "name": "Vidhyadhare S",
       "firm": "AZB & Partners",
       "role": "Counsel",
@@ -309581,7 +310798,8 @@
         "degree": "LL.B. Indian Law Society's Law College Pune",
         "further": "LL.M. New York University School of Law",
         "source_url": "https://trilegal.com/people/vijay-parthasarathi/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/vijay-parthasarathi/"
     },
     {
       "id": 467,
@@ -309776,7 +310994,7 @@
       }
     },
     {
-      "id": 5047,
+      "id": 5051,
       "name": "Vijayendra Pratap Singh",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -310724,7 +311942,7 @@
       "snapshot": "Thinklaw, IC RegFin Legal act on VimproTech and Tips transferring businesses to LEAP India for ₹142 crore"
     },
     {
-      "id": 5048,
+      "id": 5052,
       "name": "Vinati Kastia",
       "firm": "AZB & Partners",
       "role": "Senior Partner",
@@ -311288,7 +312506,8 @@
         "school": "Calcutta University",
         "degree": "B.A. LL.B. University of Calcutta",
         "source_url": "https://trilegal.com/people/vinay-sirohia/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/vinay-sirohia/"
     },
     {
       "id": 3467,
@@ -311644,7 +312863,7 @@
       "snapshot": "Cyril Amarchand Mangaldas, Khaitan & Co act on merger of Happiest Minds into ITC Infotech"
     },
     {
-      "id": 5122,
+      "id": 5142,
       "name": "Vineet Shingal",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -313037,7 +314256,8 @@
         "school": "NLU Jodhpur",
         "degree": "LL.B. National Law University Jodhpur",
         "source_url": "https://trilegal.com/people/vishal-sagar/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/vishal-sagar/"
     },
     {
       "id": 1921,
@@ -313978,7 +315198,8 @@
         "school": "NUJS Kolkata",
         "degree": "B.A. LL.B. National University of Juridical Sciences Kolkata",
         "source_url": "https://trilegal.com/people/vishrov-mukerjee/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/vishrov-mukerjee/"
     },
     {
       "id": 4227,
@@ -314233,7 +315454,8 @@
         "school": "Delhi University",
         "degree": "Campus Law Centre Faculty of Law Delhi University (degree not stated)",
         "source_url": "https://trilegal.com/people/vishruta-kaul/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/vishruta-kaul/"
     },
     {
       "id": 1877,
@@ -314637,10 +315859,11 @@
         "school": "SJRC College of Law Bangalore",
         "degree": "SJRC College of Law Bangalore University (degree not stated)",
         "source_url": "https://trilegal.com/people/vivek-bajaj/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/vivek-bajaj/"
     },
     {
-      "id": 5123,
+      "id": 5143,
       "name": "Vivek Bangalore Niranjan",
       "firm": "Khaitan & Co",
       "role": "Partner",
@@ -314773,6 +315996,25 @@
         "degree": "National Law University Jodhpur (degree name not stated)",
         "year": "2006",
         "source_url": "https://www.barandbench.com/law-firms/corporate/vivek-jha-joins-antares-legal-as-partner"
+      }
+    },
+    {
+      "id": 5144,
+      "name": "Vivek Jhunjhunwala",
+      "firm": "Khaitan & Co",
+      "role": "Partner",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://www.khaitanco.com/people/vivek-jhunjhunwala",
+      "education": {
+        "school": "Calcutta University",
+        "degree": "LL.B., University of Calcutta (1999)",
+        "year": "1999",
+        "source_url": "https://www.khaitanco.com/people/vivek-jhunjhunwala"
       }
     },
     {
@@ -315214,7 +316456,7 @@
       "snapshot": "Trilegal advises Style Union on ₹485 crore Series E fundraise"
     },
     {
-      "id": 5049,
+      "id": 5053,
       "name": "Vivek Shetty",
       "firm": "AZB & Partners",
       "role": "Partner",
@@ -316532,7 +317774,8 @@
         "school": "NUALS Kochi",
         "degree": "National University of Advanced Legal Studies (degree not stated)",
         "source_url": "https://trilegal.com/people/wiseroy-damodaran/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/wiseroy-damodaran/"
     },
     {
       "id": 3764,
@@ -320629,6 +321872,24 @@
       "snapshot": "Trilegal, K&L Gates, Baker & McKenzie, AZB act on Wipro's $375 million acquisition of ..."
     },
     {
+      "id": 5252,
+      "name": "Yogesh Bhattarai",
+      "firm": "Trilegal",
+      "role": "Partner - Corporate",
+      "role_bucket": "Partner",
+      "transaction_types": [],
+      "practice_areas": [],
+      "clients": [],
+      "deals": [],
+      "snapshot": null,
+      "profile_url": "https://trilegal.com/people/yogesh-bhattarai/",
+      "education": {
+        "school": "NLSIU Bangalore",
+        "degree": "National Law School of India University, Bengaluru",
+        "source_url": "https://trilegal.com/people/yogesh-bhattarai/"
+      }
+    },
+    {
       "id": 1343,
       "name": "Yogesh Chande",
       "firm": "Shardul Amarchand Mangaldas & Co",
@@ -320719,7 +321980,7 @@
       "profile_url": "https://www.amsshardul.com/team/yogesh-chande/"
     },
     {
-      "id": 5050,
+      "id": 5054,
       "name": "Yogesh Nayak",
       "firm": "AZB & Partners",
       "role": "Counsel",
@@ -320836,7 +322097,8 @@
         "school": "NLIU Bhopal",
         "degree": "National Law Institute University Bhopal (degree not stated)",
         "source_url": "https://trilegal.com/people/yogesh-singh/"
-      }
+      },
+      "profile_url": "https://trilegal.com/people/yogesh-singh/"
     },
     {
       "id": 2554,
@@ -321957,7 +323219,7 @@
       "snapshot": "Trilegal advises Style Union on ₹485 crore Series E fundraise"
     },
     {
-      "id": 5192,
+      "id": 5218,
       "name": "Zubin Mehta",
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
