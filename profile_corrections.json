@@ -674,6 +674,707 @@
         }
       ],
       "evidence": "CAM firm page spells it Janakiram (Senior Partner)"
+    },
+    {
+      "keep": {
+        "name": "Aditya Cheriyan",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "Aditya Cherian",
+          "firm": "Khaitan & Co"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Arka Mookerjee",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      "also": [
+        {
+          "name": "Arka Mookherjee",
+          "firm": "JSA Advocates & Solicitors"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Probir Roy Chowdhury",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      "also": [
+        {
+          "name": "Probir Roy Choudhury",
+          "firm": "JSA Advocates & Solicitors"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Siddhartha Desai",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      "also": [
+        {
+          "name": "Siddharth Desai",
+          "firm": "JSA Advocates & Solicitors"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Ankitaa N Iyer",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      "also": [
+        {
+          "name": "Ankita Iyer",
+          "firm": "JSA Advocates & Solicitors"
+        },
+        {
+          "name": "Ankitaa N",
+          "firm": "JSA Advocates & Solicitors"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Bhuvnesh Kumar",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      "also": [
+        {
+          "name": "Bhuvanesh Kumar",
+          "firm": "JSA Advocates & Solicitors"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Harshita Agarwal",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      "also": [
+        {
+          "name": "Harshita Agrawal",
+          "firm": "JSA Advocates & Solicitors"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Vaishnavi Kokkonda",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      "also": [
+        {
+          "name": "Vaishnavi Kokonda",
+          "firm": "JSA Advocates & Solicitors"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Bharath Reddy",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Bharat Reddy",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Aria Sheth",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Aria Seth",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Ayushi Agarwal",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Ayushi Agrawal",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Chinmay Jumde",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Chinmay Jhumde",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Eashan Agrawal",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Eashaan Agrawal",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Khushi Parekh",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Khushi Parek",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Kush Wadhera",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Kush Wadehra",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Naman Kulshrestha",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Naman Kulshreshtha",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Ridhima Sethi",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Riddhima Sethi",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Ritvik Maheshwari",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Ritvik Maheswari",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Satvik Kulshrestha",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Satvik Kulshreshta",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Shvabh Chakarwarti",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Shvabh Chakarwari",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "D R Shashank",
+        "firm": "Cyril Amarchand Mangaldas"
+      },
+      "also": [
+        {
+          "name": "Shashank DR",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Aditya Bhardwaj",
+        "firm": "Dentons Link Legal"
+      },
+      "also": [
+        {
+          "name": "Aditya Bharadwaj",
+          "firm": "Dentons Link Legal"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Angad Varma",
+        "firm": "Dua Associates"
+      },
+      "also": [
+        {
+          "name": "Angad Verma",
+          "firm": "Dua Associates"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Aditya Rajput",
+        "firm": "Hogan Lovells Cadwalader"
+      },
+      "also": [
+        {
+          "name": "Adita Rajput",
+          "firm": "Hogan Lovells Cadwalader"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Jayant Bhardwaj",
+        "firm": "Hogan Lovells Cadwalader"
+      },
+      "also": [
+        {
+          "name": "Jayant Bharadwaj",
+          "firm": "Hogan Lovells Cadwalader"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Aishwarya Chaturvedi",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "Aishwariya Chaturvedi",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Bharath Sridhar",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "Bharath Shridhar",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Shivang Agarwal",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "Shivang Agrawal",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Vidhi Shah",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "Vidhhii Shah",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Kanwardeep Singh",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "Kanwardeep Singh Kapany",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Keertitha C R",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "C R Keertitha",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Sajjan Singh",
+        "firm": "Talwar Thakore & Associates"
+      },
+      "also": [
+        {
+          "name": "Sajjan Singh Chouhan",
+          "firm": "Talwar Thakore & Associates"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Anushka Sharma",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "Anushaka Sharma",
+          "firm": "Khaitan & Co"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Chirag Mittal",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "Chirag Mitta",
+          "firm": "Khaitan & Co"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Tharun Vadlapatla",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "Tharun Vadlaptla",
+          "firm": "Khaitan & Co"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Upkar Agrawal",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "Upkar Agarwal",
+          "firm": "Khaitan & Co"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Shreya Shetty",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "Shreya Shetty GR",
+          "firm": "Khaitan & Co"
+        },
+        {
+          "name": "G R Shreya Shetty",
+          "firm": "Khaitan & Co"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Hitarth Parikh",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Hirtarth Parikh",
+          "firm": "Trilegal"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "K Prashant Agrawal",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "K Prashant Agarwal",
+          "firm": "Trilegal"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Mythri Jonnala",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Mythri Jonnal",
+          "firm": "Trilegal"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Roshni Bansal",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Roshini Bansal",
+          "firm": "Trilegal"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Shreya Chaudhary",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Shreya Chaudhury",
+          "firm": "Trilegal"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Ujwala Adikey",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Ujwala Adikay",
+          "firm": "Trilegal"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Yatin Shikarpuri",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Yatin Shikharpuri",
+          "firm": "Trilegal"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Sahil Aggarwal",
+        "firm": "AZB & Partners"
+      },
+      "also": [
+        {
+          "name": "Sahil Agarwal",
+          "firm": "AZB & Partners"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Sanghamitra Sengupta",
+        "firm": "AZB & Partners"
+      },
+      "also": [
+        {
+          "name": "Sanghmitra Sengupta",
+          "firm": "AZB & Partners"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Charms Mathews",
+        "firm": "Lakshmikumaran & Sridharan Attorneys"
+      },
+      "also": [
+        {
+          "name": "Charms Matthew",
+          "firm": "Lakshmikumaran & Sridharan Attorneys"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Srishti Sharma",
+        "firm": "Phoenix Legal"
+      },
+      "also": [
+        {
+          "name": "Shrishti Sharma",
+          "firm": "Phoenix Legal"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Samaahith Addoor",
+        "firm": "Resolüt Partners"
+      },
+      "also": [
+        {
+          "name": "Sammahith Addoor",
+          "firm": "Resolüt Partners"
+        }
+      ],
+      "evidence": "Spelling variant at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "K Aishwarya",
+        "firm": "Khaitan & Co"
+      },
+      "also": [
+        {
+          "name": "Aishwarya K",
+          "firm": "Khaitan & Co"
+        }
+      ],
+      "evidence": "Same name written two ways at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Mathangi K",
+        "firm": "Shardul Amarchand Mangaldas & Co"
+      },
+      "also": [
+        {
+          "name": "K Mathangi",
+          "firm": "Shardul Amarchand Mangaldas & Co"
+        }
+      ],
+      "evidence": "Same name written two ways at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Birbahadur Sachar",
+        "firm": "JSA Advocates & Solicitors"
+      },
+      "also": [
+        {
+          "name": "Bir Bahadur Sachar",
+          "firm": "JSA Advocates & Solicitors"
+        },
+        {
+          "name": "Bir Bahadur Singh Sachar",
+          "firm": "JSA Advocates & Solicitors"
+        }
+      ],
+      "evidence": "Same name written two ways at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Saraswati Chandrashekhar Rawandale",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Saraswati Chandrashekhar",
+          "firm": "Trilegal"
+        }
+      ],
+      "evidence": "Same name written two ways at the same firm; requested by the repo owner, 2026-12-26."
     }
   ],
   "role": [

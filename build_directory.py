@@ -456,6 +456,66 @@ def apply_profile_corrections(cur, corrections):
             cur.execute("UPDATE people SET role = ? WHERE id = ?", (r["role"], row[0]))
 
 
+def _name_parts(name):
+    words = re.sub(r"[.’'`,()-]", " ", name.lower()).split()
+    if len(words) > 2 and words[0] in {"dr", "mr", "ms", "mrs", "adv", "prof"}:
+        words = words[1:]
+    return words
+
+
+def same_name_variant(a, b):
+    """One name written two ways: punctuation, spacing, word order, or a middle
+    name or initial that only one of them carries. Spelling differences are not
+    covered; those are confirmed by hand in profile_corrections.json."""
+    x, y = _name_parts(a), _name_parts(b)
+    if not x or not y:
+        return False
+    if "".join(x) == "".join(y):
+        return True
+    cx, cy = [w for w in x if len(w) > 1], [w for w in y if len(w) > 1]
+    if len(cx) < 2 or len(cy) < 2:
+        return False
+    if sorted(x) == sorted(y):
+        return True
+    if cx[0] != cy[0] or cx[-1] != cy[-1]:
+        return False
+    mx, my = set(cx[1:-1]), set(cy[1:-1])
+    if not (mx <= my or my <= mx):
+        return False
+    ix, iy = {w for w in x if len(w) == 1}, {w for w in y if len(w) == 1}
+    if ix and iy:
+        return ix == iy
+    other = my if ix else mx
+    return not other or all(any(w.startswith(i) for w in other) for i in ix | iy)
+
+
+def find_name_variants(cur, corrections):
+    """same_person entries for name variants within one firm. A group is merged
+    only if every pair in it agrees, so "Yash Ashar" never joins two people
+    with different middle initials."""
+    confirmed = {(c["keep"]["name"], c["keep"]["firm"]) for c in corrections.get("same_person", [])}
+    firms = {}
+    for name, firm, deals in cur.execute(
+            "SELECT p.name, f.name, COUNT(d.deal_id) FROM people p JOIN firms f ON f.id = p.firm_id "
+            "LEFT JOIN person_deals d ON d.person_id = p.id GROUP BY p.id ORDER BY p.name").fetchall():
+        firms.setdefault(firm, []).append((name, deals))
+    entries = []
+    for firm, people in firms.items():
+        groups = []
+        for person in people:
+            hits = [g for g in groups if any(same_name_variant(person[0], o[0]) for o in g)]
+            for g in hits:
+                groups.remove(g)
+            groups.append([person] + [o for g in hits for o in g])
+        for g in groups:
+            if len(g) < 2 or not all(same_name_variant(a[0], b[0]) for a in g for b in g):
+                continue
+            keep = max(g, key=lambda o: ((o[0], firm) in confirmed, o[1], len(o[0])))[0]
+            entries.append({"keep": {"name": keep, "firm": firm},
+                            "also": [{"name": n, "firm": firm} for n, _ in g if n != keep]})
+    return entries
+
+
 def attach_education(people, corrections=None):
     """Law school from education.json, matched on name AND firm so that one
     lawyer's degree never lands on a namesake elsewhere."""
@@ -465,11 +525,15 @@ def attach_education(people, corrections=None):
     by_key = {(plain(e["name"]), canonical_firm(e["firm"])): e
               for e in json.loads(EDUCATION_PATH.read_text())["people"]}
     # research may be filed under a former firm or another spelling
-    aliases = {(c["keep"]["name"], c["keep"]["firm"]): c["also"]
-               for c in (corrections or {}).get("same_person", [])}
+    aliases = {}
+    for c in (corrections or {}).get("same_person", []):
+        key = (c["keep"]["name"], c["keep"]["firm"])
+        aliases.setdefault(key, []).extend(c["also"])
     for p in people:
-        keys = [(p["name"], p["firm"])] + [
-            (o["name"], o["firm"]) for o in aliases.get((p["name"], p["firm"]), [])]
+        keys = [(p["name"], p["firm"])]
+        for key in keys:   # grows while walking: an alias may have its own aliases
+            keys += [k for k in ((o["name"], o["firm"]) for o in aliases.get(key, []))
+                     if k not in keys]
         e = next((by_key[(plain(n), f)] for n, f in keys if (plain(n), f) in by_key), None)
         if e:
             p["education"] = {k: v for k, v in e.items() if k not in ("name", "firm") and v}
@@ -806,9 +870,12 @@ def main():
     conn.commit()
     if merged:
         print(f"merged {merged} unaffiliated duplicates into their firmed record")
-    if CORRECTIONS_PATH.exists():
-        apply_profile_corrections(cur, json.loads(CORRECTIONS_PATH.read_text()))
-        conn.commit()
+    corrections = json.loads(CORRECTIONS_PATH.read_text()) if CORRECTIONS_PATH.exists() else {}
+    apply_profile_corrections(cur, corrections)
+    variants = find_name_variants(cur, corrections)
+    apply_profile_corrections(cur, {"same_person": variants})
+    conn.commit()
+    print(f"merged {sum(len(v['also']) for v in variants)} name variants at the same firm")
 
     # ---- Build JSON export (aggregated per person) ----
     people_rows = cur.execute(
@@ -913,8 +980,7 @@ def main():
             }
         )
 
-    corrections = json.loads(CORRECTIONS_PATH.read_text()) if CORRECTIONS_PATH.exists() else {}
-    attach_education(people_out, corrections)
+    attach_education(people_out, {"same_person": corrections.get("same_person", []) + variants})
 
     # ---- Same-name-elsewhere cross-reference ----
     # We have no reliable date signal (the mbox "Date" header is the Google

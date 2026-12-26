@@ -74,4 +74,11 @@ for r in corrections["role"]:
     assert [p["role"] for p in people if (p["name"], p["firm"]) == (r["name"], r["firm"])] == [r["role"]], r
 ankita = next(p for p in people if p["name"] == "Ankita Kumar")
 assert [d.get("at_firm") for d in ankita["deals"]] == ["Shardul Amarchand Mangaldas & Co"], ankita
+# name variants merge; different initials or spellings do not
+from build_directory import same_name_variant
+for a, b, want in [("Yash Ashar", "Yash J. Ashar", True), ("Sheldon D'souza", "Sheldon Dsouza", True),
+                   ("Rohan Arora", "Rohan Mahendar Arora", True), ("Yash A. Ashar", "Yash J. Ashar", False),
+                   ("Ankit Kumar", "Ankita Kumar", False), ("Sajjan Singh", "Sajjan Singh Chouhan", False)]:
+    assert same_name_variant(a, b) is want, (a, b)
+assert [p["name"] for p in people if p["name"].startswith("Yash") and "Ashar" in p["name"]] == ["Yash J. Ashar"]
 print("ok")
