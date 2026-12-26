@@ -531,3 +531,12 @@ test('teammates can be shown as a graph, which opens profiles and survives reloa
   await expect(page.locator('#teamGraph')).toHaveCount(0);
   expect(errors).toEqual([]);
 });
+
+test('a lawyer known only from a firm website says so and links to it (SPEC 14)', async ({ page }) => {
+  await page.goto('/index.html');
+  const id = await page.evaluate(() => PEOPLE.find(p => !p.deals.length && p.profile_url).id);
+  await page.evaluate(i => { state.selectedId = i; renderDetail(); }, id);
+  await expect(page.locator('#noDeals')).toContainText('No reported deals yet');
+  await expect(page.locator('.firm-page')).toHaveAttribute('href', /^https:\/\/www\.(amsshardul|khaitanco|azbpartners)\.com\//);
+  await expect(page.getByText('Deal history')).toHaveCount(0);
+});

@@ -25,6 +25,11 @@ is acceptable; a wrong attribution is not.
 12. "Works most with" can be shown as a list or as a graph of shared deals.
 13. Merging two entries keeps every deal and detail of both, and the other name
     is remembered so later scrapes fold into the same profile.
+14. Firm websites (SAM, Khaitan, AZB) add lawyers not yet named in news and
+    fill a missing title, law school or profile link. They never replace a value
+    already held; differing titles, firms and possible duplicates are listed for
+    review. Lawyers known only from a website say so and are left out of the
+    deal analytics. Sites whose terms forbid scraping are not read.
 
 ## Out of scope for now
 Leaderboard. Ranking anyone's ability.

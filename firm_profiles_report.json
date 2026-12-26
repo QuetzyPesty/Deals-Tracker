@@ -1,0 +1,413 @@
+{
+ "title_differs": [
+  {
+   "name": "Aditya Singh Chandel",
+   "firm": "AZB & Partners",
+   "ours": "Senior Partner",
+   "site": "Partner",
+   "url": "https://www.azbpartners.com/people-post/aditya-singh-chandel/"
+  },
+  {
+   "name": "Adoksh Shastry",
+   "firm": "AZB & Partners",
+   "ours": "Counsel",
+   "site": "Partner",
+   "url": "https://www.azbpartners.com/people-post/adoksh-shastry/"
+  },
+  {
+   "name": "Aman Jain",
+   "firm": "AZB & Partners",
+   "ours": "Counsel",
+   "site": "Partner",
+   "url": "https://www.azbpartners.com/people-post/aman-jain/"
+  },
+  {
+   "name": "Anisha Shridhar",
+   "firm": "AZB & Partners",
+   "ours": "Partner",
+   "site": "Senior Partner",
+   "url": "https://www.azbpartners.com/people-post/anisha-shridhar/"
+  },
+  {
+   "name": "Hardeep Sachdeva",
+   "firm": "AZB & Partners",
+   "ours": "Partner",
+   "site": "Senior Partner",
+   "url": "https://www.azbpartners.com/people-post/hardeep-sachdeva/"
+  },
+  {
+   "name": "Rachit Bahl",
+   "firm": "AZB & Partners",
+   "ours": "Partner",
+   "site": "Senior Partner",
+   "url": "https://www.azbpartners.com/people-post/rachit-bahl/"
+  },
+  {
+   "name": "Sudish Sharma",
+   "firm": "AZB & Partners",
+   "ours": "Partner",
+   "site": "Senior Partner",
+   "url": "https://www.azbpartners.com/people-post/sudish-sharma/"
+  },
+  {
+   "name": "Sumit Ghoshal",
+   "firm": "AZB & Partners",
+   "ours": "Partner",
+   "site": "Senior Partner",
+   "url": "https://www.azbpartners.com/people-post/sumit-ghoshal/"
+  },
+  {
+   "name": "Padam Kumar Khaitan",
+   "firm": "Khaitan & Co",
+   "ours": "Senior Partner",
+   "site": "Partner",
+   "url": "https://www.khaitanco.com/people/padam-khaitan"
+  },
+  {
+   "name": "Pradip Kumar Khaitan",
+   "firm": "Khaitan & Co",
+   "ours": "Senior Partner",
+   "site": "Partner",
+   "url": "https://www.khaitanco.com/people/pradip-kumar-khaitan"
+  },
+  {
+   "name": "Rabindra Jhunjhunwala",
+   "firm": "Khaitan & Co",
+   "ours": "Senior Partner",
+   "site": "Partner",
+   "url": "https://www.khaitanco.com/people/rabindra-jhunjhunwala"
+  },
+  {
+   "name": "Sanjeev K Kapoor",
+   "firm": "Khaitan & Co",
+   "ours": "Senior Partner",
+   "site": "Partner",
+   "url": "https://www.khaitanco.com/people/sanjeev-kapoor"
+  },
+  {
+   "name": "Siddharth Shah",
+   "firm": "Khaitan & Co",
+   "ours": "Senior Partner",
+   "site": "Partner",
+   "url": "https://www.khaitanco.com/people/siddharth-shah"
+  },
+  {
+   "name": "Anoop Rawat",
+   "firm": "Shardul Amarchand Mangaldas & Co",
+   "ours": "Partner",
+   "site": "National Practice Head - Insolvency & Restructuring",
+   "url": "https://www.amsshardul.com/team/anoop-rawat/"
+  },
+  {
+   "name": "Dev Robinson",
+   "firm": "Shardul Amarchand Mangaldas & Co",
+   "ours": "Partner",
+   "site": "National Practice Head - Intellectual Property",
+   "url": "https://www.amsshardul.com/team/dev-robinson-2/"
+  },
+  {
+   "name": "Prashant Gupta",
+   "firm": "Shardul Amarchand Mangaldas & Co",
+   "ours": "Partner",
+   "site": "National Practice Head - Capital Markets",
+   "url": "https://www.amsshardul.com/team/prashant-gupta-2/"
+  },
+  {
+   "name": "Shraddha Suryavanshi",
+   "firm": "Shardul Amarchand Mangaldas & Co",
+   "ours": "Principal Associate",
+   "site": "Partner",
+   "url": "https://www.amsshardul.com/team/shraddha-suryavanshi/"
+  }
+ ],
+ "possible_duplicate": [
+  {
+   "site_name": "Ajay Upadhyay",
+   "firm": "AZB & Partners",
+   "url": "https://www.azbpartners.com/people-post/ajay-upadhyay/",
+   "ours": [
+    "Raina Upadhyay"
+   ]
+  },
+  {
+   "site_name": "Amitabh Robin Singh",
+   "firm": "AZB & Partners",
+   "url": "https://www.azbpartners.com/people-post/amitabh-robin-singh/",
+   "ours": [
+    "A. Robin Singh"
+   ]
+  },
+  {
+   "site_name": "Kamal Shankar",
+   "firm": "AZB & Partners",
+   "url": "https://www.azbpartners.com/people-post/kamal-shankar/",
+   "ours": [
+    "Mrinal Shankar"
+   ]
+  },
+  {
+   "site_name": "Raghav Chadha",
+   "firm": "AZB & Partners",
+   "url": "https://www.azbpartners.com/people-post/raghav-chadha/",
+   "ours": [
+    "Rajat Chadha"
+   ]
+  },
+  {
+   "site_name": "Shreya Singh",
+   "firm": "AZB & Partners",
+   "url": "https://www.azbpartners.com/people-post/shreya-singh/",
+   "ours": [
+    "Isha Singh"
+   ]
+  },
+  {
+   "site_name": "Aayush Jain",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/aayush-jain",
+   "ours": [
+    "Ayush Jain"
+   ]
+  },
+  {
+   "site_name": "Abhinav Chandan",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/abhinav-chandan",
+   "ours": [
+    "Madhav Chandan"
+   ]
+  },
+  {
+   "site_name": "Aditi Sharma",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/aditi-sharma",
+   "ours": [
+    "Aditi Shreya"
+   ]
+  },
+  {
+   "site_name": "Aditya Gupta",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/aditya-gupta",
+   "ours": [
+    "Aditi Gupta",
+    "Radhika Gupta"
+   ]
+  },
+  {
+   "site_name": "Aditya Patni",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/aditya-patni",
+   "ours": [
+    "Aditya Bhatia"
+   ]
+  },
+  {
+   "site_name": "Arvind Jhunjhunwala",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/arvind-jhunjhunwala",
+   "ours": [
+    "Rabindra Jhunjhunwala"
+   ]
+  },
+  {
+   "site_name": "Ishan Khanna",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/ishan-khanna",
+   "ours": [
+    "Ishita Khanna"
+   ]
+  },
+  {
+   "site_name": "Krishnendu Sen",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/krishnendu-sen",
+   "ours": [
+    "Krishnendu Ghosh"
+   ]
+  },
+  {
+   "site_name": "Pavi Jain",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/pavi-jain",
+   "ours": [
+    "Pal Jain"
+   ]
+  },
+  {
+   "site_name": "Radhika Agarwal",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/radhika-agarwal",
+   "ours": [
+    "Vedika Agarwal"
+   ]
+  },
+  {
+   "site_name": "Rajat Mukherjee",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/rajat-mukherjee",
+   "ours": [
+    "Ahana Mukherjee",
+    "Atri Mukherjee"
+   ]
+  },
+  {
+   "site_name": "Rajiv Bhatnagar",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/rajiv-bhatnagar",
+   "ours": [
+    "Akhil Bhatnagar"
+   ]
+  },
+  {
+   "site_name": "Rishabh Vora",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/rishabh-vora",
+   "ours": [
+    "Rishabh Vohra"
+   ]
+  },
+  {
+   "site_name": "Riya Bhattacharjee",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/riya-bhattacharjee",
+   "ours": [
+    "Sudipta Bhattacharjee"
+   ]
+  },
+  {
+   "site_name": "Savita Singh",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/savita-singh",
+   "ours": [
+    "Akshita Singh"
+   ]
+  },
+  {
+   "site_name": "Siddharth Marwah",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/siddharth-marwah",
+   "ours": [
+    "Siddharth Shah"
+   ]
+  },
+  {
+   "site_name": "Tanvi Kumar",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/tanvi-kumar",
+   "ours": [
+    "Anika Kumar"
+   ]
+  },
+  {
+   "site_name": "Vaibhav Bhardwaj",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/vaibhav-bhardwaj",
+   "ours": [
+    "Vaishanshi Bhardwaj"
+   ]
+  },
+  {
+   "site_name": "Vivek Jhunjhunwala",
+   "firm": "Khaitan & Co",
+   "url": "https://www.khaitanco.com/people/vivek-jhunjhunwala",
+   "ours": [
+    "Nikunj Jhunjhunwala",
+    "Vedika Jhunjhunwala"
+   ]
+  },
+  {
+   "site_name": "Aashish Gupta",
+   "firm": "Shardul Amarchand Mangaldas & Co",
+   "url": "https://www.amsshardul.com/team/aashish-gupta/",
+   "ours": [
+    "Manish Gupta"
+   ]
+  },
+  {
+   "site_name": "Akshay Sharma",
+   "firm": "Shardul Amarchand Mangaldas & Co",
+   "url": "https://www.amsshardul.com/team/akshay-sharma/",
+   "ours": [
+    "Diksha Sharma",
+    "Sakshi Sharma"
+   ]
+  },
+  {
+   "site_name": "Lalan Gupta",
+   "firm": "Shardul Amarchand Mangaldas & Co",
+   "url": "https://www.amsshardul.com/team/lalan-gupta/",
+   "ours": [
+    "Aman Gupta",
+    "Aryan Gupta"
+   ]
+  },
+  {
+   "site_name": "Nishant Joshi",
+   "firm": "Shardul Amarchand Mangaldas & Co",
+   "url": "https://www.amsshardul.com/team/nishant-joshi/",
+   "ours": [
+    "Nishant Doshi"
+   ]
+  },
+  {
+   "site_name": "Smarika Singh",
+   "firm": "Shardul Amarchand Mangaldas & Co",
+   "url": "https://www.amsshardul.com/team/smarika-singh/",
+   "ours": [
+    "Barkha Singh"
+   ]
+  }
+ ],
+ "firm_differs": [
+  {
+   "name": "Anshuman Vikram Singh",
+   "site": "AZB & Partners",
+   "ours": [
+    "JSA Advocates & Solicitors"
+   ],
+   "url": "https://www.azbpartners.com/people-post/anshuman-vikram-singh/"
+  },
+  {
+   "name": "Rachika Sahay",
+   "site": "AZB & Partners",
+   "ours": [
+    "Cyril Amarchand Mangaldas"
+   ],
+   "url": "https://www.azbpartners.com/people-post/rachika-sahay/"
+  },
+  {
+   "name": "Siddhant Satapathy",
+   "site": "AZB & Partners",
+   "ours": [
+    "Cyril Amarchand Mangaldas"
+   ],
+   "url": "https://www.azbpartners.com/people-post/siddhant-satapathy/"
+  },
+  {
+   "name": "Swati Sharma",
+   "site": "AZB & Partners",
+   "ours": [
+    "Cyril Amarchand Mangaldas"
+   ],
+   "url": "https://www.azbpartners.com/people-post/swati-sharma/"
+  },
+  {
+   "name": "Radhika Iyer",
+   "site": "Khaitan & Co",
+   "ours": [
+    "S&R Associates"
+   ],
+   "url": "https://www.khaitanco.com/people/radhika-iyer"
+  },
+  {
+   "name": "Swati Agarwal",
+   "site": "Shardul Amarchand Mangaldas & Co",
+   "ours": [
+    "JSA Advocates & Solicitors"
+   ],
+   "url": "https://www.amsshardul.com/team/swati-agarwal/"
+  }
+ ],
+ "added": 231
+}

@@ -53,6 +53,7 @@ jobs:
           python tests/test_sources.py
           python tests/test_dates.py
           python tests/test_cci.py
+          python tests/test_firm_sites.py
 
       - name: Rebuild directory DB + JSON
         run: python build_directory.py
@@ -68,6 +69,6 @@ jobs:
                   legalera_deals.json scraper/seen_legalera.json \
                   livelaw_deals.json scraper/seen_livelaw.json \
                   dedup_report.json cci_filings.json cci_report.json deal_dates.json \
-                  legal_directory.db legal_directory.json index.html profile_aliases.json
+                  legal_directory.db legal_directory.json index.html profile_aliases.json firm_profiles_report.json
           git diff --staged --quiet || git commit -m "Scrape: $(date -u +%Y-%m-%d)"
           git push

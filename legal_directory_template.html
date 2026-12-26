@@ -471,6 +471,7 @@
   #teamGraph .me{ cursor:default; }
   .education{ font-size:12.5px; line-height:1.5; margin-bottom:14px; }
   .education h4{ margin:0 0 4px; }
+  .firm-page{ display:inline-block; font-size:12px; margin-top:6px; }
   .firm-history{ display:flex; flex-direction:column; gap:6px; margin-bottom:4px; }
   .firm-history-row{
     background:var(--surface-2); border-radius:12px; padding:10px 14px; cursor:pointer;
@@ -1120,6 +1121,7 @@ function personRowHtml(p){
       </div>
       ${schoolOf(p) ? `<div class="school">${esc(schoolOf(p))}</div>` : ''}
       ${p.snapshot ? `<div class="snapshot">${esc(p.snapshot)}</div>` : ''}
+      ${p.deals.length ? '' : `<div class="snapshot">Listed on the firm’s website</div>`}
       <div class="txn-chips">${txns.map(t=>`<span class="txn-tag">${esc(t)}</span>`).join('')}${p.transaction_types.length>3?`<span class="txn-tag">+${p.transaction_types.length-3}</span>`:''}</div>
     </div>
     <div class="deal-count">${(()=>{
@@ -1372,13 +1374,14 @@ function renderDetail(){
     <div class="role-firm">${p.role_bucket ? esc(p.role_bucket)+' · ' : ''}${esc(p.firm || 'Firm unknown')}</div>
     ${p.role && p.role !== p.role_bucket ? `<div class="full-title">${esc(p.role)}</div>` : ''}
     ${p.note ? `<div class="full-title" id="profileNote">${esc(p.note)}</div>` : ''}
+    ${/^https?:/.test(p.profile_url||'') ? `<a class="firm-page" href="${escAttr(p.profile_url)}" target="_blank" rel="noopener">Profile on firm website</a>` : ''}
+    ${p.deals.length ? '' : `<div class="full-title" id="noDeals">Listed on the firm’s website. No reported deals yet.</div>`}
     <div class="detail-stats">
       <div><b>${p.deals.length}</b>deals tracked</div>
       <div><b>${p.transaction_types.length}</b>txn types</div>
       <div><b>${p.clients.length}</b>named clients</div>
     </div>
-    ${lastDealChipHtml(p)}
-    ${sizeChipsHtml(p)}
+    ${p.deals.length ? lastDealChipHtml(p) + sizeChipsHtml(p) : ''}
   </div>
   <div class="detail-body">`;
 
@@ -1420,7 +1423,7 @@ function renderDetail(){
 
   html += workedWithHtml(p);
 
-  html += `<h4>Deal history</h4>`;
+  if(p.deals.length) html += `<h4>Deal history</h4>`;
   // Biggest reported first; the unreported keep their own order at the end.
   p.deals.slice().sort((a,b)=>{
     const va = dealValue(a), vb = dealValue(b);
@@ -1807,7 +1810,7 @@ function wirePersonLinks(root){
 // ---- firm comparison ----------------------------------------------------------------
 const FIRMS_BY_SIZE = Object.keys(FIRM_TOTAL_COUNTS).sort((a,b)=>FIRM_TOTAL_COUNTS[b]-FIRM_TOTAL_COUNTS[a]);
 function firmProfile(f){
-  const people = PEOPLE.filter(p=>p.firm === f);
+  const people = PEOPLE.filter(p=>p.firm === f && p.deals.length);
   const deals = new Map();
   PEOPLE.forEach(p=>p.deals.forEach(d=>{ if(firmAt(p, d) === f) deals.set(dealKey(d), d); }));
   const list = [...deals.values()];
@@ -1991,7 +1994,7 @@ function renderMarket(){
   });
 
   const team = big.map(([f, l])=>{
-    const people = PEOPLE.filter(p=>p.firm === f);
+    const people = PEOPLE.filter(p=>p.firm === f && p.deals.length);
     const partners = people.filter(isPartner).length;
     const associates = people.filter(p=>/Associate$/.test(p.role_bucket||'')).length;
     const count = new Map();
@@ -2004,7 +2007,7 @@ function renderMarket(){
   });
 
   const schools = big.map(([f])=>{
-    const people = PEOPLE.filter(p=>p.firm === f);
+    const people = PEOPLE.filter(p=>p.firm === f && p.deals.length);
     const known = people.filter(schoolOf);
     if(known.length < MIN_FIRM_DEALS) return null;
     const c = new Map(); known.forEach(p=>bump(c, schoolOf(p)));
