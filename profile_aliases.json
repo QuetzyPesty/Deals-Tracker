@@ -1,0 +1,621 @@
+{
+ "_readme": "Written by build_directory.py: names it has merged, applied on every later build. Delete an entry to separate two people.",
+ "same_person": [
+  {
+   "keep": {
+    "name": "Abhiroop Amitava Datta",
+    "firm": "Shardul Amarchand Mangaldas & Co"
+   },
+   "also": [
+    {
+     "name": "Abhiroop Datta",
+     "firm": "Shardul Amarchand Mangaldas & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Aditya Tanay Pandey",
+    "firm": "Cyril Amarchand Mangaldas"
+   },
+   "also": [
+    {
+     "name": "Aditya Pandey",
+     "firm": "Cyril Amarchand Mangaldas"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Aishwarya Ashish Ghule",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Aishwarya Ghule",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Akash Thomas Jose",
+    "firm": "Cyril Amarchand Mangaldas"
+   },
+   "also": [
+    {
+     "name": "Akash Jose",
+     "firm": "Cyril Amarchand Mangaldas"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Akhil Wilson Thomas",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Akhil Thomas",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Aman Deep Borthakur",
+    "firm": "Cyril Amarchand Mangaldas"
+   },
+   "also": [
+    {
+     "name": "Aman Borthakur",
+     "firm": "Cyril Amarchand Mangaldas"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Amisha Vinod Kamane",
+    "firm": "Trilegal"
+   },
+   "also": [
+    {
+     "name": "Amisha Kamane",
+     "firm": "Trilegal"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Anurag Shankar Prasad",
+    "firm": "CMS INDUSLAW"
+   },
+   "also": [
+    {
+     "name": "Anurag Prasad",
+     "firm": "CMS INDUSLAW"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Arth Manish Ghiya",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Arth Ghiya",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Atman Jwalant Desai",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Atman Desai",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Avinash Kumar Khard",
+    "firm": "DSK Legal"
+   },
+   "also": [
+    {
+     "name": "Avinash Khard",
+     "firm": "DSK Legal"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Ayush A. Mehrotra",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Ayush Mehrotra",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Darshna G. Vyas",
+    "firm": "Cyril Amarchand Mangaldas"
+   },
+   "also": [
+    {
+     "name": "Darshna Vyas",
+     "firm": "Cyril Amarchand Mangaldas"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Dr Siddharth Srivastava",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Siddharth Srivastava",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Esha Sanjyot Shah",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Esha Shah",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Joshua Kurien George",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Joshua George",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Ketki Redkar",
+    "firm": "Trilegal"
+   },
+   "also": [
+    {
+     "name": "Ketki Vivek Redkar",
+     "firm": "Trilegal"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Khadri Mohammed",
+    "firm": "Cyril Amarchand Mangaldas"
+   },
+   "also": [
+    {
+     "name": "Mohammed Khadri",
+     "firm": "Cyril Amarchand Mangaldas"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Krishnal Shailesh Agrawal",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Krishnal Agrawal",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Krithika R Bhandari",
+    "firm": "Trilegal"
+   },
+   "also": [
+    {
+     "name": "Krithika Bhandari",
+     "firm": "Trilegal"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Krunal Himanshu Mehta",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Krunal Mehta",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Kunal Paleja",
+    "firm": "Trilegal"
+   },
+   "also": [
+    {
+     "name": "Kunal Ashok Paleja",
+     "firm": "Trilegal"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Lakshmi Raj C",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Lakshmi Raj",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Madhurima Mukherjee Saha",
+    "firm": "JSA Advocates & Solicitors"
+   },
+   "also": [
+    {
+     "name": "Madhurima Saha Mukherjee",
+     "firm": "JSA Advocates & Solicitors"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Nidhi Kantibhai Marakana",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Nidhi Marakana",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Prajna Kariappa",
+    "firm": "Trilegal"
+   },
+   "also": [
+    {
+     "name": "Prajna Kariappa K",
+     "firm": "Trilegal"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Rachit S. Grover",
+    "firm": "Shardul Amarchand Mangaldas & Co"
+   },
+   "also": [
+    {
+     "name": "Rachit Grover",
+     "firm": "Shardul Amarchand Mangaldas & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Rahul Agarwal",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Rahul Sunil Agarwal",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Ravi Dubey",
+    "firm": "Cyril Amarchand Mangaldas"
+   },
+   "also": [
+    {
+     "name": "Ravi Kumar Dubey",
+     "firm": "Cyril Amarchand Mangaldas"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Ritu R Jaiswal",
+    "firm": "JSA Advocates & Solicitors"
+   },
+   "also": [
+    {
+     "name": "Ritu R. Jaiswal",
+     "firm": "JSA Advocates & Solicitors"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Rohan Arora",
+    "firm": "Shardul Amarchand Mangaldas & Co"
+   },
+   "also": [
+    {
+     "name": "Rohan Mahendar Arora",
+     "firm": "Shardul Amarchand Mangaldas & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Sakshi Dinesh Shetty",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Sakshi Shetty",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Sanjeev K Kapoor",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Sanjeev Kapoor",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Satakshi N Dixit",
+    "firm": "Shardul Amarchand Mangaldas & Co"
+   },
+   "also": [
+    {
+     "name": "Satakshi N. Dixit",
+     "firm": "Shardul Amarchand Mangaldas & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Sheldon D'souza",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Sheldon Dsouza",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Shishir Mani Tripathi",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Shishir Tripathi",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Shivansh Kumar Jain",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Shivansh Jain",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Shrey Bheda",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Shrey Himanshu Bheda",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Shreya Acharya",
+    "firm": "Krishnamurthy & Co"
+   },
+   "also": [
+    {
+     "name": "Shreya R Acharya",
+     "firm": "Krishnamurthy & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Siddhant Gajendra Shetty",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Siddhant Shetty",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Siddharth Pravin Bagul",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Siddharth Bagul",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Sidharth Sankar Pattnaik",
+    "firm": "Trilegal"
+   },
+   "also": [
+    {
+     "name": "Sidharth Pattnaik",
+     "firm": "Trilegal"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Soumyashree Chowdhury",
+    "firm": "Cyril Amarchand Mangaldas"
+   },
+   "also": [
+    {
+     "name": "Soumyashree Ray Chowdhury",
+     "firm": "Cyril Amarchand Mangaldas"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Subah Sudhir Hindaria",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Subah Hindaria",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Tanvi Uday Shetty",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Tanvi Shetty",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Udyan Arya Shrivastava",
+    "firm": "Cyril Amarchand Mangaldas"
+   },
+   "also": [
+    {
+     "name": "Udyan Shrivastava",
+     "firm": "Cyril Amarchand Mangaldas"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Ujwala Adikey",
+    "firm": "Trilegal"
+   },
+   "also": [
+    {
+     "name": "Ujwala K Adikey",
+     "firm": "Trilegal"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Varun Nair",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Varun M Nair",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Vivek Tiwari",
+    "firm": "Shardul Amarchand Mangaldas & Co"
+   },
+   "also": [
+    {
+     "name": "Vivek Shekhar Tiwari",
+     "firm": "Shardul Amarchand Mangaldas & Co"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Yash J. Ashar",
+    "firm": "Cyril Amarchand Mangaldas"
+   },
+   "also": [
+    {
+     "name": "Yash Ashar",
+     "firm": "Cyril Amarchand Mangaldas"
+    },
+    {
+     "name": "Yash J Ashar",
+     "firm": "Cyril Amarchand Mangaldas"
+    }
+   ]
+  },
+  {
+   "keep": {
+    "name": "Yatharth V Singh",
+    "firm": "Khaitan & Co"
+   },
+   "also": [
+    {
+     "name": "Yatharth Vardhan Singh",
+     "firm": "Khaitan & Co"
+    }
+   ]
+  }
+ ]
+}

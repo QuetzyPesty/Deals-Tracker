@@ -68,6 +68,6 @@ jobs:
                   legalera_deals.json scraper/seen_legalera.json \
                   livelaw_deals.json scraper/seen_livelaw.json \
                   dedup_report.json cci_filings.json cci_report.json deal_dates.json \
-                  legal_directory.db legal_directory.json index.html
+                  legal_directory.db legal_directory.json index.html profile_aliases.json
           git diff --staged --quiet || git commit -m "Scrape: $(date -u +%Y-%m-%d)"
           git push

@@ -17,6 +17,8 @@ vanilla-JS HTML template, Playwright for browser tests. No JS build step.
 - `profile_corrections.json` — hand-confirmed profile merges and title fixes,
   applied on every build. Non-person names are rejected by `is_non_person_name`
   in `scraper/extraction.py`.
+- `profile_aliases.json` — written by the build: names already merged, re-applied
+  every time. Delete an entry to separate two people.
 - `education.json` — law school per (name, firm), attached at build; produced by
   `import_education.py` from the `education/` folder on the `education-data` branch.
 - `legal_directory_template.html` — the whole UI (state, filters, views).
