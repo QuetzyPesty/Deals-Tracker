@@ -22,6 +22,9 @@ is acceptable; a wrong attribution is not.
     the same deals, team shape, law schools by firm and confirmed moves.
 11. Market intel says it reflects reported deals, not market share, and shows
     no percentage resting on fewer than 5 deals.
+12. "Works most with" can be shown as a list or as a graph of shared deals.
+13. Merging two entries keeps every deal and detail of both, and the other name
+    is remembered so later scrapes fold into the same profile.
 
 ## Out of scope for now
 Leaderboard. Ranking anyone's ability.

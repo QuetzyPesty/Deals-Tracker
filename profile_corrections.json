@@ -1,5 +1,5 @@
 {
-  "_readme": "Hand-confirmed fixes applied by build_directory.py on every rebuild. 'same_person': every 'also' entry (a former firm or another spelling) is folded into 'keep'; deals keep the firm they were done at. 'role': the title to show.",
+  "_readme": "Hand-confirmed fixes applied by build_directory.py on every rebuild. 'same_person': every 'also' entry (a former firm or another spelling) is folded into 'keep'; deals keep the firm they were done at. 'role': the title to show. 'split': one entry that is really two people. 'note': shown on the profile.",
   "same_person": [
     {
       "keep": {
@@ -1375,6 +1375,41 @@
         }
       ],
       "evidence": "Same name written two ways at the same firm; requested by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Arsh Jha",
+        "firm": "Trilegal"
+      },
+      "also": [
+        {
+          "name": "Arsha Jha",
+          "firm": "Trilegal"
+        }
+      ],
+      "evidence": "Confirmed by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Jay Bhaskar Sharma",
+        "firm": "Tata Motors"
+      },
+      "also": [
+        {
+          "name": "Jay Bhaskar Sharma",
+          "firm": "Cyril Amarchand Mangaldas"
+        },
+        {
+          "name": "Jay Bhaskar",
+          "firm": "Cyril Amarchand Mangaldas"
+        },
+        {
+          "name": "Jay Sharma",
+          "firm": "Cyril Amarchand Mangaldas"
+        }
+      ],
+      "note": "Left Cyril Amarchand Mangaldas in December 2025. Now at Tata Motors.",
+      "evidence": "Confirmed by the repo owner, 2026-12-26."
     }
   ],
   "role": [
@@ -1449,6 +1484,22 @@
       "firm": "Shardul Amarchand Mangaldas & Co",
       "role": "Partner",
       "evidence": "Joined SAM's General Corporate practice as a partner (Bar & Bench)."
+    },
+    {
+      "name": "Jay Bhaskar Sharma",
+      "firm": "Tata Motors",
+      "role": "In-house"
+    }
+  ],
+  "split": [
+    {
+      "name": "Harshil Kakkar Riddhi Sri",
+      "firm": "JSA Advocates & Solicitors",
+      "into": [
+        "Harshil Kakkar",
+        "Riddhi Sri"
+      ],
+      "evidence": "Missed comma in the article; confirmed by the repo owner, 2026-12-26."
     }
   ]
 }

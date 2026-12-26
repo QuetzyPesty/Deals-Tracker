@@ -23,6 +23,7 @@ DB_PATH = BASE / "legal_directory.db"
 JSON_PATH = BASE / "legal_directory.json"
 VERIFICATION_PATH = BASE / "firm_history_verification.json"
 CORRECTIONS_PATH = BASE / "profile_corrections.json"
+ALIASES_PATH = BASE / "profile_aliases.json"
 EDUCATION_PATH = BASE / "education.json"
 
 # Canonicalize firm name variants that refer to the same firm.
@@ -416,6 +417,24 @@ def _deal_value_columns(v):
     )
 
 
+def fuller_role(a, b):
+    """The more senior title; at equal seniority, the one that says more."""
+    if a and b and ROLE_RANK.get(a, 0) == ROLE_RANK.get(b, 0) and role_bucket(a) == role_bucket(b):
+        return max(a, b, key=len)
+    return best_role(a, b)
+
+
+def remember_aliases(saved, found):
+    """Union of the alias entries, so a name merged once is merged on every
+    later build even if the rule stops matching it."""
+    out = {}
+    for entry in saved + found:
+        keep = (entry["keep"]["name"], entry["keep"]["firm"])
+        out.setdefault(keep, set()).update((o["name"], o["firm"]) for o in entry["also"])
+    return [{"keep": {"name": n, "firm": f}, "also": [{"name": a, "firm": g} for a, g in sorted(also)]}
+            for (n, f), also in sorted(out.items())]
+
+
 def apply_profile_corrections(cur, corrections):
     """Hand-confirmed fixes that no parser can derive (profile_corrections.json):
     one lawyer listed at two firms, and titles the source article got wrong."""
@@ -428,6 +447,20 @@ def apply_profile_corrections(cur, corrections):
         cur.execute("INSERT OR IGNORE INTO firms(name) VALUES (?)", (name,))
         return cur.execute("SELECT id FROM firms WHERE name = ?", (name,)).fetchone()[0]
 
+    # two names run together by the article (a missed comma)
+    for entry in corrections.get("split", []):
+        found = rows(entry["name"], entry["firm"])
+        if not found:
+            continue
+        for name in entry["into"]:
+            if not rows(name, entry["firm"]):
+                cur.execute("INSERT INTO people(name, firm_id, role) VALUES (?, ?, ?)",
+                            (name, firm_id(entry["firm"]), found[1]))
+            cur.execute("INSERT OR IGNORE INTO person_deals(person_id, deal_id, client_override, at_firm) "
+                        "SELECT ?, deal_id, client_override, at_firm FROM person_deals WHERE person_id = ?",
+                        (rows(name, entry["firm"])[0], found[0]))
+        cur.execute("DELETE FROM person_deals WHERE person_id = ?", (found[0],))
+        cur.execute("DELETE FROM people WHERE id = ?", (found[0],))
     for entry in corrections.get("same_person", []):
         keep = entry["keep"]
         for other in entry["also"]:
@@ -444,11 +477,16 @@ def apply_profile_corrections(cur, corrections):
                 cur.execute("UPDATE people SET name = ?, firm_id = ? WHERE id = ?",
                             (keep["name"], firm_id(keep["firm"]), old_id))
                 continue
+            # both named on one deal: keep whatever either row knew about it
+            for column in ("client_override", "at_firm"):
+                cur.execute(f"UPDATE person_deals SET {column} = COALESCE({column}, (SELECT o.{column} "
+                            "FROM person_deals o WHERE o.person_id = ? AND o.deal_id = person_deals.deal_id)) "
+                            "WHERE person_id = ?", (old_id, target[0]))
             cur.execute("UPDATE OR IGNORE person_deals SET person_id = ? WHERE person_id = ?",
                         (target[0], old_id))
             cur.execute("DELETE FROM person_deals WHERE person_id = ?", (old_id,))
             cur.execute("UPDATE people SET role = ? WHERE id = ?",
-                        (best_role(target[1], found[1]), target[0]))
+                        (fuller_role(target[1], found[1]), target[0]))
             cur.execute("DELETE FROM people WHERE id = ?", (old_id,))
     for r in corrections.get("role", []):
         row = rows(r["name"], r["firm"])
@@ -534,7 +572,10 @@ def attach_education(people, corrections=None):
         for key in keys:   # grows while walking: an alias may have its own aliases
             keys += [k for k in ((o["name"], o["firm"]) for o in aliases.get(key, []))
                      if k not in keys]
-        e = next((by_key[(plain(n), f)] for n, f in keys if (plain(n), f) in by_key), None)
+        e = {}
+        for n, f in keys:   # first record wins, later ones fill its gaps
+            for k, v in by_key.get((plain(n), f), {}).items():
+                e[k] = e.get(k) or v
         if e:
             p["education"] = {k: v for k, v in e.items() if k not in ("name", "firm") and v}
 
@@ -872,10 +913,17 @@ def main():
         print(f"merged {merged} unaffiliated duplicates into their firmed record")
     corrections = json.loads(CORRECTIONS_PATH.read_text()) if CORRECTIONS_PATH.exists() else {}
     apply_profile_corrections(cur, corrections)
-    variants = find_name_variants(cur, corrections)
-    apply_profile_corrections(cur, {"same_person": variants})
+    saved = json.loads(ALIASES_PATH.read_text())["same_person"] if ALIASES_PATH.exists() else []
+    apply_profile_corrections(cur, {"same_person": saved})
+    found = find_name_variants(cur, {"same_person": corrections.get("same_person", []) + saved})
+    apply_profile_corrections(cur, {"same_person": found})
     conn.commit()
-    print(f"merged {sum(len(v['also']) for v in variants)} name variants at the same firm")
+    variants = remember_aliases(saved, found)
+    ALIASES_PATH.write_text(json.dumps({
+        "_readme": "Written by build_directory.py: names it has merged, applied on every later build. "
+                   "Delete an entry to separate two people.",
+        "same_person": variants}, indent=1, ensure_ascii=False) + "\n")
+    print(f"merged {len(found)} new name variants at the same firm")
 
     # ---- Build JSON export (aggregated per person) ----
     people_rows = cur.execute(
@@ -981,6 +1029,11 @@ def main():
         )
 
     attach_education(people_out, {"same_person": corrections.get("same_person", []) + variants})
+    notes = {(c["keep"]["name"], c["keep"]["firm"]): c["note"]
+             for c in corrections.get("same_person", []) if c.get("note")}
+    for p in people_out:
+        if (p["name"], p["firm"]) in notes:
+            p["note"] = notes[(p["name"], p["firm"])]
 
     # ---- Same-name-elsewhere cross-reference ----
     # We have no reliable date signal (the mbox "Date" header is the Google

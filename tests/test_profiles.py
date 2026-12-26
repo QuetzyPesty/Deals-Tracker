@@ -81,4 +81,18 @@ for a, b, want in [("Yash Ashar", "Yash J. Ashar", True), ("Sheldon D'souza", "S
                    ("Ankit Kumar", "Ankita Kumar", False), ("Sajjan Singh", "Sajjan Singh Chouhan", False)]:
     assert same_name_variant(a, b) is want, (a, b)
 assert [p["name"] for p in people if p["name"].startswith("Yash") and "Ashar" in p["name"]] == ["Yash J. Ashar"]
+# owner-confirmed: split, move out of a law firm, and aliases are remembered
+def one(name, firm):
+    (p,) = [p for p in people if p["name"] == name and p["firm"] == firm]
+    return p
+JSA = "JSA Advocates & Solicitors"
+assert len(one("Harshil Kakkar", JSA)["deals"]) == 2 and len(one("Riddhi Sri", JSA)["deals"]) == 1
+jay = one("Jay Bhaskar Sharma", "Tata Motors")
+assert {d["at_firm"] for d in jay["deals"]} == {"Cyril Amarchand Mangaldas"} and "Tata Motors" in jay["note"]
+assert not [p for p in people if p["name"] == "Arsha Jha"]
+aliases = json.loads((ROOT / "profile_aliases.json").read_text())["same_person"]
+assert any({"name": "Yash J Ashar", "firm": "Cyril Amarchand Mangaldas"} in e["also"] for e in aliases)
+from build_directory import remember_aliases
+old = [{"keep": {"name": "A B", "firm": "F"}, "also": [{"name": "A. B", "firm": "F"}]}]
+assert remember_aliases(old, []) == old and len(remember_aliases(old, old)) == 1
 print("ok")

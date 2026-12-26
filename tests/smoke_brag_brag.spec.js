@@ -511,3 +511,23 @@ test('market intel shows its sections, honours the period and links onward', asy
   await expect(page.locator('#cmpB')).toHaveValue(pair.split('|')[1]);
   expect(errors).toEqual([]);
 });
+
+test('teammates can be shown as a graph, which opens profiles and survives reload', async ({ page }) => { // SPEC 12
+  const errors = [];
+  page.on('pageerror', e => errors.push(String(e)));
+  await page.goto('/index.html');
+  await page.locator('#list [data-id]').first().click();
+  await expect(page.locator('#teammates .link-row').first()).toBeVisible();
+  await page.locator('#teammates [data-team-view="graph"]').click();
+  await expect(page.locator('#teamGraph g.node').first()).toBeVisible();
+  await expect(page.locator('#teammates .link-row')).toHaveCount(0);
+  await page.reload();
+  await page.locator('#list [data-id]').first().click();
+  await expect(page.locator('#teamGraph')).toBeVisible();
+  const name = (await page.locator('#teamGraph g.node').first().getAttribute('aria-label')).split(',')[0];
+  await page.locator('#teamGraph g.node').first().press('Enter');
+  await expect(page.locator('#detail .name')).toHaveText(name);
+  await page.locator('#teammates [data-team-view="list"]').click();
+  await expect(page.locator('#teamGraph')).toHaveCount(0);
+  expect(errors).toEqual([]);
+});
