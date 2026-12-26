@@ -2,6 +2,7 @@ import json
 import re
 import sqlite3
 import sys
+from difflib import SequenceMatcher
 from pathlib import Path
 
 BASE = Path(__file__).parent
@@ -25,6 +26,9 @@ VERIFICATION_PATH = BASE / "firm_history_verification.json"
 CORRECTIONS_PATH = BASE / "profile_corrections.json"
 ALIASES_PATH = BASE / "profile_aliases.json"
 EDUCATION_PATH = BASE / "education.json"
+FIRM_PROFILES_PATH = BASE / "firm_profiles.json"
+FIRM_PROFILES_MANUAL_PATH = BASE / "firm_profiles_manual.json"
+FIRM_PROFILES_REPORT_PATH = BASE / "firm_profiles_report.json"
 
 # Canonicalize firm name variants that refer to the same firm.
 FIRM_ALIASES = {
@@ -580,6 +584,78 @@ def attach_education(people, corrections=None):
             p["education"] = {k: v for k, v in e.items() if k not in ("name", "firm") and v}
 
 
+def _close_name(a, b):
+    """Near enough that they may be one person: left for a human to decide."""
+    x, y = _name_parts(a), _name_parts(b)
+    if x[0] == y[0] and x[-1] == y[-1]:
+        return True
+    return ((x[0] == y[0] or x[-1] == y[-1])
+            and SequenceMatcher(None, " ".join(x), " ".join(y)).ratio() >= 0.8)
+
+
+def attach_firm_profiles(people, records, merges):
+    """Fill gaps from firm websites (firm_profiles.json): title, law school and
+    profile link, plus lawyers no article has named yet. A value we already hold
+    is never replaced. Returns what needs a human: differing titles, possible
+    duplicates and possible firm moves."""
+    from extraction import is_non_person_name
+    report = {"title_differs": [], "possible_duplicate": [], "firm_differs": []}
+    merged_into = {(o["name"], o["firm"]): (c["keep"]["name"], c["keep"]["firm"])
+                   for c in merges for o in c["also"]}
+    by_firm = {}
+    for p in people:
+        by_firm.setdefault(p["firm"], []).append(p)
+    everyone = list(people)
+    next_id = max((p["id"] for p in people), default=0) + 1
+    added = []
+    for r in records:
+        name, firm = normalize_name(r["name"]), canonical_firm(r["firm"])
+        if len(_name_parts(name)) < 2 or is_non_person_name(name):
+            continue
+        key, seen = (name, firm), set()
+        while key in merged_into and key not in seen:
+            seen.add(key)
+            key = merged_into[key]
+        if key[1] != firm:   # recorded as having left this firm
+            report["firm_differs"].append({"name": name, "site": firm, "ours": [key[1]], "url": r["url"]})
+            continue
+        colleagues = by_firm.setdefault(firm, [])
+        hits = [p for p in colleagues if p["name"] == key[0]] or \
+               [p for p in colleagues if same_name_variant(p["name"], key[0])]
+        if len(hits) == 1:
+            p = hits[0]
+            if r.get("role") and p["role"] and role_bucket(r["role"]) != role_bucket(p["role"]):
+                report["title_differs"].append({"name": p["name"], "firm": firm, "ours": p["role"],
+                                                "site": r["role"], "url": r["url"]})
+        else:
+            close = hits or [p for p in colleagues if _close_name(p["name"], name)]
+            if close:
+                report["possible_duplicate"].append({"site_name": name, "firm": firm, "url": r["url"],
+                                                     "ours": sorted(p["name"] for p in close)})
+                continue
+            elsewhere = [p["firm"] for p in everyone if p["firm"] and same_name_variant(p["name"], name)]
+            if elsewhere:
+                report["firm_differs"].append({"name": name, "site": firm,
+                                               "ours": sorted(set(elsewhere)), "url": r["url"]})
+                continue
+            p = {"id": next_id, "name": name, "firm": firm, "role": None, "role_bucket": None,
+                 "transaction_types": [], "practice_areas": [], "clients": [], "deals": [],
+                 "snapshot": None}
+            next_id += 1
+            colleagues.append(p)
+            added.append(p)
+        p.setdefault("profile_url", r["url"])
+        if r.get("role") and not p["role"]:
+            p["role"], p["role_bucket"] = r["role"], role_bucket(r["role"])
+        if r.get("school") and not p.get("education"):
+            p["education"] = {k: v for k, v in (("school", r["school"]), ("degree", r.get("degree")),
+                              ("year", r.get("year")), ("further", r.get("further")),
+                              ("source_url", r["url"])) if v}
+    people += added
+    report["added"] = len(added)
+    return report
+
+
 def merge_unaffiliated_people(cur):
     """Fold a firm-less person row into the row that already carries their firm.
 
@@ -1028,7 +1104,24 @@ def main():
             }
         )
 
-    attach_education(people_out, {"same_person": corrections.get("same_person", []) + variants})
+    merges = corrections.get("same_person", []) + variants
+    attach_education(people_out, {"same_person": merges})
+    records = [r for path in (FIRM_PROFILES_PATH, FIRM_PROFILES_MANUAL_PATH) if path.exists()
+               for r in json.loads(path.read_text())["people"]]
+    if records:
+        known = len(people_out)
+        report = attach_firm_profiles(people_out, records, merges)
+        # research filed under a newly listed lawyer's name beats the site's line
+        newcomers = people_out[known:]
+        site_education = [p.pop("education", None) for p in newcomers]
+        attach_education(newcomers, {"same_person": merges})
+        for p, e in zip(newcomers, site_education):
+            if e and not p.get("education"):
+                p["education"] = e
+        FIRM_PROFILES_REPORT_PATH.write_text(json.dumps(report, indent=1, ensure_ascii=False) + "\n")
+        print(f"firm websites: {report['added']} lawyers added; to review: "
+              f"{len(report['title_differs'])} titles, {len(report['possible_duplicate'])} possible "
+              f"duplicates, {len(report['firm_differs'])} firms (see {FIRM_PROFILES_REPORT_PATH.name})")
     notes = {(c["keep"]["name"], c["keep"]["firm"]): c["note"]
              for c in corrections.get("same_person", []) if c.get("note")}
     for p in people_out:
@@ -1096,6 +1189,7 @@ def main():
         {a for p in people_out for a in p["practice_areas"]}
     )
 
+    people_out.sort(key=lambda p: p["name"])
     stats = {
         "people": len(people_out),
         "firms": len(firms_out),

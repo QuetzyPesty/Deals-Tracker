@@ -1,0 +1,42 @@
+name: Firm websites (monthly)
+
+on:
+  schedule:
+    - cron: '30 19 3 * *'   # 3rd of each month, 19:30 UTC
+  workflow_dispatch: {}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: pip install -r requirements.txt
+
+      - name: Read firm people pages
+        run: python scraper/scrape_firm_sites.py
+
+      - name: Offline tests
+        run: python tests/test_firm_sites.py
+
+      - name: Rebuild directory DB + JSON
+        run: python build_directory.py
+
+      - name: Render HTML
+        run: python render_html.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "deals-scrape-bot"
+          git config user.email "actions@github.com"
+          git add firm_profiles.json firm_profiles_report.json dedup_report.json cci_report.json \
+                  legal_directory.db legal_directory.json index.html profile_aliases.json
+          git diff --staged --quiet || git commit -m "Firm websites: $(date -u +%Y-%m-%d)"
+          git push
