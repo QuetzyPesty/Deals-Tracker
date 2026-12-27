@@ -753,9 +753,14 @@ function matchesQuery(p, q){
   return hay.includes(q);
 }
 
+// "Unclassified" is the build's group for people with no practice area, not an area
+function inFirmGroup(p, area){
+  return area === 'Unclassified' ? !p.practice_areas.length : p.practice_areas.includes(area);
+}
+
 function matchesFilters(p){
   if(state.firmFilter && p.firm !== state.firmFilter) return false;
-  if(state.practiceFilterSet && !p.practice_areas.includes(state.practiceFilterSet)) return false;
+  if(state.practiceFilterSet && !inFirmGroup(p, state.practiceFilterSet)) return false;
   if(state.roleFilters.size && !state.roleFilters.has(p.role_bucket)) return false;
   if(state.schoolFilters.size && !state.schoolFilters.has(schoolOf(p))) return false;
   if(state.txnFilters.size && ![...state.txnFilters].some(t=>p.transaction_types.includes(t))) return false;
@@ -775,7 +780,7 @@ function matchesFilters(p){
 function countsExcluding(exclude){
   return function(p){
     if(exclude!=='firm' && state.firmFilter && p.firm !== state.firmFilter) return false;
-    if(exclude!=='practiceSet' && state.practiceFilterSet && !p.practice_areas.includes(state.practiceFilterSet)) return false;
+    if(exclude!=='practiceSet' && state.practiceFilterSet && !inFirmGroup(p, state.practiceFilterSet)) return false;
     if(exclude!=='role' && state.roleFilters.size && !state.roleFilters.has(p.role_bucket)) return false;
     if(exclude!=='school' && state.schoolFilters.size && !state.schoolFilters.has(schoolOf(p))) return false;
     if(exclude!=='txn' && state.txnFilters.size && ![...state.txnFilters].some(t=>p.transaction_types.includes(t))) return false;

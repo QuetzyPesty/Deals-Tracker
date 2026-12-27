@@ -540,3 +540,16 @@ test('a lawyer known only from a firm website says so and links to it (SPEC 14)'
   await expect(page.locator('.firm-page')).toHaveAttribute('href', /^https:\/\/www\.(amsshardul|khaitanco|azbpartners)\.com\//);
   await expect(page.getByText('Deal history')).toHaveCount(0);
 });
+
+test('a firm’s Unclassified group lists the people counted in it', async ({ page }) => {
+  await page.goto('/index.html');
+  await page.locator('[data-expand-firm="Trilegal"]').click();
+  const row = page.locator('.rail-subitem[data-firm="Trilegal"][data-practice="Unclassified"]');
+  const count = Number(await row.locator('.count').innerText());
+  expect(count).toBeGreaterThan(0);
+  await row.click();
+  await expect(page.locator('.person-row').first()).toBeVisible();
+  const shown = await page.evaluate(() => PEOPLE.filter(matchesFilters));
+  expect(shown.length).toBe(count);
+  expect(shown.every(p => p.firm === 'Trilegal' && !p.practice_areas.length)).toBe(true);
+});
