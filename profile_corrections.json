@@ -1410,6 +1410,18 @@
       ],
       "note": "Left Cyril Amarchand Mangaldas in December 2025. Now at Tata Motors.",
       "evidence": "Confirmed by the repo owner, 2026-12-26."
+    },
+    {
+      "keep": {
+        "name": "Amitabh Robin Singh",
+        "firm": "AZB & Partners"
+      },
+      "also": [
+        {
+          "name": "A. Robin Singh",
+          "firm": "AZB & Partners"
+        }
+      ]
     }
   ],
   "role": [
@@ -1500,6 +1512,238 @@
         "Riddhi Sri"
       ],
       "evidence": "Missed comma in the article; confirmed by the repo owner, 2026-12-26."
+    }
+  ],
+  "different_people": [
+    {
+      "firm": "AZB & Partners",
+      "name": "Ajay Upadhyay",
+      "not": [
+        "Raina Upadhyay"
+      ]
+    },
+    {
+      "firm": "AZB & Partners",
+      "name": "Kamal Shankar",
+      "not": [
+        "Mrinal Shankar"
+      ]
+    },
+    {
+      "firm": "AZB & Partners",
+      "name": "Raghav Chadha",
+      "not": [
+        "Rajat Chadha"
+      ]
+    },
+    {
+      "firm": "AZB & Partners",
+      "name": "Shreya Singh",
+      "not": [
+        "Isha Singh"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Aayush Jain",
+      "not": [
+        "Ayush Jain"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Abhinav Chandan",
+      "not": [
+        "Madhav Chandan"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Aditi Sharma",
+      "not": [
+        "Aditi Shreya"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Aditya Gupta",
+      "not": [
+        "Aditi Gupta",
+        "Radhika Gupta"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Aditya Patni",
+      "not": [
+        "Aditya Bhatia"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Arvind Jhunjhunwala",
+      "not": [
+        "Rabindra Jhunjhunwala"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Ishan Khanna",
+      "not": [
+        "Ishita Khanna"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Krishnendu Sen",
+      "not": [
+        "Krishnendu Ghosh"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Pavi Jain",
+      "not": [
+        "Pal Jain"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Radhika Agarwal",
+      "not": [
+        "Vedika Agarwal"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Rajat Mukherjee",
+      "not": [
+        "Ahana Mukherjee",
+        "Atri Mukherjee"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Rajiv Bhatnagar",
+      "not": [
+        "Akhil Bhatnagar"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Rishabh Vora",
+      "not": [
+        "Rishabh Vohra"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Riya Bhattacharjee",
+      "not": [
+        "Sudipta Bhattacharjee"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Savita Singh",
+      "not": [
+        "Akshita Singh"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Siddharth Marwah",
+      "not": [
+        "Siddharth Shah"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Tanvi Kumar",
+      "not": [
+        "Anika Kumar"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Vaibhav Bhardwaj",
+      "not": [
+        "Vaishanshi Bhardwaj"
+      ]
+    },
+    {
+      "firm": "Khaitan & Co",
+      "name": "Vivek Jhunjhunwala",
+      "not": [
+        "Arvind Jhunjhunwala",
+        "Nikunj Jhunjhunwala",
+        "Vedika Jhunjhunwala"
+      ]
+    },
+    {
+      "firm": "Shardul Amarchand Mangaldas & Co",
+      "name": "Aashish Gupta",
+      "not": [
+        "Manish Gupta"
+      ]
+    },
+    {
+      "firm": "Shardul Amarchand Mangaldas & Co",
+      "name": "Akshay Sharma",
+      "not": [
+        "Diksha Sharma",
+        "Sakshi Sharma"
+      ]
+    },
+    {
+      "firm": "Shardul Amarchand Mangaldas & Co",
+      "name": "Lalan Gupta",
+      "not": [
+        "Aman Gupta",
+        "Aryan Gupta"
+      ]
+    },
+    {
+      "firm": "Shardul Amarchand Mangaldas & Co",
+      "name": "Nishant Joshi",
+      "not": [
+        "Nishant Doshi"
+      ]
+    },
+    {
+      "firm": "Shardul Amarchand Mangaldas & Co",
+      "name": "Smarika Singh",
+      "not": [
+        "Barkha Singh"
+      ]
+    },
+    {
+      "firm": "Trilegal",
+      "name": "Atul Gupta",
+      "not": [
+        "Amol Gupta"
+      ]
+    },
+    {
+      "firm": "Trilegal",
+      "name": "Mohammed Shameer",
+      "not": [
+        "Mohammed Sayed"
+      ]
+    },
+    {
+      "firm": "Trilegal",
+      "name": "Samit Shukla",
+      "not": [
+        "Aditya Shukla"
+      ]
+    },
+    {
+      "firm": "Trilegal",
+      "name": "Gautam Chabra",
+      "not": [
+        "Gautam Chawla"
+      ]
     }
   ]
 }
