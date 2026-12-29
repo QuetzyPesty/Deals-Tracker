@@ -1,7 +1,7 @@
 {
-  "input_records": 1165,
-  "output_records": 1030,
-  "removed_duplicates": 135,
+  "input_records": 1175,
+  "output_records": 1039,
+  "removed_duplicates": 136,
   "merges_by_rule": {
     "same-url": 1,
     "headline-entities": 15,
@@ -11,7 +11,7 @@
     "ipo-draft-then-final": 3,
     "same-team-near-identical": 6,
     "same-team-and-entities": 9,
-    "same-team-same-issuer": 68,
+    "same-team-same-issuer": 69,
     "same-headline": 2,
     "copied-text": 4,
     "nested-entities": 1
@@ -1110,6 +1110,23 @@
           "headline": "Khaitan & Co Advised Megaport On Acquisition Of Aryaka Networks",
           "rules": [
             "same-core-headline"
+          ]
+        }
+      ]
+    },
+    {
+      "kept": {
+        "source": "Bar & Bench",
+        "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-advises-navi-on-200-million-equity-fundraise",
+        "headline": "Khaitan & Co advises Navi on $200 million equity fundraise"
+      },
+      "duplicates": [
+        {
+          "source": "Legal Era",
+          "url": "https://www.legaleraonline.com/deal-street/khaitan-navi-usd-200-million-fundraise-993084",
+          "headline": "Khaitan & Co Advised Navi Limited On USD 200 Million Fundraise From Prosus And Elevation Capital",
+          "rules": [
+            "same-team-same-issuer"
           ]
         }
       ]

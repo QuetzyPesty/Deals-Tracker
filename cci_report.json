@@ -1,6 +1,6 @@
 {
   "filings": 1489,
-  "deals": 1030,
+  "deals": 1039,
   "matched": [
     {
       "headline": "CAM advises Jindal Power on acquisition of 1320 MW thermal power plant in Haryana",
@@ -165,7 +165,7 @@
       "notified": "2026-09-22",
       "decided": "2026-11-25",
       "summary_url": "https://www.cci.gov.in/combination/order/details/summary/1812/0/orders-section31",
-      "order_url": null,
+      "order_url": "https://www.cci.gov.in/combination/order/details/order/1812/0/orders-section31",
       "parties": "Samara Alternate Investment Fund – Scheme I LVF, Samara Alternate Investment Fund III India, Calyx Container Terminals Private Limited, Associated Road Carriers Limited",
       "confidence": "high",
       "entities": [
@@ -245,9 +245,9 @@
   ],
   "ambiguous": [],
   "reasons": {
-    "no-name-evidence": 318,
-    "type-gate": 606,
-    "evidence-below-threshold": 86,
+    "no-name-evidence": 320,
+    "type-gate": 612,
+    "evidence-below-threshold": 87,
     "matched": 20
   },
   "filing_claimed_by_several_deals": {

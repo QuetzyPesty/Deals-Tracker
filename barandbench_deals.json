@@ -35914,5 +35914,211 @@
         "firm": "Kanga & Co"
       }
     ]
+  },
+  {
+    "headline": "Desai & Diwanji acts on Gujarat Victory Forgings ₹281 crore IPO",
+    "client": "Gujarat Victory Forgings",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-29T04:56:51Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/desai-diwanji-acts-on-gujarat-victory-forgings-281-crore-ipo",
+    "snippet": "Gujarat Victory Forgings Limited has raised ₹281.2 crore from an initial public offering comprised of a fresh issue of up to 6,500,000 Equity Shares and an Offer for Sale by the Promoter Selling Shareholder of up to 12,000,000 Equity Shares. Desai & Diwanji advised Gujarat Victory Forgings as well as the Book Running Lead Managers on this IPO. The transaction team consisted of Tushar Dey (Senior Partner), Prarthana Patnaik (Senior Associate), Associates Mahimna Dave, Ankit Rao, and Divam Garg. G",
+    "law_firms": [
+      "Desai & Diwanji"
+    ],
+    "transaction_types": [
+      "IPO"
+    ],
+    "deal_value": {
+      "raw": "₹281 crore",
+      "currency": "INR",
+      "amount": 2810000000,
+      "amount_inr": 2810000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Tushar Dey",
+        "role": "Senior Partner",
+        "firm": "Desai & Diwanji"
+      },
+      {
+        "name": "Prarthana Patnaik",
+        "role": "Senior Associate",
+        "firm": "Desai & Diwanji"
+      },
+      {
+        "name": "Mahimna Dave",
+        "role": "Associate",
+        "firm": "Desai & Diwanji"
+      },
+      {
+        "name": "Ankit Rao",
+        "role": "Associate",
+        "firm": "Desai & Diwanji"
+      },
+      {
+        "name": "Divam Garg",
+        "role": "Associate",
+        "firm": "Desai & Diwanji"
+      }
+    ]
+  },
+  {
+    "headline": "TT&A, A&O Shearman advise Asian Development Bank on sanctioning $200 million to Power Grid Corporation of India",
+    "client": "Asian Development Bank",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-29T04:55:45Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/tta-ao-shearman-advise-asian-development-bank-on-sanctioning-200-million-to-power-grid-corporation-of-india",
+    "snippet": "Asian Development Bank has sanctioned unsecured loan facilities (by way of external commercial borrowings) amounting to $200 million to Power Grid Corporation of India Limited. TT&A advised Asian Development Bank on this financing transaction. The transaction team consisted of Ambarish Mohanty (Partner) and Sajjan Singh (Senior Associate). A&O Shearman acted as the international counsel to Asian Development Bank on this transaction. The proceeds of the loan will be used by Power Grid Corporation",
+    "law_firms": [
+      "Talwar Thakore & Associates",
+      "A&O Shearman"
+    ],
+    "transaction_types": [],
+    "deal_value": {
+      "raw": "$200 million",
+      "currency": "USD",
+      "amount": 200000000,
+      "amount_inr": 17600000000,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Ambarish Mohanty",
+        "role": "Partner",
+        "firm": "Talwar Thakore & Associates",
+        "client": "Asian Development Bank"
+      },
+      {
+        "name": "Sajjan Singh",
+        "role": "Senior Associate",
+        "firm": "Talwar Thakore & Associates",
+        "client": "Asian Development Bank"
+      }
+    ]
+  },
+  {
+    "headline": "Khaitan & Co advises Navi on $200 million equity fundraise",
+    "client": "Navi",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-29T04:52:27Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/khaitan-co-advises-navi-on-200-million-equity-fundraise",
+    "snippet": "Navi Limited has raised approximately $200 million across two phases of its external equity fundraise. The fundraise comprised an initial investment by Prosus, followed by a subsequent investment by Prosus and Elevation Capital. Khaitan & Co advised Navi across both the phases of the fundraise. The Firm advised Navi across the full transaction lifecycle, from structuring and documentation through to closing. The core team comprised Aravind Venugopal (Partner), Yashashree Mahajan (Partner), Vivek",
+    "law_firms": [
+      "Khaitan & Co"
+    ],
+    "transaction_types": [
+      "fundraise"
+    ],
+    "deal_value": {
+      "raw": "$200 million",
+      "currency": "USD",
+      "amount": 200000000,
+      "amount_inr": 17600000000,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Aravind Venugopal",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Yashashree Mahajan",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Vivek Narayan",
+        "role": "Principal Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Raksha H R",
+        "role": "Senior Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Austin Thomas",
+        "role": "Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Smita Jha",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Sameep Baral",
+        "role": "Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Vinay Joy",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Srishti Ramkrishnan",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Simran Sharma",
+        "role": "Senior Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Ajay Kranthi Kothwal",
+        "role": "Associate",
+        "firm": "Khaitan & Co"
+      },
+      {
+        "name": "Rahul Jain",
+        "role": "Partner",
+        "firm": "Khaitan & Co"
+      }
+    ]
+  },
+  {
+    "headline": "GameChanger Law advises investors on VyomIC $11.5 million fundraise",
+    "client": "investors",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-29T04:52:03Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/gamechanger-law-advises-investors-on-vyomic-115-million-fundraise",
+    "snippet": "AeroDome Technologies Private Limited, dba VyomIC, has raised $11.5 million from a funding round led by Zerodha’s Rainmatter, with participation from GVFL and existing investors Speciale Invest, BYT Capital and DeVC. GameChanger Law Advisors represented existing investors Speciale Invest and BYT Capital on this fundraise. The Firm's scope of work included structuring, drafting, reviewing and negotiating the transaction documentation. The transaction was led by Samheeta Rao (Senior Partner) and K",
+    "law_firms": [
+      "GameChanger Law Advisors"
+    ],
+    "transaction_types": [
+      "fundraise"
+    ],
+    "deal_value": {
+      "raw": "$11.5 million",
+      "currency": "USD",
+      "amount": 11500000,
+      "amount_inr": 1012000000,
+      "approx": false,
+      "fx_asof": "2026-09-01",
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Samheeta Rao",
+        "role": "Senior Partner",
+        "firm": "GameChanger Law Advisors"
+      },
+      {
+        "name": "Kundana Sri Koppuravuri",
+        "role": "Associate",
+        "firm": "GameChanger Law Advisors"
+      }
+    ]
   }
 ]
