@@ -137,14 +137,6 @@
  "possible_duplicate": [],
  "firm_differs": [
   {
-   "name": "Anshuman Vikram Singh",
-   "site": "AZB & Partners",
-   "ours": [
-    "JSA Advocates & Solicitors"
-   ],
-   "url": "https://www.azbpartners.com/people-post/anshuman-vikram-singh/"
-  },
-  {
    "name": "Rachika Sahay",
    "site": "AZB & Partners",
    "ours": [
@@ -210,5 +202,5 @@
    "url": "https://trilegal.com/people/shashwat-sharma/"
   }
  ],
- "added": 288
+ "added": 287
 }

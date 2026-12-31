@@ -1,6 +1,6 @@
 {
-  "filings": 1489,
-  "deals": 1039,
+  "filings": 1492,
+  "deals": 1046,
   "matched": [
     {
       "headline": "CAM advises Jindal Power on acquisition of 1320 MW thermal power plant in Haryana",
@@ -105,6 +105,23 @@
       "gap_days": 5
     },
     {
+      "headline": "Parinam Law Associates, Trilegal act on Home Credit's ₹967 crore acquisition of Varthana",
+      "url": "https://www.barandbench.com/dealstreet/parinam-law-associates-trilegal-act-on-home-credits-967-crore-acquisition-of-varthana",
+      "reported": "2026-07-29T05:14:38Z",
+      "combination_no": "C-2026/09/1474",
+      "status": "Approved",
+      "notified": "2026-09-25",
+      "decided": "2026-12-30",
+      "summary_url": "https://www.cci.gov.in/combination/order/details/summary/1815/0/orders-section31",
+      "order_url": null,
+      "parties": "STPL Trading and Services Private Limited,Home Credit India Finance Private Limited ,TVS Credit Services Limited,TVS Housing Finance Private Limited,TVS Holdings Limited,VS Motor Company Limited,PI Opportunities Fund I Scheme II,PI Opportunities Fund II",
+      "confidence": "high",
+      "entities": [
+        "home credit"
+      ],
+      "gap_days": 58
+    },
+    {
       "headline": "Touchstone Partners secures CCI clearance for amalgamation of Go Digit Infoworks with Go Digit General Insurance",
       "url": "https://www.barandbench.com/dealstreet/touchstone-partners-secures-cci-clearance-for-amalgamation-of-go-digit-infoworks-with-go-digit-general-insurance",
       "reported": "2026-08-01T04:44:29Z",
@@ -138,6 +155,23 @@
         "institute"
       ],
       "gap_days": 59
+    },
+    {
+      "headline": "Shardul Amarchand Mangaldas advises SageOne on acquisition by ASK Asset Management",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/shardul-amarchand-mangaldas-advises-sageone-on-acquisition-by-ask-asset-management",
+      "reported": "2026-10-10T08:38:25Z",
+      "combination_no": "C-2026/10/1481",
+      "status": "Approved",
+      "notified": "2026-10-09",
+      "decided": "2026-12-30",
+      "summary_url": "https://www.cci.gov.in/combination/order/details/summary/1822/0/orders-section31",
+      "order_url": null,
+      "parties": "ASK Asset Management Private Limited,ASK Investment Managers Limited,Mr. Samit Vartak",
+      "confidence": "high",
+      "entities": [
+        "ask asset management"
+      ],
+      "gap_days": -1
     },
     {
       "headline": "Trilegal advises GRT Jewellers on ₹1,034 crore stake acquisition in TBZ",
@@ -245,10 +279,10 @@
   ],
   "ambiguous": [],
   "reasons": {
-    "no-name-evidence": 320,
-    "type-gate": 612,
-    "evidence-below-threshold": 87,
-    "matched": 20
+    "no-name-evidence": 321,
+    "type-gate": 615,
+    "evidence-below-threshold": 88,
+    "matched": 22
   },
   "filing_claimed_by_several_deals": {
     "C-2025/06/1294": [

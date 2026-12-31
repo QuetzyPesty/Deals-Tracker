@@ -1,6 +1,6 @@
 {
-  "input_records": 1175,
-  "output_records": 1039,
+  "input_records": 1182,
+  "output_records": 1046,
   "removed_duplicates": 136,
   "merges_by_rule": {
     "same-url": 1,

@@ -36120,5 +36120,91 @@
         "firm": "GameChanger Law Advisors"
       }
     ]
+  },
+  {
+    "headline": "ELP advises MedPlus on ₹129 crore share buyback",
+    "client": "MedPlus",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-31T13:00:00Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/elp-advises-medplus-on-129-crore-share-buyback",
+    "snippet": "MedPlus Health Services Limited has made a buyback of 20,91,722 equity shares of the Company aggregating to ₹129.83 crore. Economic Laws Practice advised MedPlus and Nuvama Wealth Management Limited, the manager to the buyback. The transaction was led by Geeta Dhania (Partner), with assistance from Anusha Agrawal (Associate). MedPlus' business activities include the sale of pharmaceutical products and wellness items, as well as diagnostic services, pathological services and laboratory testing se",
+    "law_firms": [
+      "Economic Laws Practice"
+    ],
+    "transaction_types": [],
+    "deal_value": {
+      "raw": "₹129 crore",
+      "currency": "INR",
+      "amount": 1290000000,
+      "amount_inr": 1290000000,
+      "approx": false,
+      "fx_asof": null,
+      "source": "headline"
+    },
+    "people": [
+      {
+        "name": "Geeta Dhania",
+        "role": "Partner",
+        "firm": "Economic Laws Practice"
+      },
+      {
+        "name": "Anusha Agrawal",
+        "role": "Associate",
+        "firm": "Economic Laws Practice"
+      }
+    ]
+  },
+  {
+    "headline": "Touchstone Partners advises Xpansiv on Indian leg of Formbay acquisition",
+    "client": "Xpansiv",
+    "source": "Bar & Bench",
+    "published_at": "2026-12-30T08:29:14Z",
+    "url": "https://www.barandbench.com/law-firms/dealstreet/touchstone-partners-advises-xpansiv-on-india-leg-of-acquisition-of-formbay",
+    "snippet": "Xpansiv has acquired Konceive Development Center Private Limited, the Indian subsidiary of the Formbay group, as part of its global acquisition of Formbay. Touchstone Partners advised Xpansiv on the Indian leg of this acquisition. The transaction team consisted of Gaurav Desai (Partner), Riya Jain (Senior Associate), Associates Anjani Tewary, Rakshit Rana, Jubin Malawat and Ghanavi Umesh. Xpansiv is a leading infrastructure provider for the global energy transition markets. Formbay is an Austral",
+    "law_firms": [
+      "Touchstone Partners"
+    ],
+    "transaction_types": [
+      "acquisition"
+    ],
+    "deal_value": null,
+    "people": [
+      {
+        "name": "Gaurav Desai",
+        "role": "Partner",
+        "firm": "Touchstone Partners",
+        "client": "Xpansiv"
+      },
+      {
+        "name": "Riya Jain",
+        "role": "Senior Associate",
+        "firm": "Touchstone Partners",
+        "client": "Xpansiv"
+      },
+      {
+        "name": "Anjani Tewary",
+        "role": "Associate",
+        "firm": "Touchstone Partners",
+        "client": "Xpansiv"
+      },
+      {
+        "name": "Rakshit Rana",
+        "role": "Associate",
+        "firm": "Touchstone Partners",
+        "client": "Xpansiv"
+      },
+      {
+        "name": "Jubin Malawat",
+        "role": "Associate",
+        "firm": "Touchstone Partners",
+        "client": "Xpansiv"
+      },
+      {
+        "name": "Ghanavi Umesh",
+        "role": "Associate",
+        "firm": "Touchstone Partners",
+        "client": "Xpansiv"
+      }
+    ]
   }
 ]
